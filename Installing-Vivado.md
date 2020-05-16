@@ -8,4 +8,4 @@
              --edition "Vivado HL WebPACK" \
              --location "/opt/tools/xilinx"
     ```
-1. Set the path in your /etc/bashrc: ```export PATH="$PATH:/opt/tools/xilinx/Vivado/2017.4/bin" ```
+1. Append to the path in your **/etc/bashrc**: ```export PATH="$PATH:/opt/tools/xilinx/Vivado/2017.4/bin" ```
