@@ -3,8 +3,8 @@
 1. Untar the tarball using ```tar -zxvf Xilinx_Vivado_SDK_2017.4_1216_1.tar.gz```
 1. Launch the installation by going to the untarred directory and running this command:
     ```
-    ./xsetup --agree 3rdPartyEULA,WebTalkTerms,XilinxEULA 
-             --batch Install 
-             --edition "Vivado HL WebPACK"
+    ./xsetup --agree 3rdPartyEULA,WebTalkTerms,XilinxEULA \
+             --batch Install \
+             --edition "Vivado HL WebPACK" \
              --location "/opt/tools/xilinx"
     ```
