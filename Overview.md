@@ -6,8 +6,8 @@
 
 ### Features
 - Zynq®-7000 All Programmable SoC **XC7Z020-CLG484-1**
-  - ARM dual-core Cortex A9 MPCores Processing System
-  - 7 series 85K Programmable Logic (PL) cells
+  - ARM dual-core Cortex A9 MPCores Processing System (**PS**; HPS Hard Processor System)
+  - 7 series 85K Programmable Logic (**PL**; FPGA) cells
 - Configuration/Debug:
   - Pnbpard USB-JTAG interface.
   - Xilinx Platform Cable JTAG connector.
@@ -34,8 +34,8 @@
   - 8-bit VGA
   - 128 x 32 OLED)
 - Clock
-  - 33.33333 MHz Clock source for PS (Programmable System a.k.a. HPS)
-  - 100 MHz oscillator for PL (Programmable Logic a.k.a FPGA)
+  - 33.33333 MHz Clock source for PS
+  - 100 MHz oscillator for PL
 
 ### HPS vs FPGA Peripherals:
 [[https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/hps_fpga_block_diagram.PNG]]
