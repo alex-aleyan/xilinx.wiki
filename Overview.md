@@ -12,9 +12,11 @@
   - 512 MB DDR3
   - 256 Mb Quad-SPI Flash
   - 4 GB SD card
-- Onboard USB-JTAG Programming
-- 10/100/1000 Ethernet
-- USB OTG 2.0 and USB-UART
+- Communication
+  - Onboard USB-JTAG Programming
+  - 10/100/1000 Ethernet
+  - USB OTG 2.0
+  - USB-UART
 - PS & PL I/O expansion
 - (FMC, Pmod™ Compatible, XADC)
 - Multiple displays (1080p HDMI, 8-bit VGA, 128 x 32 OLED)
