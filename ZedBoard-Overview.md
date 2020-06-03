@@ -4,3 +4,18 @@
 1. [The_Zyng_Book_Tutorials_Aug_15.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/The_Zyng_Book_Tutorials_Aug_15.pdf), [ug1165-zynq-embedded-design-tutorial.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/ug1165-zynq-embedded-design-tutorial.pdf) - Start working on this tutorials along with reading (**4**)
 1. [The_Zyng_Book_ebook_3.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/The_Zyng_Book_ebook_3.pdf) ([The_Zynq_Book_Tutorial_Sources_Aug_15.zip](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/The_Zynq_Book_Tutorial_Sources_Aug_15.zip)) - long book so read it in parallel with (**3**).
 
+### Features
+- Zynq®-7000 All Programmable SoC XC7Z020-CLG484-1
+- Memory:
+  - 512 MB DDR3
+  - 256 Mb Quad-SPI Flash
+  - 4 GB SD card
+- Onboard USB-JTAG Programming
+- 10/100/1000 Ethernet
+- USB OTG 2.0 and USB-UART
+- PS & PL I/O expansion
+- (FMC, Pmod™ Compatible, XADC)
+- Multiple displays (1080p HDMI, 8-bit VGA, 128 x 32 OLED)
+- I2S Audio CODEC
+
+### HPS vs FPGA Peripherals:
