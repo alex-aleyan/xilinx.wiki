@@ -39,6 +39,7 @@
 
 ### HPS vs FPGA Peripherals:
 [[https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/hps_fpga_block_diagram.PNG]]
+[[https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/hps_fpga_block_diagram_detailed.PNG]]
 - HPS:
   1. 512 MB DDR3
   1. Reset
