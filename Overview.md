@@ -19,3 +19,4 @@
 - I2S Audio CODEC
 
 ### HPS vs FPGA Peripherals:
+[[https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/hps_fpga_block_diagram.PNG]]
