@@ -34,8 +34,8 @@
   - 8-bit VGA
   - 128 x 32 OLED)
 - Clock
-  - 33.33333 MHz Clock source for PS
-  - 100 MHz oscillator for PL
+  - 33.33333 MHz Clock source for PS (Programmable System a.k.a. HPS)
+  - 100 MHz oscillator for PL (Programmable Logic a.k.a FPGA)
 
 ### HPS vs FPGA Peripherals:
 [[https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/hps_fpga_block_diagram.PNG]]
