@@ -5,7 +5,7 @@
 1. [The_Zyng_Book_ebook_3.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/The_Zyng_Book_ebook_3.pdf) ([The_Zynq_Book_Tutorial_Sources_Aug_15.zip](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/The_Zynq_Book_Tutorial_Sources_Aug_15.zip)) - long book so read it in parallel with (**3**).
 
 ### Features
-- Zynq®-7000 All Programmable SoC XC7Z020-CLG484-1
+- Zynq®-7000 All Programmable SoC **XC7Z020-CLG484-1**
 - Memory:
   - 512 MB DDR3
   - 256 Mb Quad-SPI Flash
