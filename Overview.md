@@ -8,19 +8,34 @@
 - Zynq®-7000 All Programmable SoC **XC7Z020-CLG484-1**
   - ARM dual-core Cortex A9 MPCores Processing System
   - 7 series 85K Programmable Logic (PL) cells
+- Configuration/Debug:
+  - Pnbpard USB-JTAG interface.
+  - Xilinx Platform Cable JTAG connector.
 - Memory:
   - 512 MB DDR3
   - 256 Mb Quad-SPI Flash
   - 4 GB SD card
-- Communication
+- Communication:
   - Onboard USB-JTAG Programming
   - 10/100/1000 Ethernet
   - USB OTG 2.0
   - USB-UART
-- PS & PL I/O expansion
-- (FMC, Pmod™ Compatible, XADC)
-- Multiple displays (1080p HDMI, 8-bit VGA, 128 x 32 OLED)
+- IO & Expansion Connectors:
+  - FMC-LPC connector (68 single-ended, or 34 differential IOs)
+  - Pmod™ 2x6 Compatible (Qt: 5), 
+  - XADC
+  - user LEDs (Qt: 8)
+  - push buttons (Qt: 7)
+  - DIP Switches (Qt: 8)
+  - PS & PL I/O expansion
 - I2S Audio CODEC
+- Multiple displays
+  - HDMI 1080p60 with 16-bit, YCbCr, 4:2:2 mode color 
+  - 8-bit VGA
+  - 128 x 32 OLED)
+- Clock
+  - 33.33333 MHz Clock source for PS
+  - 100 MHz oscillator for PL
 
 ### HPS vs FPGA Peripherals:
 [[https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/hps_fpga_block_diagram.PNG]]
