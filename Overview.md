@@ -6,6 +6,8 @@
 
 ### Features
 - Zynq®-7000 All Programmable SoC **XC7Z020-CLG484-1**
+  - ARM dual-core Cortex A9 MPCores Processing System
+  - 7 series 85K Programmable Logic (PL) cells
 - Memory:
   - 512 MB DDR3
   - 256 Mb Quad-SPI Flash
