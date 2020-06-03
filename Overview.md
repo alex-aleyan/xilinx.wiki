@@ -20,3 +20,30 @@
 
 ### HPS vs FPGA Peripherals:
 [[https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/hps_fpga_block_diagram.PNG]]
+- HPS:
+  1. 512 MB DDR3
+  1. Reset
+  1. Clock
+- HPS Multiplexed IS (MIO):
+  1. QSPI Flash.
+  1. SD Card.
+  1. Gb Ethernet.
+  1. USB **OTG**
+  1. USB **UART**
+  1. Pmod Compatible
+  1. LED
+  1. Switches
+- FPGA:
+  1. Pmod Compatible (4) 
+  1. FMC (LPC)
+  1. Audio CODEC
+  1. HDMI Out
+  1. VGA
+  1. 128x32 OLED
+  1. Clocl
+  1. XADC
+  1. LEDs
+  1. Switches
+  1. PROG SW
+  1. DONE LED
+  1. JTAG
