@@ -20,6 +20,6 @@
 
 ## Uninstallation Procedure:
 1. Sources:
-    1. [1](https://askubuntu.com/questions/1108238/uninstalling-vivado-from-ubuntu-18-0)
-    1. [2](https://forums.xilinx.com/t5/Welcome-Join/Uninstalling-Vivado/td-p/774025)
+    1. [Link1](https://askubuntu.com/questions/1108238/uninstalling-vivado-from-ubuntu-18-0)
+    1. [Link2](https://forums.xilinx.com/t5/Welcome-Join/Uninstalling-Vivado/td-p/774025)
 1. <INSTALL DIR>/Xilinx_Vivado_SDK_2017.4_1216_1/.xinstall/xsetup -b uninstall 
