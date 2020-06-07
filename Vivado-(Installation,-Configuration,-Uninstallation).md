@@ -16,9 +16,19 @@
              --edition "Vivado HL WebPACK" \
              --location "/opt/tools/xilinx"
     ```
-1. Append to the path in your **/etc/bashrc**: ```export PATH="$PATH:/opt/tools/xilinx/Vivado/2017.4/bin" ```
+1. Append to the path in your **/etc/bashrc**: 
+    ```
+    export PATH="$PATH:/opt/tools/xilinx/Vivado/2017.4/bin"
+    ```
+### Environment Variables:
+* Links:
+    * [Link1](https://www.xilinx.com/support/answers/11630.html)
+    * [Link2](https://www.xilinx.com/support/answers/66722.html)
+    * [Link3](https://www.xilinx.com/support/answers/2493.html)
+    * [Link4](https://www.xilinx.com/support/answers/60154.html)
+    * [Link5](https://forums.xilinx.com/t5/Welcome-Join/Vivado-version-environment-variable-not-set-in-2016-4/td-p/742715)
 
-### Uninstallation Procedure:
+### Un-installation Procedure:
 1. Sources:
     1. [Link1](https://askubuntu.com/questions/1108238/uninstalling-vivado-from-ubuntu-18-0)
     1. [Link2](https://forums.xilinx.com/t5/Welcome-Join/Uninstalling-Vivado/td-p/774025)
