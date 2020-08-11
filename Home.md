@@ -10,6 +10,7 @@ http://www.zynqbook.com/?_ga=2.3610928.1238336875.1589467975-1278097476.15869135
 https://www.xilinx.com/products/silicon-devices/soc/zynq-7000.html?_ga=2.3610928.1238336875.1589467975-1278097476.1586913541
 
 ### XILINX Docs:
+Get Xilinx Document Navigator
 - **UG949** - overall design flow.
 - **UG892** - design flow overview (project mode; non-project mode).
 - **UG835** - tcl syntax, explanations, usage examples!
