@@ -11,6 +11,7 @@ https://www.xilinx.com/products/silicon-devices/soc/zynq-7000.html?_ga=2.3610928
 
 ### XILINX Docs:
 - **UG949** - overall design flow.
+- **UG892** - design flow overview (project mode; non-project mode).
 - **UG835** - tcl syntax, explanations, usage examples!
 - **UG901** - synthesis, attributes; https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_2/ug901-vivado-synthesis.pdf
 - **UG904** - implementation.
