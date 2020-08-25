@@ -27,7 +27,12 @@
     * [Link3](https://www.xilinx.com/support/answers/2493.html)
     * [Link4](https://www.xilinx.com/support/answers/60154.html)
     * [Link5](https://forums.xilinx.com/t5/Welcome-Join/Vivado-version-environment-variable-not-set-in-2016-4/td-p/742715)
-
+```
+export PATH="$PATH:/opt/usr/tools/xilinx/Xilinx_Vivado_SDK_2019.1/Vivado/2019.1/bin/"
+export XILINX_PATH="/opt/usr/tools/xilinx/Xilinx_Vivado_SDK_2019.1"
+export XILINXD_LICENSE_FILE="2100@<ip>"
+export LM_LICENSE_FILE="27009@<ip>"
+```
 ### Un-installation Procedure:
 1. Sources:
     1. [Link1](https://askubuntu.com/questions/1108238/uninstalling-vivado-from-ubuntu-18-0)
