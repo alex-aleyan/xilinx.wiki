@@ -18,5 +18,4 @@ Get Xilinx Document Navigator
 - **UG901** - synthesis, attributes; https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_2/ug901-vivado-synthesis.pdf
 - **UG904** - implementation.
 - **UG906** - timing closure.
-
-
+- **UG900** - Full support for System Verilog is still in development and coverage differs between what is possible in Synthesis and Simulation; Appendix C covers what is supported for Simulation and UG901, Chapter 8 covers Synthesis.
