@@ -11,11 +11,13 @@ https://www.xilinx.com/products/silicon-devices/soc/zynq-7000.html?_ga=2.3610928
 
 ### XILINX Docs:
 Get Xilinx Document Navigator
-- **UG893** - Vivado IDE.
-- **UG949** - overall design flow.
-- **UG892** - design flow overview (project mode; non-project mode).
+- **UG910** - [Getting Started](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug910-vivado-getting-started.pdf).
+- **UG893** - [Vivado IDE](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2018_1/ug893-vivado-ide.pdf).
+- **UG949** - [Overall Design Flow](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_2/ug949-vivado-design-methodology.pdf).
+- **UG892** - [Design Flows Overview(project mode; non-project mode)](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug892-vivado-design-flows-overview.pdf).
 - **UG835** - tcl syntax, explanations, usage examples!
-- **UG899** - I/O and Clock Planning.
+- **UG895** - [System-Level Design Entry](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug895-vivado-system-level-design-entry.pdf)
+- **UG899** - [I/O and Clock Planning](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug899-vivado-io-clock-planning.pdf).
 - **UG901** - synthesis, attributes; https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_2/ug901-vivado-synthesis.pdf
 - **UG904** - implementation.
 - **UG906** - Design Analysis and (Timing) Closure Techniques.
