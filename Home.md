@@ -37,7 +37,10 @@ Get Xilinx Document Navigator
 - **UG1291** -
 - **UG1290** - 
 - **UG1283** -  
-- **UG949** - [Overall Design Flow](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug949-vivado-design-methodology.pdf).
 - **UG835** - [Vivado Design Suite Tcl Command Reference Guide](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug835-vivado-tcl-commands.pdf)
+
+### UltraScale+:
+- **UG949** - [Overall Design Flow](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug949-vivado-design-methodology.pdf).
+
 
 
