@@ -2,7 +2,7 @@
 * [Study Plan](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-00-:-Overview#study-plan---review-the-documents-below-in-the-next-order)
 * [Links](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-00-:-Overview#links)
 * [Features](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-00-%3A-Overview/_edit#features)
-*[HPS vs FPGA](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-00-%3A-Overview/_edit#hps-vs-fpga-peripherals)
+* [HPS vs FPGA](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-00-%3A-Overview/_edit#hps-vs-fpga-peripherals)
 
 ### Study Plan - review the documents below in the next order:
 1. [5066-PB-AES-Z7EV-7Z020-G-V3c (1)_0.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/5066-PB-AES-Z7EV-7Z020-G-V3c%20(1)_0.pdf), [GS-AES-Z7EV-7Z020-G-V7-1.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/GS-AES-Z7EV-7Z020-G-V7-1.pdf) and [GSC-AES-Z7EV-7Z020-G-v1f-press-1.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/GSC-AES-Z7EV-7Z020-G-v1f-press-1.pdf) - glance thru these docs first
