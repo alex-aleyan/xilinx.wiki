@@ -7,7 +7,7 @@
 ### Features
 - Zynq®-7000 All Programmable SoC **XC7Z020-CLG484-1**
   - ARM dual-core Cortex A9 MPCores Processing System (**PS**; HPS Hard Processor System)
-  - 7 series 85K Programmable Logic (**PL**; FPGA) cells
+  - 7 series 85K Programmable Logic Cells (**PLC**; FPGA).
 - Configuration/Debug:
   - Pnbpard USB-JTAG interface.
   - Xilinx Platform Cable JTAG connector.
