@@ -26,15 +26,15 @@
 - Communication:
   - Onboard USB-JTAG Programming
   - 10/100/1000 Ethernet
-  - USB OTG 2.0
+  - USB OTG ([On The Go](https://en.wikipedia.org/wiki/USB_On-The-Go)) 2.0
   - USB-UART
 - IO & Expansion Connectors:
   - FMC-LPC connector (68 single-ended, or 34 differential IOs)
   - Pmod™ 2x6 Compatible (Qt: 5), 
   - XADC
-  - user LEDs (Qt: 8)
-  - push buttons (Qt: 7)
-  - DIP Switches (Qt: 8)
+  - 8 user LEDs
+  - 7 push buttons
+  - 8 DIP Switches
   - PS & PL I/O expansion
 - I2S Audio CODEC
 - Multiple displays
