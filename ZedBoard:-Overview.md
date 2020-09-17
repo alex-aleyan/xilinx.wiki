@@ -1,3 +1,10 @@
+##### Table of Contents  
+[Study Plan - review the documents below in the next order:](#headers)  
+[Links](#emphasis)  
+...snip...    
+<a name="headers"/>
+## Features
+
 ### Study Plan - review the documents below in the next order:
 1. [5066-PB-AES-Z7EV-7Z020-G-V3c (1)_0.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/5066-PB-AES-Z7EV-7Z020-G-V3c%20(1)_0.pdf), [GS-AES-Z7EV-7Z020-G-V7-1.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/GS-AES-Z7EV-7Z020-G-V7-1.pdf) and [GSC-AES-Z7EV-7Z020-G-v1f-press-1.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/GSC-AES-Z7EV-7Z020-G-v1f-press-1.pdf) - glance thru these docs first
 1. [ZedBoard_HW_UG_v2_2.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/ZedBoard_HW_UG_v2_2.pdf) (same as [zedboard_ug.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/zedboard_ug.pdf) + [zedboard_sch](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/zedboard_sch) - Start with this doc along with the schematic.
@@ -69,8 +76,3 @@
   1. PROG SW
   1. DONE LED
   1. JTAG
-### USB-UART Setup
-- Setting up USB-UART:
-    - http://zedboard.org/sites/default/files/documentations/ZedBoard_HW_UG_v2_2.pdf
-    - https://www.cypress.com/documentation/software-and-drivers/microsoft-certified-usb-uart-driver
-    - https://community.cypress.com/docs/DOC-10856
