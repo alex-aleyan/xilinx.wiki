@@ -5,4 +5,9 @@
     - https://community.cypress.com/docs/DOC-10856
 - Talking to the board: 
     - Follow this instructions: https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/GSC-AES-Z7EV-7Z020-G-v1f-press-1.pdf
-    - screen /det/ttyACM0 115200
+    - Check the drivers:
+        ```
+        [root@localhost admin]# lsusb
+        Bus 002 Device 003: ID 04b4:0008 Cypress Semiconductor Corp. 
+        ```
+    - Bring up the serial connection:```screen /det/ttyACM0 115200```
