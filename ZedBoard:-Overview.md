@@ -6,10 +6,6 @@
 ### Links:
 - http://www.zedboard.org/
 - http://zedboard.org/support/documentation/1521
-    - Setting up USB-UART:
-        - http://zedboard.org/sites/default/files/documentations/ZedBoard_HW_UG_v2_2.pdf
-        - https://www.cypress.com/documentation/software-and-drivers/microsoft-certified-usb-uart-driver
-        - https://community.cypress.com/docs/DOC-10856
 ### Features
 - Zynq®-7000 All Programmable SoC **XC7Z020-CLG484-1**
   - ARM dual-core Cortex A9 MPCores Processing System (**PS**; HPS Hard Processor System)
@@ -73,3 +69,8 @@
   1. PROG SW
   1. DONE LED
   1. JTAG
+### USB-UART Setup
+- Setting up USB-UART:
+    - http://zedboard.org/sites/default/files/documentations/ZedBoard_HW_UG_v2_2.pdf
+    - https://www.cypress.com/documentation/software-and-drivers/microsoft-certified-usb-uart-driver
+    - https://community.cypress.com/docs/DOC-10856
