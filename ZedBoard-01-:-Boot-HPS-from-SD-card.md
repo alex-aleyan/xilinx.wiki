@@ -10,4 +10,4 @@
         [root@localhost admin]# lsusb
         Bus 002 Device 003: ID 04b4:0008 Cypress Semiconductor Corp. 
         ```
-    - Bring up the serial connection:```screen /det/ttyACM0 115200```
+    - Bring up the serial connection: ```sudo screen /det/ttyACM0 115200```
