@@ -1,9 +1,5 @@
 ##### Table of Contents  
-[Study Plan - review the documents below in the next order:](#headers)  
-[Links](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Features
+
 
 ### Study Plan - review the documents below in the next order:
 1. [5066-PB-AES-Z7EV-7Z020-G-V3c (1)_0.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/5066-PB-AES-Z7EV-7Z020-G-V3c%20(1)_0.pdf), [GS-AES-Z7EV-7Z020-G-V7-1.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/GS-AES-Z7EV-7Z020-G-V7-1.pdf) and [GSC-AES-Z7EV-7Z020-G-v1f-press-1.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/GSC-AES-Z7EV-7Z020-G-v1f-press-1.pdf) - glance thru these docs first
