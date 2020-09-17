@@ -3,7 +3,8 @@
 1. [ZedBoard_HW_UG_v2_2.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/ZedBoard_HW_UG_v2_2.pdf) (same as [zedboard_ug.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/zedboard_ug.pdf) + [zedboard_sch](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/zedboard_sch) - Start with this doc along with the schematic.
 1. [The_Zyng_Book_Tutorials_Aug_15.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/The_Zyng_Book_Tutorials_Aug_15.pdf), [ug1165-zynq-embedded-design-tutorial.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/ug1165-zynq-embedded-design-tutorial.pdf) - Start working on this tutorials along with reading (**4**)
 1. [The_Zyng_Book_ebook_3.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/The_Zyng_Book_ebook_3.pdf) ([The_Zynq_Book_Tutorial_Sources_Aug_15.zip](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/The_Zynq_Book_Tutorial_Sources_Aug_15.zip)) - long book so read it in parallel with (**3**).
-
+### Links:
+- http://www.zedboard.org/
 ### Features
 - Zynq®-7000 All Programmable SoC **XC7Z020-CLG484-1**
   - ARM dual-core Cortex A9 MPCores Processing System (**PS**; HPS Hard Processor System)
