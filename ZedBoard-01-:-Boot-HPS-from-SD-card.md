@@ -8,7 +8,7 @@
     - On windows, format your sdcard to FAT32
     - copy files from ```zedboard_oob_design.zip\ZedBoard_OOB_Design\sd_image``` to you **SDcard**.
 - Talking to the board: 
-    - **ATTENTION**: You might have to **disconnect the UART-USB cable** during the boot process and plug it in once **LD12-DONE** lights up.
+    - _ATTENTION_: You might have to **disconnect the UART-USB cable** during the boot process and plug it in once **LD12-DONE** lights up.
     - Follow this instructions: https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/GSC-AES-Z7EV-7Z020-G-v1f-press-1.pdf
     - Check the drivers:
         ```
