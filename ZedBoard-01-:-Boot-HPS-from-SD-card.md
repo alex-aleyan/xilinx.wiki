@@ -232,3 +232,73 @@
     [   40.980000] [drm:output_poll_execute], [CONNECTOR:5:HDMI-A-1] status updated from 2 to 2                  
     [   51.000000] [drm:output_poll_execute], [CONNECTOR:5:HDMI-A-1] status updated from 2 to 2
     ```
+- dmesg when boot fails (w USB-UART cable plugged in:
+    ```
+    U-Boot 2012.04.01-00297-gc319bf9-dirty (Sep 13 2012 - 09:30:49)
+    
+    DRAM:  512 MiB
+    WARNING: Caches not enabled
+    MMC:   SDHCI: 0
+    Using default environment
+    
+    In:    serial
+    Out:   serial
+    Err:   serial
+    Net:   zynq_gem
+    Hit any key to stop autoboot:  0
+    
+    Copying Linux from SD to RAM...
+    Device: SDHCI
+    Manufacturer ID: 6
+    OEM: 524b
+    Name: MSTran Speed: 25000000
+    Rd Block Len: 512
+    SD version 1.0
+    High Capacity: Yes
+    Capacity: 7.3 GiB
+    Bus Width: 1-bit
+    reading zImage
+    
+    2479640 bytes read
+    reading devicetree_ramdisk.dtb
+    
+    5817 bytes read
+    reading ramdisk8M.image.gz
+    
+    .
+    .
+    .
+    
+    [    0.360000] [<c04345a8>] (consistent_init+0x70/0x104) from [<c000858c>] (do_one_initcall+0x90/0x160)
+    [    0.360000] [<c000858c>] (do_one_initcall+0x90/0x160) from [<c043085c>] (kernel_init+0x84/0x128)
+    [    0.370000] [<c043085c>] (kernel_init+0x84/0x128) from [<c000dfcc>] (kernel_thread_exit+0x0/0x8)
+    [    0.380000] ---[ end trace 1b75b31a2719ed1c ]---
+    [    0.380000] ------------[ cut here ]------------
+    [    0.390000] WARNING: at arch/arm/mm/dma-mapping.c:198 consistent_init+0x70/0x104()
+    [    0.390000] Modules linked in:
+    [    0.390000] [<c0012920>] (unwind_backtrace+0x0/0xe0) from [<c001e924>] (warn_slowpath_common+0x4c/0x64)
+    [    0.400000] [<c001e924>] (warn_slowpath_common+0x4c/0x64) from [<c001e954>] (warn_slowpath_null+0x18/0x1c)
+    [    0.410000] [<c001e954>] (warn_slowpath_null+0x18/0x1c) from [<c04345a8>] (consistent_init+0x70/0x104)
+    [    0.420000] [<c04345a8>] (consistent_init+0x70/0x104) from [<c000858c>] (do_one_initcall+0x90/0x160)
+    [    0.430000] [<c000858c>] (do_one_initcall+0x90/0x160) from [<c043085c>] (kernel_init+0x84/0x128)
+    [    0.430000] [<c043085c>] (kernel_init+0x84/0x128) from [<c000dfcc>] (kernel_thread_exit+0x0/0x8)
+    [    0.440000] ---[ end trace 1b75b31a2719ed1d ]---
+    [    0.440000] NET: Registered protocol family 16
+    [    0.460000] L310 cache controller enabled
+    [    0.460000] l2x0: 8 ways, CACHE_ID 0x410000c8, AUX_CTRL 0x72060000, Cache size: 524288 B
+    [    0.460000] registering platform device 'pl330' id 0
+    [    0.470000] registering platform device 'arm-pmu' id 0
+    [    0.470000] 
+    [    0.470000] ###############################################
+    [    0.480000] #                                             #
+    [    0.480000] #                Board ZED Init               #
+    [    0.480000] #                                             #
+    [    0.490000] ###############################################
+    [    0.490000] 
+    [    0.500000] hw-breakpoint: found 5 (+1 reserved) breakpoint and 1 watchpoint registers.
+    [    0.500000] hw-breakpoint: maximum watchpoint size is 4 bytes.
+    [    0.530000] xslcr xslcr.0: at 0xF8000000 mapped to 0xE0808000
+    [    0.540000] bio: create slab <bio-0> at 0
+    [    0.540000] gpiochip_add: registered GPIOs 0 to 245 on device: xgpiops
+    [    0.540000] xgpiops e000a000.gpio: gpio at 0xe000a000 mapped to 0xe080a000
+    ```
