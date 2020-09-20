@@ -20,6 +20,7 @@
         - Programmable Logic (PL/FPGA - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
         - AXI Bus (Advanced eXtensible Interface) - linking the PS and PL systems.
 - IP-XACT - industry standard IP packaging format.
+### Chapter 2:
 - 
 - 
 - 
