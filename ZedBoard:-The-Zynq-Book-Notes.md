@@ -3,6 +3,7 @@
 [XILINX University](https://www.xilinx.com/support/university.html) \
 [xilinx-wiki.atlassian](https://xilinx-wiki.atlassian.net/wiki/spaces/A/overview)
 
+------
 ### Chapter 1:
 #### Links
 [UG761 - AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug761_axi_reference_guide.pdf) \
@@ -20,6 +21,7 @@
         - Programmable Logic (**PL/FPGA** - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
         - **AXI Bus** (Advanced eXtensible Interface) - linking the PS and PL systems.
 - IP-XACT - industry standard IP packaging format.
+------
 ### Chapter 2:
 - 
 - 
