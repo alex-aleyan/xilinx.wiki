@@ -8,17 +8,17 @@
 [UG761 - AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug761_axi_reference_guide.pdf) \
 [UG1037 - Vivado AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug1037-vivado-axi-reference-guide.pdf)
 #### Notes:
-- Zynq is that it combines a dual-core ARM Cortex-A9 processor [1] with traditional Field Programmable Gate Array (FPGA) logic fabric
-- ARM Cortex-A9 is an application grade processor, capable of running full operating systems such as Linux, while the programmable logic is based on Xilinx 7-series FPGA architecture.
-- architecture is completed by industry standard AXI interfaces, which provide high bandwidth, low latency connections between the two parts of the device.
-- system-on-a-board vs the system-on-chip (ASIC; System-on-Progammable-Chip is non ASIC comprised of HPS+FPGA)
+- Zynq is that it combines a **dual-core ARM Cortex-A9 processor** with traditional **Field Programmable Gate Array (FPGA)** logic fabric
+- **ARM Cortex-A9** is an application grade processor, capable of running full operating systems such as **Linux**, while the programmable logic is based on **Xilinx 7-series FPGA** architecture.
+- architecture is completed by industry standard **AXI** interfaces, which provide high bandwidth, low latency connections between the two parts of the device.
+- **system-on-a-board** vs **system-on-chip** (ASIC) vs **System-on-Progammable-Chip** (non ASIC comprised of **HPS+FPGA**)
     - **INSERT FIGURE 1.1 thru 1.4 HERE**
-    - system-on-a-board
-    - system-on-chip
-    - System-on-Progammable-Chip is non ASIC comprised of HPS+FPGA (All-Programmable SoC (APSoC) is XILINX reference)
-        - Processing System (PS/HPS Arm Processor - supports software routines and/or operating systems) formed around a dual-core ARM Cortex-A9 processor
-        - Programmable Logic (PL/FPGA - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
-        - AXI Bus (Advanced eXtensible Interface) - linking the PS and PL systems.
+    - **system-on-a-board**
+    - **system-on-chip**
+    - **System-on-Progammable-Chip** is non-ASIC comprised of **HPS+FPGA** (**APSoC** - All-Programmable SoC; XILINX reference)
+        - Processing System (**PS/HPS Arm Processor** - supports software routines and/or operating systems) formed around a **dual-core ARM Cortex-A9** processor.
+        - Programmable Logic (**PL/FPGA** - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
+        - **AXI Bus** (Advanced eXtensible Interface) - linking the PS and PL systems.
 - IP-XACT - industry standard IP packaging format.
 ### Chapter 2:
 - 
