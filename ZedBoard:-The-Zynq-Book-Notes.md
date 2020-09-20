@@ -3,6 +3,10 @@
 [XILINX University](https://www.xilinx.com/support/university.html)
 
 ### Chapter 1:
+#### Links
+[UG761 - AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug761_axi_reference_guide.pdf) \
+[UG1037 - Vivado AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug1037-vivado-axi-reference-guide.pdf)
+#### Notes:
 - Zynq is that it combines a dual-core ARM Cortex-A9 processor [1] with traditional Field Programmable Gate Array (FPGA) logic fabric
 - ARM Cortex-A9 is an application grade processor, capable of running full operating systems such as Linux, while the programmable logic is based on Xilinx 7-series FPGA architecture.
 - architecture is completed by industry standard AXI interfaces, which provide high bandwidth, low latency connections between the two parts of the device.
