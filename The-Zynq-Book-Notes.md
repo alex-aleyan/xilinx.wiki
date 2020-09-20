@@ -1,5 +1,5 @@
 ### Reference:
-[Zynq Book](http://www.zynqbook.com/)
+[Zynq Book](http://www.zynqbook.com/) \
 [XILINX University](https://www.xilinx.com/support/university.html)
 
 ### Chapter 1:
