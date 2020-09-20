@@ -1,8 +1,19 @@
+### Reference:
+[Zynq Book](http://www.zynqbook.com/)
+
+### Chapter 1:
 - Zynq is that it combines a dual-core ARM Cortex-A9 processor [1] with traditional Field Programmable Gate Array (FPGA) logic fabric
 - ARM Cortex-A9 is an application grade processor, capable of running full operating systems such as Linux, while the programmable logic is based on Xilinx 7-series FPGA architecture.
 - architecture is completed by industry standard AXI interfaces, which provide high bandwidth, low latency connections between the two parts of the device.
 - system-on-a-board vs the system-on-chip (ASIC; System-on-Progammable-Chip is non ASIC comprised of HPS+FPGA)
-- INSERT FIGURE 1.1 HERE
+    - **INSERT FIGURE 1.1 thru 1.4 HERE**
+    - system-on-a-board
+    - system-on-chip
+    - System-on-Progammable-Chip is non ASIC comprised of HPS+FPGA (All-Programmable SoC (APSoC) is XILINX reference)
+        - Processing System (PS - supports software routines and/or operating systems) formed around a dual-core ARM Cortex-A9 processor
+        - Programmable Logic (PL - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
+        - AXI Bus (Advanced eXtensible Interface) - linking the PS and PL systems.
+
 - 
 - 
 - 
