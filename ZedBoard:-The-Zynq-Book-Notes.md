@@ -1,6 +1,7 @@
 ### Reference:
 [Zynq Book](http://www.zynqbook.com/) \
-[XILINX University](https://www.xilinx.com/support/university.html)
+[XILINX University](https://www.xilinx.com/support/university.html) \
+[xilinx-wiki.atlassian](https://xilinx-wiki.atlassian.net/wiki/spaces/A/overview)
 
 ### Chapter 1:
 #### Links
