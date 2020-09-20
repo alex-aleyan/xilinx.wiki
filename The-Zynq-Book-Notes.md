@@ -1,5 +1,6 @@
 ### Reference:
 [Zynq Book](http://www.zynqbook.com/)
+[XILINX University](https://www.xilinx.com/support/university.html)
 
 ### Chapter 1:
 - Zynq is that it combines a dual-core ARM Cortex-A9 processor [1] with traditional Field Programmable Gate Array (FPGA) logic fabric
@@ -13,8 +14,7 @@
         - Processing System (PS/HPS Arm Processor - supports software routines and/or operating systems) formed around a dual-core ARM Cortex-A9 processor
         - Programmable Logic (PL/FPGA - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
         - AXI Bus (Advanced eXtensible Interface) - linking the PS and PL systems.
-
-- 
+- IP-XACT - industry standard IP packaging format.
 - 
 - 
 - 
