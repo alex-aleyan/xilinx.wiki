@@ -10,8 +10,8 @@
     - system-on-a-board
     - system-on-chip
     - System-on-Progammable-Chip is non ASIC comprised of HPS+FPGA (All-Programmable SoC (APSoC) is XILINX reference)
-        - Processing System (PS - supports software routines and/or operating systems) formed around a dual-core ARM Cortex-A9 processor
-        - Programmable Logic (PL - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
+        - Processing System (PS/HPS Arm Processor - supports software routines and/or operating systems) formed around a dual-core ARM Cortex-A9 processor
+        - Programmable Logic (PL/FPGA - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
         - AXI Bus (Advanced eXtensible Interface) - linking the PS and PL systems.
 
 - 
