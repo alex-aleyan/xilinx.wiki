@@ -39,10 +39,42 @@
     - **memory interfaces**.
     - **interconnect**.
     - **clock generation circuitry**.
-- 
-- 
-- 
-- 
+- Application Processing Unit (APU)
+    - ** FIXME: Add Figure 2.3 here!!!**
+    - APU is primarily comprised of
+        - two ARM processing cores,
+        - NEON™ Media Processing Engine (MPE; 1 MPE per ARM Core)
+        - Floating Point Unit (FPU)
+        - Memory Management Unit (MMU)
+        - 32KB Level 1 cache memory (one L1 Cache per ARM Core; two sections for Instructions and Data).
+        - 512KB Level 2 cache memory (shared by all cores  thru the SCU Bridge).
+        - 256KB On Chip Memory (OCM; shared by all cores  thru the SCU Bridge)
+        - Snoop Control Unit (SCU) Bridge - bridges ARM Cores to shared L2 Cache and shared On Chip Memory, and also has some responsibility for interfacing with the PL, which is not depicted here.
+    - ARM Cortex-A9 can operate at up to 1GHz 
+    - **MMU** - translates between virtual and physical addresses (refer to Section 23.3).
+    - Snoop Control Unit (**SCU**) provides interfacing between the processors and Level 1 (Data) and Level 2 cache memories (ensuring cache coherency - managing the consistency of data across shared cache resources)
+    - SCU manages transactions between the PS and PL via the Accelerator Coherency Port (**ACP**);
+    - Timers and an interrupt controller located in the APU [8].
+    - Xilinx Software Development Kit (SDK) - provides support for ARM instructions and all necessary components to develop software for deployment on the ARM processor.
+    - SDK Compiler supports these instruction sets [5]:
+        - ARM (32-bit), 
+        - Thumb® instruction sets (32-bit)
+        - JAVA Byte codes (8-bit Java Virtual Machines)
+    - NEON Engine 
+        -provides Single Instruction Multiple Data (**SIMD**) facilities to enable strategic acceleration of media and DSP type algorithms [9].
+        - NEON instructions are an extension to the standard ARM instruction set.
+        - NEON instructions can be used explicitly or by inference via C (coding must follow expected form).
+        - NEON engine can accept multiple sets of input vectors, upon which the same operation is performed simultaneously to provide a corresponding set of output vectors.
+        - NEON supports a variety of data types including (double precision is not supported [9]):
+            - signed and unsigned integers.
+            - single precision floating point
+            -  half-precision floating point. 
+    - Floating Point Unit (FPU):
+        - referred to as Floating Point Extensions, or VFP Extensions (Vector Floating Point)
+        -
+        -
+        -
+        -
 - 
 - 
 - 
