@@ -13,7 +13,7 @@
 - **ARM Cortex-A9** is an application grade processor, capable of running full operating systems such as **Linux**, while the programmable logic is based on **Xilinx 7-series FPGA** architecture.
 - architecture is completed by industry standard **AXI** interfaces, which provide high bandwidth, low latency connections between the two parts of the device.
 - **system-on-a-board** vs **system-on-chip** (ASIC) vs **System-on-Progammable-Chip** (non ASIC comprised of **HPS+FPGA**)
-    - **INSERT FIGURE 1.1 thru 1.4 HERE**
+    - **FIXME: INSERT FIGURE 1.1 thru 1.4 HERE**
     - **system-on-a-board**
     - **system-on-chip**
     - **System-on-Progammable-Chip** is non-ASIC comprised of **HPS+FPGA** (**APSoC** - All-Programmable SoC; XILINX reference)
@@ -31,7 +31,15 @@
     - Programmable Logic (**PL**).
 - the alternative to a hard processor is a ‘soft’ processor - **Xilinx MicroBlaze**.
 - the presence of the **ARM processor** in the system does not preclude the use of soft processors.
-- 
+- Zynq processing system encompasses
+    - **FIXME: INSERT FIGURE 2.2 HERE!!!**
+    - Application Processing Unit (APU) (ARM processor + Processing Resources.
+    - peripheral interfaces
+    - cache memory
+    - memory interfaces
+    - interconnect
+    - clock generation circuitry
+ 
 - 
 - 
 - 
