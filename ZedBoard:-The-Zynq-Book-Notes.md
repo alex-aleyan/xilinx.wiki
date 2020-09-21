@@ -31,15 +31,14 @@
     - Programmable Logic (**PL**).
 - the alternative to a hard processor is a ‘soft’ processor - **Xilinx MicroBlaze**.
 - the presence of the **ARM processor** in the system does not preclude the use of soft processors.
-- Zynq processing system encompasses
+- Zynq processing system encompasses:
     - **FIXME: INSERT FIGURE 2.2 HERE!!!**
-    - Application Processing Unit (APU) (ARM processor + Processing Resources.
-    - peripheral interfaces
-    - cache memory
-    - memory interfaces
-    - interconnect
-    - clock generation circuitry
- 
+    - Application Processing Unit (**APU**: ARM processor + Processing Resources).
+    - **peripheral interfaces**.
+    - **cache memory**.
+    - **memory interfaces**.
+    - **interconnect**.
+    - **clock generation circuitry**.
 - 
 - 
 - 
