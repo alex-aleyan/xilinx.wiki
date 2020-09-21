@@ -89,13 +89,62 @@
         - SD (x2)
         - USB (x2)
         - GigE (x2)
+- Logic Fabric
+    - FIXME ADD FIGURE 2.5
+    - Zynq PL architeccture is based on the Artix®-7 and Kintex®-7 FPGA fabric.
+    - PL is composed of general purpose FPGA logic fabric (which is composed of **CLB** which is composed of 2 **slices**), and Input/Output Blocks (IOBs) for interfacing.
+        - **Configurable Logic Block (CLB)** [20] - each CLB is positioned next to a switch matrix and contains two logic slices
+            - **Slice** - composed of 4 Lookup Tables, 8 Flip-Flops, and other logic.
+                - **Lookup Table (LUT)** - can be used to implement (i) a combinatorial logic function of up to six inputs; a small Read Only Memory (ROM); a small Random Access Memory (Distributed RAM); or a shift register.
+                - **Flip-flop (FF)** - configurable as either FF or a Latch.
+        - **Switch Matrix** - provides inter **CLB** connectivity.
+        - Carry logic - comprises a chain of routes and multiplexers to link slices in a vertical column.
+        - IO Blocks - provide interfacing between the PL logic resources, and the physical device ‘pads’ used to connect to external circuitry.
+    - Special Devices:
+        - FIXME show figure 2.7
+        - Block RAM [23] - dense memory which 
+            - can implement Random Access Memory (RAM), Read Only Memory (ROM), and First In First Out (FIFO) buffers, while also supporting Error Correction Coding (ECC)
+            - can store up to 36Kb of information.
+            - configured as one 36Kb RAM, or two independent 18Kb RAMs
+            - Block RAMs can normally be clocked at the highest clock frequency supported by the device.
+        - DSP48E1 [17] - high-speed arithmetic.
+            - FIXME show FIGURE 2.8
+            - used to implement high-speed arithmetic on signals with medium to long arithmetic wordlengths (LUTs are only useful for implementing arithmetic operators for short wordlengths).
+            - primarily comprise a pre-adder/subtractor, multiplier, and post-adder/subtractor with logic unit.
+            - capable of SIMD processing, implementing 2 or 4 shorter addition/subtraction/accumulation operations of 24 or 12 bits, respectively
+            - supports all of the fundamental boolean operations: bit-wise NOT, AND, OR, NAND, NOR, XOR, and XNOR.
+            - contains pattern detector (not shown in the diagram) used to detect overflow, perform rounding according to a selection of schemes, and other functions.
+            - arithmetic wordlengths as shown can be extended by combining multiple DSP48E1s.
+            - DSP48E1s can be clocked at the maximum clock frequency of the device)
+            - often used to implement Finite Impulse Response filters - each DSP48E1 can implement two filter taps, and entire filters can be formed by cascading DSP48E1s together.
+    - General Purpose IO (IOBs a.k.a. SelectIO Resources)
+        - organised into banks of 50 IOBs
+        - each IOB contains one pad, which provides the physical connection to the outside world for a single input or output signal.
+        - I/O banks are categorized as (see [24]):
+            - High Performance (HP) - limited to voltages of 1.8V and are typically used for high-speed interfaces to memory and other chips).
+            - High Range (HR) - permit voltages of up to 3.3V and cater for a wider variety of IO standards.
+        - Both **single-ended** (requiring 1 IOB) and **differential signalling** (requiring 2 IOB) are supported.
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
         - 
         - 
         - 
         - 
         - 
     - 
-- 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
 - 
 - 
 - 
