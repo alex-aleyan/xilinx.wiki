@@ -27,10 +27,10 @@
 - **Zynq-7000 Technical Reference Manual**
 #### Notes:
 - architecture of the Zynq comprises two sections: 
-    - Processing System (PS).
-    - Programmable Logic (PL).
-- the alternative to a hard processor is a ‘soft’ processor - **Xilinx MicroBlaze**
-- the presence of the ARM processor in the system does not preclude the use of soft processors,
+    - Processing System (**PS**).
+    - Programmable Logic (**PL**).
+- the alternative to a hard processor is a ‘soft’ processor - **Xilinx MicroBlaze**.
+- the presence of the **ARM processor** in the system does not preclude the use of soft processors.
 - 
 - 
 - 
