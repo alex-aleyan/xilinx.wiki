@@ -117,29 +117,30 @@
             - arithmetic wordlengths as shown can be extended by combining multiple DSP48E1s.
             - DSP48E1s can be clocked at the maximum clock frequency of the device)
             - often used to implement Finite Impulse Response filters - each DSP48E1 can implement two filter taps, and entire filters can be formed by cascading DSP48E1s together.
-    - General Purpose IO (IOBs a.k.a. SelectIO Resources)
+    - General Purpose IO (**IOBs** a.k.a. SelectIO Resources)
         - organised into banks of 50 IOBs
         - each IOB contains one pad, which provides the physical connection to the outside world for a single input or output signal.
         - I/O banks are categorized as (see [24]):
             - High Performance (HP) - limited to voltages of 1.8V and are typically used for high-speed interfaces to memory and other chips).
             - High Range (HR) - permit voltages of up to 3.3V and cater for a wider variety of IO standards.
         - Both **single-ended** (requiring 1 IOB) and **differential signalling** (requiring 2 IOB) are supported.
+        - Each IOB includes an IOSERDES resource for programmable conversion between parallel and serial data formats (serialisation and deserialisation), of between 2 and 8 bits.
+    - GTX Transceivers:
+        - Hardened, high-speed communications interface blocks
+        - capable of supporting PCI Express (requires a second Hard IP block: a PCI Express block [22] and a BRAM), Serial RapidIO, SCSI and SATA.
+        - GTX Transceivers are implemented as quads (PLL, Tx-er, Rx-er)
+        - rates of up to 12.5Gbps
+        - used to create connections to networking equipment, hard disks, and further FPGA or Zynq devices.
         - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-    - 
-    - 
-    - 
-    - 
+    - XADC block
+        - features two separate 12-bit ADCs
+        - up to 1Msps sampling rate for external analog inputs.
+        - Control of the XADC is achieved using the PS-XADC interface block located within the PS - PS-XADC is programmable from software executing on the APU [18].
+    - Clocks
+        - PL receives four separate clock inputs from the PS
+        - PL has facilities to generate and distribute its own clock signals independently of the PS (FIXME: does it mean the clock can be sources fron on chip oscillators instead of using external oscillators???).
+    - JTAG ports
+        - TAG ports are provided in the PL section to facilitate configuration and debugging of the PL [33].
     - 
     - 
     - 
