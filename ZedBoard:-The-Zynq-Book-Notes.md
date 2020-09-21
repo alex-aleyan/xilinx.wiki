@@ -9,7 +9,7 @@
 [UG761 - AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug761_axi_reference_guide.pdf) \
 [UG1037 - Vivado AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug1037-vivado-axi-reference-guide.pdf)
 #### Notes:
-- Zynq is that it combines a **dual-core ARM Cortex-A9 processor** with traditional **Field Programmable Gate Array (FPGA)** logic fabric
+- Zynq is that it combines a **dual-core ARM Cortex-A9 processor** (ARM v7) with traditional **Field Programmable Gate Array (FPGA)** logic fabric.
 - **ARM Cortex-A9** is an application grade processor, capable of running full operating systems such as **Linux**, while the programmable logic is based on **Xilinx 7-series FPGA** architecture.
 - architecture is completed by industry standard **AXI** interfaces, which provide high bandwidth, low latency connections between the two parts of the device.
 - **system-on-a-board** vs **system-on-chip** (ASIC) vs **System-on-Progammable-Chip** (non ASIC comprised of **HPS+FPGA**)
@@ -71,11 +71,30 @@
             -  half-precision floating point. 
     - Floating Point Unit (FPU):
         - referred to as Floating Point Extensions, or VFP Extensions (Vector Floating Point)
-        -
-        -
-        -
-        -
-- 
+        - provides hardware acceleration of floating point operations
+        - supports single and double precision formats, with some additional support for half-precision and integer conversion.
+        - Zynq-7000 specifically uses the **r3p0** revision of the ARM Cortex-A9, which is based on the ARM v7-A architecture.
+- PS and external interfaces (not PL; certain connections can be made via the Extended MIO to the resources shared with PL):
+    - achieved primarily via the Multiplexed Input/Output (MIO; provides 54 pins of flexible, on demand connectivity).
+    - Available IO (see **Zynq-7000 Technical Reference Manual [33]**):
+        - GPIO
+        - buttons
+        - switches
+        - LEDs
+        - SPI (x2)
+        - I2C (x2)
+        - CAN (x2)
+        - UART (x2)
+        - GPIO (x2)
+        - SD (x2)
+        - USB (x2)
+        - GigE (x2)
+        - 
+        - 
+        - 
+        - 
+        - 
+    - 
 - 
 - 
 - 
