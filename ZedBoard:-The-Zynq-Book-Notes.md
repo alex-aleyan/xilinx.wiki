@@ -5,7 +5,7 @@
 
 ------
 ### Chapter 1:
-#### Links
+#### References:
 [UG761 - AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug761_axi_reference_guide.pdf) \
 [UG1037 - Vivado AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug1037-vivado-axi-reference-guide.pdf)
 #### Notes:
@@ -20,13 +20,17 @@
         - Processing System (**PS/HPS Arm Processor** - supports software routines and/or operating systems) formed around a **dual-core ARM Cortex-A9** processor.
         - Programmable Logic (**PL/FPGA** - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
         - **AXI Bus** (Advanced eXtensible Interface) - linking the PS and PL systems.
-- IP-XACT - industry standard IP packaging format.
+- **IP-XACT** - industry standard IP packaging format.
 ------
 ### Chapter 2:
-- 
-- 
-- 
-- 
+#### References:
+- **Zynq-7000 Technical Reference Manual**
+#### Notes:
+- architecture of the Zynq comprises two sections: 
+    - the Processing System (PS).
+    - Programmable Logic (PL).
+- the alternative to a hard processor is a ‘soft’ processor - **Xilinx MicroBlaze**
+- the presence of the ARM processor in the system does not preclude the use of soft processors,
 - 
 - 
 - 
