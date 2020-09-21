@@ -141,13 +141,21 @@
         - PL has facilities to generate and distribute its own clock signals independently of the PS (FIXME: does it mean the clock can be sources fron on chip oscillators instead of using external oscillators???).
     - JTAG ports
         - TAG ports are provided in the PL section to facilitate configuration and debugging of the PL [33].
-    - 
-    - 
-    - 
+- Processing System - Programmable Logic Interfaces:
+    - PS utilizes AXI interconnects/interfaces forming the bridge between the PS and PL (EMIO can also be used).
+    - **AXI4** (**A**dvanced e**X**tensible **I**nterface; ARM AMBA® 3.0 open standard) Standard.
+        - AXI4 [2] - memory-mapped interface: address is supplied followed by a data burst/beats transfer of up to 256 data words
+        - AXI4-Lite [2] - memory-mapped interface: address and single data word are transferred; supports only one data transfer per connection (no bursts)
+        - AXI4-Stream [1] - streaming non-memory-mapped interface: high-speed streaming data, supporting burst transfers of unrestricted size (no address mechanism).
+        - 
     - 
     - 
 - 
-- 
+    - 
+    - 
+    - 
+    - 
+    - 
 - 
 - 
 - 
