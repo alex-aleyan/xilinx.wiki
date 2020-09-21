@@ -33,7 +33,7 @@
 - the presence of the **ARM processor** in the system does not preclude the use of soft processors.
 - Zynq processing system encompasses:
     - **FIXME: INSERT FIGURE 2.2 HERE!!!**
-    - Application Processing Unit (**APU**: ARM processor + Processing Resources).
+    - **A**pplication **P**rocessing **U**nit (**APU**: ARM processor + Processing Resources).
     - **peripheral interfaces**.
     - **cache memory**.
     - **memory interfaces**.
