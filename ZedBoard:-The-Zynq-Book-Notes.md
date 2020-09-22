@@ -150,6 +150,7 @@
         - 
     - **AXI Interconnects and Interfaces** [33]:
         - FIXME add figure 2.9
+        - Internally to the **Processing System**, **AXI interfaces** are used within both the **ARM APU** (connecting **ARM Cores**, **Cache Memory** and **OCM** (256KB) via the **SCU**).
         - **Interconnect** - a switch which manages and directs traffic between attached AXI interfaces; the connections between these interconnects are also formed using AXI interfaces.
         - **Interfaces** - a point-to-point connection for passing data, addresses, and hand-shaking signals between master and slave clients within the system.
         - The PS-PL AXI Interface flavors:
@@ -166,7 +167,6 @@
             - **S_AXI_HP1** - High Performance Ports (AXI_HP) with read/write FIFOs; PL is the master (Note that AXI_HP interfaces are sometimes referred to as AXI Fifo Interfaces, or AFIs).
             - **S_AXI_HP2** - High Performance Ports (AXI_HP) with read/write FIFOs; PL is the master (Note that AXI_HP interfaces are sometimes referred to as AXI Fifo Interfaces, or AFIs).
             - **S_AXI_HP3** - High Performance Ports (AXI_HP) with read/write FIFOs; PL is the master (Note that AXI_HP interfaces are sometimes referred to as AXI Fifo Interfaces, or AFIs).
-        - Internally to the **Processing System**, **AXI interfaces** are used within both the **ARM APU** (connecting **ARM Cores**, **Cache Memory** and **OCM** (256KB) via the **SCU**).
         - 
         - 
     - 
