@@ -9,6 +9,23 @@
 [UG761 - AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug761_axi_reference_guide.pdf) \
 [UG1037 - Vivado AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug1037-vivado-axi-reference-guide.pdf)
 
+#### Notes:
+- Zynq is that it combines a **dual-core ARM Cortex-A9 processor** (ARM v7) with traditional **Field Programmable Gate Array (FPGA)** logic fabric.
+- **ARM Cortex-A9** is an application grade processor, capable of running full operating systems such as **Linux**, while the programmable logic is based on **Xilinx 7-series FPGA** architecture.
+- architecture is completed by industry standard **AXI** interfaces, which provide high bandwidth, low latency connections between the two parts of the device.
+- **system-on-a-board** vs **system-on-chip** (ASIC) vs **System-on-Progammable-Chip** (non ASIC comprised of **HPS+FPGA**)
+    - **FIXME: INSERT FIGURE 1.1 thru 1.4 HERE**
+    - **system-on-a-board**
+    - **system-on-chip**
+    - **System-on-Progammable-Chip** is non-ASIC comprised of **HPS+FPGA** (**APSoC** - All-Programmable SoC; XILINX reference)
+        - Processing System (**PS/HPS Arm Processor** - supports software routines and/or operating systems) formed around a **dual-core ARM Cortex-A9** processor.
+        - Programmable Logic (**PL/FPGA** - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
+        - **AXI Bus** (Advanced eXtensible Interface) - linking the PS and PL systems.
+- **IP-XACT** - industry standard IP packaging format.
+------
+### Chapter 2: Zynq Device
+#### Links (FIXME: cleanup the links):
+
 [1]ARM, “AMBA 4 AXI4-Stream Protocol Specification”, v1.0, March 2010. \
 Available: http://www.arm.com/products/system-ip/amba/ (then “Download Specifications”). \
 [2]ARM, “AMBA AXI and ACE Protocol Specification: AXI3, AXI4, and AXI-Lite, ACE and ACE-Lite”, February 2013. \
@@ -76,21 +93,6 @@ Available: http://www.xilinx.com/support/documentation/user_guides/ug585-Zynq-70
 [34]Y. Gosain and P. Palanichamy, “TrustZone Technology Support in Zynq-7000 All Programmable SoCs”, Xilinx White Paper, WP429, v1.0, May 2014. \
 Available: http://www.xilinx.com/support/documentation/white_papers/wp429-trustzone-zynq.pdf \
 
-#### Notes:
-- Zynq is that it combines a **dual-core ARM Cortex-A9 processor** (ARM v7) with traditional **Field Programmable Gate Array (FPGA)** logic fabric.
-- **ARM Cortex-A9** is an application grade processor, capable of running full operating systems such as **Linux**, while the programmable logic is based on **Xilinx 7-series FPGA** architecture.
-- architecture is completed by industry standard **AXI** interfaces, which provide high bandwidth, low latency connections between the two parts of the device.
-- **system-on-a-board** vs **system-on-chip** (ASIC) vs **System-on-Progammable-Chip** (non ASIC comprised of **HPS+FPGA**)
-    - **FIXME: INSERT FIGURE 1.1 thru 1.4 HERE**
-    - **system-on-a-board**
-    - **system-on-chip**
-    - **System-on-Progammable-Chip** is non-ASIC comprised of **HPS+FPGA** (**APSoC** - All-Programmable SoC; XILINX reference)
-        - Processing System (**PS/HPS Arm Processor** - supports software routines and/or operating systems) formed around a **dual-core ARM Cortex-A9** processor.
-        - Programmable Logic (**PL/FPGA** - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
-        - **AXI Bus** (Advanced eXtensible Interface) - linking the PS and PL systems.
-- **IP-XACT** - industry standard IP packaging format.
-------
-### Chapter 2:
 #### References:
 - **Zynq-7000 Technical Reference Manual**
 - [AMBA, AXI, AHB](https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture#Advanced_High-performance_Bus_(AHB))
@@ -251,9 +253,15 @@ Available: http://www.xilinx.com/support/documentation/white_papers/wp429-trustz
         - DMA interfacing signals.
 - Security - FIXME to be continued
     - 
+------
+### Chapter 3:
+#### Links (FIXME: cleanup the links):
+#### Notes:
+- 
     - 
+- 
     - 
-    - 
+- 
     - 
 - 
 - 
