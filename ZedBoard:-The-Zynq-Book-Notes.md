@@ -8,6 +8,74 @@
 #### References:
 [UG761 - AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug761_axi_reference_guide.pdf) \
 [UG1037 - Vivado AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug1037-vivado-axi-reference-guide.pdf)
+
+[1]ARM, “AMBA 4 AXI4-Stream Protocol Specification”, v1.0, March 2010. \
+Available: http://www.arm.com/products/system-ip/amba/ (then “Download Specifications”). \
+[2]ARM, “AMBA AXI and ACE Protocol Specification: AXI3, AXI4, and AXI-Lite, ACE and ACE-Lite”, February 2013. \
+Available: http://www.arm.com/products/system-ip/amba/ (then “Download Specifications”). \
+[3]ARM, “AMBA Open Specifications”, webpage. \
+Available: http://www.arm.com/products/system-ip/amba/amba-open-specifications.php \
+[4]ARM, “Architectures, Processors and Devices Development Article”, May 2009. \
+Available: \
+http://infocenter.arm.com/help/topic/com.arm.doc.dht0001a/DHT0001A_architecture_processors_and_devices.pdf \
+[5]ARM, “ARM Architecture Reference Manual: ARMv7-A and ARMv7-R edition”, July 2012. \
+Available: https://silver.arm.com/download/ARM_and_AMBA_Architecture/AR570-DA-70000-r0p0-00rel1/DDI0406C_b_arm_architecture_reference_manual.pdf (account sign in required) \
+[6]ARM white paper, “The ARM Cortex-A9 Processors”, v2.0, September 2009. \
+Available: http://www.arm.com/files/pdf/ARMCortexA-9Processors.pdf \
+[7]ARM, “Cortex-A9 Floating-Point Unit Technical Reference Manual”, revision r3p0, July 2011. \
+Available: \
+http://infocenter.arm.com/help/topic/com.arm.doc.ddi0408g/DDI0408G_cortex_a9_fpu_r3p0_trm.pdf \
+[8]ARM, “Cortex-A9 MPCore Technical Reference Manual”, revision r3p0, July 2011. \
+Available: \
+http://infocenter.arm.com/help/topic/com.arm.doc.ddi0407g/DDI0407G_cortex_a9_mpcore_r3p0_trm.pdf \
+[9]ARM, “Cortex-A9 NEON Media Processing Engine Technical Reference Manual”, revision r3p0, July 2011. Available: \
+http://infocenter.arm.com/help/topic/com.arm.doc.ddi0409g/DDI0409G_cortex_a9_neon_mpe_r3p0_trm.pdf \
+[10]Freescale Semiconductor, “Reference Manual - M68HC11” (Section 8. Synchronous Serial Peripheral Interface), Rev. 6.1, 2007. \
+Available: http://www.freescale.com/files/microcontrollers/doc/ref_manual/M68HC11RM.pdf \
+[11]“IEEE Standard for Floating-Point Arithmetic”, IEEE Computer Society, revision IEEE Std. 754-2008, August 2008. \
+[12]“IEEE Standard Test Access Port and Boundary-Scan Architecture”, IEEE Computer Society, revision IEEE Std. 1149.1-1990 including IEEE Std  \1149.1a-1993, February 1990 and June 1993. \
+[13]David A. Patterson and John L. Hennessy, Computer Architecture and Design: The Hardware / Software Interface, 4th Ed., Morgan Kaufmann, 2012. \
+[14]Philips, “I2C Bus Specification and User Manual”, UM10204, Rev. 5, October 2012. \
+Available: http://www.nxp.com/documents/user_manual/UM10204.pdf \
+[15]Qin, Leon, “Using NEON for Parallel Data Processing; Zynq-7000 Hardware Architecture”, Xilinx presentation, October 2012. \
+Available: http://www.xilinx.com/Attachment/53775/Neon_Introduction_for_Avnet_training.pdf \
+[16]R. Wilson, “Truth About Xilinx Love Affair with AMBA”, Electronics Weekly, 28th June 2010. \
+Available: http://www.electronicsweekly.com/articles/28/06/2010/48931/truth-about-xilinx-love-affair-with-amba.htm \
+[17]Xilinx, Inc., “7 Series DSP48E1 Slice User Guide”, UG479, v1.7, May 2014. \
+Available: http://www.xilinx.com/support/documentation/user_guides/ug479_7Series_DSP48E1.pdf \
+[18]Xilinx, Inc., “7 Series FPGAs and Zynq-7000 All Programmable SoC XADC Dual 12-Bit 1 MSPS Analog-to-Digital Converter User Guide”, UG480, v1.4, May 2014. \
+Available: http://www.xilinx.com/support/documentation/user_guides/ug480_7Series_XADC.pdf \
+[19]Xilinx, Inc., “7 Series FPGAs Clocking Resources User Guide”, UG472, v1.10, May 2014. \
+Available: http://www.xilinx.com/support/documentation/user_guides/ug472_7Series_Clocking.pdf \
+[20]Xilinx, Inc., “7 Series FPGAs Configurable Logic Block User Guide”, UG474, v1.5, August 2013. \
+Available: http://www.xilinx.com/support/documentation/user_guides/ug474_7Series_CLB.pdf \
+[21]Xilinx, Inc., “7 Series FPGAs GTX/GTH Transceivers User Guide”, UG476, v1.10, February 2014. \
+Available: http://www.xilinx.com/support/documentation/user_guides/ug476_7Series_Transceivers.pdf \
+[22]Xilinx, Inc., “7 Series FPGAs Integrated Block for PCI Express Product Guide”, PG054, v3.0, June 2014. Available: http://www.xilinx.com/support/documentation/ip_documentation/pcie_7x/v3_0/pg054-7series-pcie.pdf \
+[23]Xilinx, Inc., “7 Series FPGAs Memory Resources User Guide”, UG473, v1.10.1, May 2014. \
+Available: \
+http://www.xilinx.com/support/documentation/user_guides/ug473_7Series_Memory_Resources.pdf \
+[24]Xilinx, Inc., “7 Series FPGAs SelectIO Resources User Guide”, UG471, v1.4, May 2014. \
+Available: http://www.xilinx.com/support/documentation/user_guides/ug471_7Series_SelectIO.pdf \
+[25]Xilinx, Inc., “AXI Reference Guide”, UG761, v14.3, November 2012. \
+Available: http://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug761_axi_reference_guide.pdf \
+[26]Xilinx, Inc., “LogiCORE® IP 7 Series FPGAs Transceivers Wizard v2.6 User Guide”, UG769, June 2013. Available: http://www.xilinx.com/support/documentation/ip_documentation/gtwizard/v2_6/ug769_gtwizard.pdf \
+[27]Xilinx, Inc., “LogiCORE IP MicroBlaze Micro Controller System, Product Specification, DS865, v1.1, April 2012. \
+Available: http://www.xilinx.com/support/documentation/sw_manuals/xilinx14_1/ds865_microblaze_mcs.pdf \
+[28]Xilinx, Inc., “Security Solutions” webpage. \
+Available: http://www.xilinx.com/products/silicon-devices/soc/zynq-7000/security.html \
+[29]Xilinx, Inc., “Xilinx and ARM Announce Development Collaboration”, press release, 19th October 2009. Available: http://press.xilinx.com/2009-10-19-Xilinx-and-ARM-Announce-Development-Collaboration \
+[30]Xilinx, Inc., “Zynq-7000 All Programmable SoC Overview”, Preliminary Product Specification, DS190, v1.6, December 2013. \
+Available: http://www.xilinx.com/support/documentation/data_sheets/ds190-Zynq-7000-Overview.pdf \
+[31]Xilinx, Inc., “Zynq-7000 All Programmable SoC Packaging and Pinout Product Specification”, UG865, v1.3, November 2013. \
+Available: http://www.xilinx.com/support/documentation/user_guides/ug865-Zynq-7000-Pkg-Pinout.pdf \
+[32]Xilinx, Inc., “Zynq-7000 All Programmable SoCs Product Table”, XMP087, v1.7. \
+Available: http://www.xilinx.com/publications/prod_mktg/zynq7000/Zynq-7000-combined-product-table.pdf \
+[33]Xilinx, Inc., “Zynq-7000 Technical Reference Manual”, UG585, v1.7, February 2014. \
+Available: http://www.xilinx.com/support/documentation/user_guides/ug585-Zynq-7000-TRM.pdf \
+[34]Y. Gosain and P. Palanichamy, “TrustZone Technology Support in Zynq-7000 All Programmable SoCs”, Xilinx White Paper, WP429, v1.0, May 2014. \
+Available: http://www.xilinx.com/support/documentation/white_papers/wp429-trustzone-zynq.pdf \
+
 #### Notes:
 - Zynq is that it combines a **dual-core ARM Cortex-A9 processor** (ARM v7) with traditional **Field Programmable Gate Array (FPGA)** logic fabric.
 - **ARM Cortex-A9** is an application grade processor, capable of running full operating systems such as **Linux**, while the programmable logic is based on **Xilinx 7-series FPGA** architecture.
@@ -168,9 +236,20 @@
             - **S_AXI_HP2** - High Performance Ports (AXI_HP) with read/write FIFOs; PL is the master (Note that AXI_HP interfaces are sometimes referred to as AXI Fifo Interfaces, or AFIs).
             - **S_AXI_HP3** - High Performance Ports (AXI_HP) with read/write FIFOs; PL is the master (Note that AXI_HP interfaces are sometimes referred to as AXI Fifo Interfaces, or AFIs).
         - 
-        - 
-    - 
-- 
+    - EMIO Interfaces
+        - Allows connections from the PS to be routed through the PL to external interface.
+        - not all MIO interfaces are supported in EMIO
+        - the connections are arranged in two 32-bit banks.
+        - Interfaces routed through the EMIO can be used to
+            - FIXME ADD FIGURE 2.10
+            - directly connect the PS to the desired external pins of the PL (require entries in the constraints file) so EMIO can provide an additional 64 inputs, and 64 outputs with corresponding output enables.
+            - to allow PS to interface with peripheral block in the PL.
+    - Other PS-PL Signals that cross the PS-PL bounaries
+        - watchdog timers
+        - reset signals
+        - interrupts
+        - DMA interfacing signals.
+- Security - FIXME to be continued
     - 
     - 
     - 
