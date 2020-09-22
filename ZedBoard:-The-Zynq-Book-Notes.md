@@ -152,6 +152,10 @@
         - FIXME add figure 2.9
         - **Interconnect** - a switch which manages and directs traffic between attached AXI interfaces; the connections between these interconnects are also formed using AXI interfaces.
         - **Interfaces** - a point-to-point connection for passing data, addresses, and hand-shaking signals between master and slave clients within the system.
+        - The PS-PL AXI Interface flavors:
+            - **General Purpose AXI** - **32-bit data bus**, which is suitable for low and medium rate communications between the PL and PS. The interface is direct and does not include buffering.
+            - **Accelerator Coherency Port** - bus width of 64 bits; single asynchronous connection between the PL and the SCU within the APU. This port is used to achieve coherency between the APU caches and elements within the PL
+            - **High Performance Ports** - data width is either 32 or 64 bits; include FIFO buffers to accommodate “bursty” read and write behaviour, high rate communications between the PL and memory elements in the PS. 
         - PS and PL communicate via **9 AXI interfaces** (each composed of multiple channels)
             - **M_AXI_GP0** - General Purpose (AXI_GP); PS is the master.
             - **M_AXI_GP1** - General Purpose (AXI_GP); PS is the master.
