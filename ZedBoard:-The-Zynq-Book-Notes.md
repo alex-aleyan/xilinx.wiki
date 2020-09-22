@@ -256,6 +256,15 @@ Available: http://www.xilinx.com/support/documentation/white_papers/wp429-trustz
 ------
 ### Chapter 3:
 #### Links (FIXME: cleanup the links):
+[zedboard tutorials](http://www.zedboard.org/support/design/1521/11)
+
+[ug873-zynq-ctt.pdf](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2015_3/ug873-zynq-ctt.pdf) \
+[ug1165-zynq-embedded-design-tutorial.pdf](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2015_2/ug1165-zynq-embedded-design-tutorial.pdf) \
+[ug898-vivado-embedded-design.pdf](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2015_2/ug898-vivado-embedded-design.pdf) \
+[ug940-vivado-tutorial-embedded-design.pdf](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2015_2/ug940-vivado-tutorial-embedded-design.pdf)
+
+
+
 #### Notes:
 - 
     - 
