@@ -153,6 +153,15 @@
         - **Interconnect** - a switch which manages and directs traffic between attached AXI interfaces; the connections between these interconnects are also formed using AXI interfaces.
         - **Interfaces** - a point-to-point connection for passing data, addresses, and hand-shaking signals between master and slave clients within the system.
         - PS and PL communicate via **9 AXI interfaces** (each composed of multiple channels)
+            - M_AXI_GP0 - General Purpose (AXI_GP); PS is the master.
+            - M_AXI_GP1 - General Purpose (AXI_GP); PS is the master.
+            - S_AXI_GP0 - General Purpose (AXI_GP); PL is the master.
+            - S_AXI_GP1 - General Purpose (AXI_GP); PL is the master.
+            - S_AXI_ACP - Accelerator Coherency Port (ACP), cache coherent transaction; PL is the master.
+            - S_AXI_HP0 - High Performance Ports (AXI_HP) with read/write FIFOs; PL is the master (Note that AXI_HP interfaces are sometimes referred to as AXI Fifo Interfaces, or AFIs).
+            - S_AXI_HP1 - High Performance Ports (AXI_HP) with read/write FIFOs; PL is the master (Note that AXI_HP interfaces are sometimes referred to as AXI Fifo Interfaces, or AFIs).
+            - S_AXI_HP2 - High Performance Ports (AXI_HP) with read/write FIFOs; PL is the master (Note that AXI_HP interfaces are sometimes referred to as AXI Fifo Interfaces, or AFIs).
+            - S_AXI_HP3 - High Performance Ports (AXI_HP) with read/write FIFOs; PL is the master (Note that AXI_HP interfaces are sometimes referred to as AXI Fifo Interfaces, or AFIs).
         - Internally to the **Processing System**, **AXI interfaces** are used within both the **ARM APU** (connecting **ARM Cores**, **Cache Memory** and **OCM** (256KB) via the **SCU**).
         - 
         - 
@@ -180,8 +189,10 @@
 - 
 - 
 - 
-- 
-- 
+    - a
+
+
+
 - 
 - 
 - 
