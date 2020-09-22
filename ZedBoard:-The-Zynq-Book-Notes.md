@@ -144,16 +144,16 @@
 - **Processing System - Programmable Logic Interfaces**:
     - PS utilizes AXI interconnects/interfaces forming the bridge between the PS and PL (EMIO can also be used).
     - **AXI4** (**A**dvanced e**X**tensible **I**nterface; ARM AMBA® 3.0 open standard) Standard.
-        - AXI4 [2] - memory-mapped interface: address of the first data word is supplied followed by a data burst/beats transfer of up to 256 data words (slave calculates the addresses of the data words that follow the first data word).
-        - AXI4-Lite [2] - memory-mapped interface: address and single data word are transferred; supports only one data transfer per connection (no bursts)
-        - AXI4-Stream [1] - streaming non-memory-mapped interface: high-speed streaming data, supporting burst transfers of unrestricted size (no address mechanism).
+        - **AXI4** [2] - memory-mapped interface: address of the first data word is supplied followed by a data burst/beats transfer of up to 256 data words (slave calculates the addresses of the data words that follow the first data word).
+        - **AXI4-Lite** [2] - memory-mapped interface: address and single data word are transferred; supports only one data transfer per connection (no bursts)
+        - **AXI4-Stream** [1] - streaming non-memory-mapped interface: high-speed streaming data, supporting burst transfers of unrestricted size (no address mechanism).
         - 
-    - AXI Interconnects and Interfaces [33]:
+    - **AXI Interconnects and Interfaces** [33]:
         - FIXME add figure 2.9
-        - Interconnect - a switch which manages and directs traffic between attached AXI interfaces; the connections between these interconnects are also formed using AXI interfaces.
-        - Interfaces - a point-to-point connection for passing data, addresses, and hand-shaking signals between master and slave clients within the system.
-        - PS and PL communicate via 9 AXI interfaces (each composed of multiple channels)
-        - Internally to the processing system, AXI interfaces are used within both the ARM APU (connecting **ARM Cores**, **Cache Memory** and **OCM** (256KB) via the **SCU**).
+        - **Interconnect** - a switch which manages and directs traffic between attached AXI interfaces; the connections between these interconnects are also formed using AXI interfaces.
+        - **Interfaces** - a point-to-point connection for passing data, addresses, and hand-shaking signals between master and slave clients within the system.
+        - PS and PL communicate via **9 AXI interfaces** (each composed of multiple channels)
+        - Internally to the **Processing System**, **AXI interfaces** are used within both the **ARM APU** (connecting **ARM Cores**, **Cache Memory** and **OCM** (256KB) via the **SCU**).
         - 
         - 
     - 
