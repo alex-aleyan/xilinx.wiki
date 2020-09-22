@@ -126,23 +126,22 @@
             - High Range (HR) - permit voltages of up to 3.3V and cater for a wider variety of IO standards.
         - Both **single-ended** (requiring 1 IOB) and **differential signalling** (requiring 2 IOB) are supported.
         - Each IOB includes an IOSERDES resource for programmable conversion between parallel and serial data formats (serialisation and deserialisation), of between 2 and 8 bits.
-    - GTX Transceivers:
+    - **GTX Transceivers**:
         - Hardened, high-speed communications interface blocks
-        - capable of supporting PCI Express (requires a second Hard IP block: a PCI Express block [22] and a BRAM), Serial RapidIO, SCSI and SATA.
-        - GTX Transceivers are implemented as quads (PLL, Tx-er, Rx-er)
-        - rates of up to 12.5Gbps
-        - used to create connections to networking equipment, hard disks, and further FPGA or Zynq devices.
-        - 
-    - XADC block
-        - features two separate 12-bit ADCs
-        - up to 1Msps sampling rate for external analog inputs.
+        - capable of supporting **PCI Express** (requires a second Hard IP block: a **PCI Express block** [22] and a **BRAM**), **Serial RapidIO**, **SCSI** and **SATA**.
+        - **GTX Transceivers** are implemented as **quads** (each lane contains: **PLL** + **Tx-er** + **Rx-er**)
+        - rates of up to **12.5Gbps**.
+        - used to create connections to **networking equipment**, **ard disks**, and further **FPGA/Zynq** devices.
+    - **XADC block**:
+        - features two separate **12-bit ADC**s
+        - up to **1Msps sampling rate** for external analog inputs.
         - Control of the XADC is achieved using the PS-XADC interface block located within the PS - PS-XADC is programmable from software executing on the APU [18].
-    - Clocks
+    - **Clocks**:
         - PL receives four separate clock inputs from the PS
         - PL has facilities to generate and distribute its own clock signals independently of the PS (FIXME: does it mean the clock can be sources fron on chip oscillators instead of using external oscillators???).
-    - JTAG ports
+    - **JTAG ports**:
         - TAG ports are provided in the PL section to facilitate configuration and debugging of the PL [33].
-- Processing System - Programmable Logic Interfaces:
+- **Processing System - Programmable Logic Interfaces**:
     - PS utilizes AXI interconnects/interfaces forming the bridge between the PS and PL (EMIO can also be used).
     - **AXI4** (**A**dvanced e**X**tensible **I**nterface; ARM AMBA® 3.0 open standard) Standard.
         - AXI4 [2] - memory-mapped interface: address of the first data word is supplied followed by a data burst/beats transfer of up to 256 data words (slave calculates the addresses of the data words that follow the first data word).
