@@ -18,7 +18,9 @@ https://www.element14.com/community/community/designcenter/zedboardcommunity/zed
         <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.1.PNG" width="400"></kbd>
     - **system-on-chip** - typical microcontroller.
     - **System-on-Progammable-Chip** is non-ASIC comprised of **HPS+FPGA** (**APSoC** - All-Programmable SoC; XILINX reference):
-        <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.2.PNG" width="300"></kbd> <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.3.PNG" width="300"></kbd> <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.4.PNG" width="400"></kbd>
+        <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.2.PNG" width="300"></kbd>
+        <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.3.PNG" width="300"></kbd> 
+        <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.4.PNG" width="400"></kbd>
         - Processing System (**PS/HPS Arm Processor** - supports software routines and/or operating systems) formed around a **dual-core ARM Cortex-A9** processor.
         - Programmable Logic (**PL/FPGA** - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
         - **AXI Bus** (Advanced eXtensible Interface) - linking the PS and PL systems.
