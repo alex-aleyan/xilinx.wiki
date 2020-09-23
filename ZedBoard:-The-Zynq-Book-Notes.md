@@ -105,16 +105,16 @@ Available: http://www.xilinx.com/support/documentation/white_papers/wp429-trustz
     - Programmable Logic (**PL**).
 - the alternative to a hard processor (**Arm Cortex-A9**) is a ‘soft’ processor (**Xilinx MicroBlaze**).
 - the presence of the **ARM processor** in the system does not preclude the use of soft processors.
-- Zynq processing system encompasses:
-    - **FIXME: INSERT FIGURE 2.2 HERE!!!**
+- Zynq processing system encompasses: \
+    <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f2.2.PNG" width="800"></kbd>
     - **A**pplication **P**rocessing **U**nit (**APU**: ARM processor + Processing Resources).
     - **peripheral interfaces**.
     - **cache memory**.
     - **memory interfaces**.
     - **interconnect**.
     - **clock generation circuitry**.
-- Application Processing Unit (APU)
-    - ** FIXME: Add Figure 2.3 here!!!**
+- Application Processing Unit (APU) \
+    <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f2.3.PNG" width="600"></kbd>
     - APU is primarily comprised of
         - two ARM processing cores,
         - NEON™ Media Processing Engine (MPE; 1 MPE per ARM Core)
@@ -163,8 +163,8 @@ Available: http://www.xilinx.com/support/documentation/white_papers/wp429-trustz
         - SD (x2)
         - USB (x2)
         - GigE (x2)
-- Logic Fabric
-    - FIXME ADD FIGURE 2.5
+- Logic Fabric: \
+    <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f2.5.PNG" width="500"></kbd>
     - Zynq PL architeccture is based on the Artix®-7 and Kintex®-7 FPGA fabric.
     - PL is composed of general purpose FPGA logic fabric (which is composed of **CLB** which is composed of 2 **slices**), and Input/Output Blocks (IOBs) for interfacing.
         - **Configurable Logic Block (CLB)** [20] - each CLB is positioned next to a switch matrix and contains two logic slices
@@ -174,15 +174,15 @@ Available: http://www.xilinx.com/support/documentation/white_papers/wp429-trustz
         - **Switch Matrix** - provides inter **CLB** connectivity.
         - Carry logic - comprises a chain of routes and multiplexers to link slices in a vertical column.
         - IO Blocks - provide interfacing between the PL logic resources, and the physical device ‘pads’ used to connect to external circuitry.
-    - Special Devices:
-        - FIXME show figure 2.7
+    - Special Devices: \
+        <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f2.7.PNG" width="500"></kbd>
         - Block RAM [23] - dense memory which 
             - can implement Random Access Memory (RAM), Read Only Memory (ROM), and First In First Out (FIFO) buffers, while also supporting Error Correction Coding (ECC)
             - can store up to 36Kb of information.
             - configured as one 36Kb RAM, or two independent 18Kb RAMs
             - Block RAMs can normally be clocked at the highest clock frequency supported by the device.
-        - DSP48E1 [17] - high-speed arithmetic.
-            - FIXME show FIGURE 2.8
+        - DSP48E1 [17] - high-speed arithmetic: \
+            <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f2.8.PNG" width="500"></kbd>
             - used to implement high-speed arithmetic on signals with medium to long arithmetic wordlengths (LUTs are only useful for implementing arithmetic operators for short wordlengths).
             - primarily comprise a pre-adder/subtractor, multiplier, and post-adder/subtractor with logic unit.
             - capable of SIMD processing, implementing 2 or 4 shorter addition/subtraction/accumulation operations of 24 or 12 bits, respectively
@@ -221,8 +221,8 @@ Available: http://www.xilinx.com/support/documentation/white_papers/wp429-trustz
         - **AXI4-Lite** [2] - memory-mapped interface: address and single data word are transferred; supports only one data transfer per connection (no bursts)
         - **AXI4-Stream** [1] - streaming non-memory-mapped interface: high-speed streaming data, supporting burst transfers of unrestricted size (no address mechanism).
         - 
-    - **AXI Interconnects and Interfaces** [33]:
-        - FIXME add figure 2.9
+    - **AXI Interconnects and Interfaces** [33]: \
+        <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f2.9.PNG" width="500"></kbd>
         - Internally to the **Processing System**, **AXI interfaces** are used within both the **ARM APU** (connecting **ARM Cores**, **Cache Memory** and **OCM** (256KB) via the **SCU**).
         - **Interconnect** - a switch which manages and directs traffic between attached AXI interfaces; the connections between these interconnects are also formed using AXI interfaces.
         - **Interfaces** - a point-to-point connection for passing data, addresses, and hand-shaking signals between master and slave clients within the system.
@@ -245,8 +245,8 @@ Available: http://www.xilinx.com/support/documentation/white_papers/wp429-trustz
         - Allows connections from the PS to be routed through the PL to external interface.
         - not all MIO interfaces are supported in EMIO
         - the connections are arranged in two 32-bit banks.
-        - Interfaces routed through the EMIO can be used to
-            - FIXME ADD FIGURE 2.10
+        - Interfaces routed through the EMIO can be used to: \
+            <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f2.10.PNG" width="500"></kbd>
             - directly connect the PS to the desired external pins of the PL (require entries in the constraints file) so EMIO can provide an additional 64 inputs, and 64 outputs with corresponding output enables.
             - to allow PS to interface with peripheral block in the PL.
     - Other PS-PL Signals that cross the PS-PL bounaries
@@ -255,7 +255,6 @@ Available: http://www.xilinx.com/support/documentation/white_papers/wp429-trustz
         - interrupts
         - DMA interfacing signals.
 - Security - FIXME to be continued
-    - 
 ------
 ### Chapter 3:
 #### Links (FIXME: cleanup the links):
