@@ -10,14 +10,14 @@ https://www.element14.com/community/community/designcenter/zedboardcommunity/zed
 [UG1037 - Vivado AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug1037-vivado-axi-reference-guide.pdf)
 
 #### Notes:
-- Zynq is that it combines a **dual-core ARM Cortex-A9 ver r3p0** processor (ARM v7) with traditional **Field Programmable Gate Array (FPGA)** logic fabric.
+- Zynq is combines a **Dual-Core ARM Cortex-A9 ver r3p0** processor (ARM v7) **PS** with **Field Programmable Gate Array (FPGA) PL**.
 - **ARM Cortex-A9** is an application grade processor, capable of running full operating systems such as **Linux**, while the programmable logic is based on **Xilinx 7-series FPGA** architecture.
 - architecture is completed by industry standard **AXI** interfaces, which provide high bandwidth, low latency connections between the two parts of the device.
-- **system-on-a-board** vs **system-on-chip** (ASIC) vs **System-on-Progammable-Chip** (non ASIC comprised of **HPS+FPGA**)
+- **system-on-a-board** vs **system-on-chip** (ASIC) vs **System-on-Progammable-Chip** (non-ASIC comprised of **HPS+FPGA**)
     - **system-on-a-board**: \
         <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.1.PNG" width="400"></kbd>
-    - **system-on-chip** - typical microcontroller.
-    - **System-on-Progammable-Chip** is non-ASIC comprised of **HPS+FPGA** (**APSoC** - All-Programmable SoC; XILINX reference): \
+    - **system-on-chip** (completely ASIC) - typical microcontroller.
+    - **System-on-Progammable-Chip** is comprised of **HPS+FPGA** (**APSoC** - All-Programmable SoC; XILINX reference): \
         <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.2.PNG" width="300"></kbd>
         <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.3.PNG" width="300"></kbd> 
         <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.4.PNG" width="400"></kbd>
