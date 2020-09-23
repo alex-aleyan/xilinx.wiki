@@ -100,7 +100,7 @@ Available: http://www.xilinx.com/support/documentation/white_papers/wp429-trustz
 - architecture of the Zynq comprises two sections: 
     - Processing System (**PS**).
     - Programmable Logic (**PL**).
-- the alternative to a hard processor is a ‘soft’ processor - **Xilinx MicroBlaze**.
+- the alternative to a hard processor (**Arm Cortex-A9**) is a ‘soft’ processor (**Xilinx MicroBlaze**).
 - the presence of the **ARM processor** in the system does not preclude the use of soft processors.
 - Zynq processing system encompasses:
     - **FIXME: INSERT FIGURE 2.2 HERE!!!**
