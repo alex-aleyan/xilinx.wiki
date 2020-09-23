@@ -17,7 +17,7 @@ https://www.element14.com/community/community/designcenter/zedboardcommunity/zed
     - **system-on-a-board**: \
         <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.1.PNG" width="400"></kbd>
     - **system-on-chip** - typical microcontroller.
-    - **System-on-Progammable-Chip** is non-ASIC comprised of **HPS+FPGA** (**APSoC** - All-Programmable SoC; XILINX reference):
+    - **System-on-Progammable-Chip** is non-ASIC comprised of **HPS+FPGA** (**APSoC** - All-Programmable SoC; XILINX reference): \
         <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.2.PNG" width="300"></kbd>
         <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.3.PNG" width="300"></kbd> 
         <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.4.PNG" width="400"></kbd>
