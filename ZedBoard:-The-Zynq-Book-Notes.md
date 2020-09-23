@@ -10,7 +10,7 @@ https://www.element14.com/community/community/designcenter/zedboardcommunity/zed
 [UG1037 - Vivado AXI Reference Guide](https://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug1037-vivado-axi-reference-guide.pdf)
 
 #### Notes:
-- Zynq is that it combines a **dual-core ARM Cortex-A9 processor** (ARM v7) with traditional **Field Programmable Gate Array (FPGA)** logic fabric.
+- Zynq is that it combines a **dual-core ARM Cortex-A9 ver r3p0** processor (ARM v7) with traditional **Field Programmable Gate Array (FPGA)** logic fabric.
 - **ARM Cortex-A9** is an application grade processor, capable of running full operating systems such as **Linux**, while the programmable logic is based on **Xilinx 7-series FPGA** architecture.
 - architecture is completed by industry standard **AXI** interfaces, which provide high bandwidth, low latency connections between the two parts of the device.
 - **system-on-a-board** vs **system-on-chip** (ASIC) vs **System-on-Progammable-Chip** (non ASIC comprised of **HPS+FPGA**)
@@ -21,7 +21,7 @@ https://www.element14.com/community/community/designcenter/zedboardcommunity/zed
         <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.2.PNG" width="300"></kbd>
         <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.3.PNG" width="300"></kbd> 
         <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.4.PNG" width="400"></kbd>
-        - Processing System (**PS/HPS Arm Processor** - supports software routines and/or operating systems) formed around a **dual-core ARM Cortex-A9** processor.
+        - Processing System (**PS/HPS Arm Processor** - supports software routines and/or operating systems) formed around a **dual-core ARM Cortex-A9 ver r3p0** processor.
         - Programmable Logic (**PL/FPGA** - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
         - **AXI Bus** (Advanced eXtensible Interface) - linking the PS and PL systems.
 - **IP-XACT** - industry standard IP packaging format.
@@ -103,7 +103,7 @@ Available: http://www.xilinx.com/support/documentation/white_papers/wp429-trustz
 - architecture of the Zynq comprises two sections: 
     - Processing System (**PS**).
     - Programmable Logic (**PL**).
-- the alternative to a hard processor (**Arm Cortex-A9**) is a ‘soft’ processor (**Xilinx MicroBlaze**).
+- the alternative to a hard processor (**Arm Cortex-A9 ver r3p0**) is a ‘soft’ processor (**Xilinx MicroBlaze**).
 - the presence of the **ARM processor** in the system does not preclude the use of soft processors.
 - Zynq processing system encompasses: \
     <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f2.2.PNG" width="800"></kbd>
@@ -124,7 +124,7 @@ Available: http://www.xilinx.com/support/documentation/white_papers/wp429-trustz
         - 512KB Level 2 cache memory (shared by all cores  thru the SCU Bridge).
         - 256KB On Chip Memory (OCM; shared by all cores  thru the SCU Bridge)
         - Snoop Control Unit (SCU) Bridge - bridges ARM Cores to shared L2 Cache and shared On Chip Memory, and also has some responsibility for interfacing with the PL, which is not depicted here.
-    - ARM Cortex-A9 can operate at up to 1GHz 
+    - **ARM Cortex-A9 ver r3p0** can operate at up to 1GHz 
     - **MMU** - translates between virtual and physical addresses (refer to Section 23.3).
     - Snoop Control Unit (**SCU**) provides interfacing between the processors and Level 1 (Data) and Level 2 cache memories (ensuring cache coherency - managing the consistency of data across shared cache resources)
     - SCU manages transactions between the PS and PL via the Accelerator Coherency Port (**ACP**);
