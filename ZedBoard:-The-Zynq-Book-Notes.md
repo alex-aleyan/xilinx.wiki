@@ -14,14 +14,11 @@ https://www.element14.com/community/community/designcenter/zedboardcommunity/zed
 - **ARM Cortex-A9** is an application grade processor, capable of running full operating systems such as **Linux**, while the programmable logic is based on **Xilinx 7-series FPGA** architecture.
 - architecture is completed by industry standard **AXI** interfaces, which provide high bandwidth, low latency connections between the two parts of the device.
 - **system-on-a-board** vs **system-on-chip** (ASIC) vs **System-on-Progammable-Chip** (non ASIC comprised of **HPS+FPGA**)
-      [[https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.1.PNG]]
-      [[https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.2.PNG]]
-      [[https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.3.PNG]]
-      [[https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.4.PNG]]
-    - **FIXME: INSERT FIGURE 1.1 thru 1.4 HERE**
-    - **system-on-a-board**
-    - **system-on-chip**
-    - **System-on-Progammable-Chip** is non-ASIC comprised of **HPS+FPGA** (**APSoC** - All-Programmable SoC; XILINX reference)
+    - **system-on-a-board**: \
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.1.PNG" width="400">
+    - **system-on-chip** - typical microcontroller.
+    - **System-on-Progammable-Chip** is non-ASIC comprised of **HPS+FPGA** (**APSoC** - All-Programmable SoC; XILINX reference):
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.2.PNG" width="300"> <img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.3.PNG" width="300"> <img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.4.PNG" width="400">
         - Processing System (**PS/HPS Arm Processor** - supports software routines and/or operating systems) formed around a **dual-core ARM Cortex-A9** processor.
         - Programmable Logic (**PL/FPGA** - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
         - **AXI Bus** (Advanced eXtensible Interface) - linking the PS and PL systems.
