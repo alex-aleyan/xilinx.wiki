@@ -15,10 +15,10 @@ https://www.element14.com/community/community/designcenter/zedboardcommunity/zed
 - architecture is completed by industry standard **AXI** interfaces, which provide high bandwidth, low latency connections between the two parts of the device.
 - **system-on-a-board** vs **system-on-chip** (ASIC) vs **System-on-Progammable-Chip** (non ASIC comprised of **HPS+FPGA**)
     - **system-on-a-board**: \
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.1.PNG" width="400">
+        <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.1.PNG" width="400"></kbd>
     - **system-on-chip** - typical microcontroller.
     - **System-on-Progammable-Chip** is non-ASIC comprised of **HPS+FPGA** (**APSoC** - All-Programmable SoC; XILINX reference):
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.2.PNG" width="300"> <img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.3.PNG" width="300"> <img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.4.PNG" width="400">
+        <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.2.PNG" width="300"></kbd> <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.3.PNG" width="300"></kbd> <kbd><img src="https://github.com/alex-aleyan/xilinx/blob/master/zedboard/figures/f1.4.PNG" width="400"></kbd>
         - Processing System (**PS/HPS Arm Processor** - supports software routines and/or operating systems) formed around a **dual-core ARM Cortex-A9** processor.
         - Programmable Logic (**PL/FPGA** - ideal for implementing high-speed logic, arithmetic and data flow subsystems).
         - **AXI Bus** (Advanced eXtensible Interface) - linking the PS and PL systems.
