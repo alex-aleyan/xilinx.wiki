@@ -2,7 +2,7 @@
 [Zynq Book](http://www.zynqbook.com/) \
 [XILINX University](https://www.xilinx.com/support/university.html) \
 [xilinx-wiki.atlassian](https://xilinx-wiki.atlassian.net/wiki/spaces/A/overview) \
-https://www.element14.com/community/community/designcenter/zedboardcommunity/zedboard-training/technical-training-courses
+[element14](https://www.element14.com/community/community/designcenter/zedboardcommunity/zedboard-training/technical-training-courses)
 ------
 ### Chapter 1:
 #### References:
