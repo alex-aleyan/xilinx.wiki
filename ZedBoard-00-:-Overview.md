@@ -26,6 +26,7 @@
 - http://www.zedboard.org/content/training-and-videos
 - https://www.element14.com/community/community/designcenter/zedboardcommunity/zedboard-training?CMP=ZEDBOARD-COMMUNITY-MINIZED-TRAINING
 - https://reference.digilentinc.com/learn/programmable-logic/tutorials/zedboard-getting-started-with-zynq/start
+- https://reference.digilentinc.com/learn/programmable-logic/tutorials/start
 ### Features
 - Zynq®-7000 All Programmable SoC **XC7Z020-CLG484-1**
   - ARM dual-core Cortex A9 MPCores Processing System (**PS**; HPS Hard Processor System)
