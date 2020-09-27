@@ -34,6 +34,7 @@ Get Xilinx Document Navigator
 - **UG907** - 
 - **UG906** - [Design Analysis and (Timing) Closure Techniques](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug906-vivado-design-analysis.pdf). 
 - **UG908** - 
+- **UG945** - [Using Constraints Tutorial](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug945-vivado-using-constraints-tutorial.pdf)
 - **UG1291** -
 - **UG1290** - 
 - **UG1283** -  
