@@ -91,15 +91,20 @@
   1. DONE LED
   1. JTAG
 
-
 | Ref Designator | Description | Default Setting | Function |
 | -------------- | ----------- | --------------- | -------- |
 | JP1 | Microphone Input Bias | Open – No Electret Microphone | Short to enable Bias Voltage for Electret Microphone. Right Channel only |
 | JP2 | Vbus 5V Enable | Open – 5V Disconnected | Short to enable 5V output to USB OTG Connector, J13, for either Host or OTG modes. |
 | JP3 | USB Vbus Capacitor Setting | Open – Device Mode | Short for Host mode (>120uF). Open for Device or OTG modes (4.7uF). |
 | JP4 | CFGBVS Select | Not Populated | Pre-configuration I/O standard type for the dedicated configuration bank 0. Vcco_0 is 3.3V, Connected to 3.3V through a 10K resistor. This jumper connects to GND and should NOT be used. |
-
-
+| JP5 | PUDC Select | Not Populated | Active Low input enables internal pull-ups during configuration on all SelectIO pins. Connected to Vadj through 10K resistor. |
+| JP6 | PS_MIO0 Pull-Down | Short | Install for SD Card boot on CES silicon. |
+| JP7 | Boot_Mode[3]/MIO[2] | GND – Cascaded JTAG | JTAG Mode. GND cascades PS and PL JTAG chains. VCC makes JTAG chains independent. |
+| JP8,JP9,JP10 | Boot_Mode[0]/MIO[3],Boot_Mode[1]/MIO[4],Boot_Mode[2]/MIO[5] | 110 – SD Card | Boot Device Select See Zynq [Configuration Modes](add link here) |
+| JP11 | Boot_Mode[4]/MIO[6] | GND – PLL Used | PLL Select. GND uses PS PLLs. VCC bypasses internal PS PLLs |
+| JP12 | XADC Ferrite Bead Disable | Open | Short bypasses XADC-GND ferrite bead connection to board GND. |
+| JP13 | JTAG PS-RST | Open | Short connects JTAG PROG-RST to PS Reset. |
+| J18 | Vadj Select | 1.8V | Selects Vadj |
 
 
 
