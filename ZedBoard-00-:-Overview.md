@@ -90,3 +90,28 @@
   1. PROG SW
   1. DONE LED
   1. JTAG
+
+
+| Ref Designator | Description | Default Setting | Function |
+| -------------- | ----------- | --------------- | -------- |
+| JP1 | Microphone Input Bias | Open – No Electret Microphone | Short to enable Bias Voltage for Electret Microphone. Right Channel only |
+| JP2 | Vbus 5V Enable | Open – 5V Disconnected | Short to enable 5V output to USB OTG Connector, J13, for either Host or OTG modes. |
+| JP3 | USB Vbus Capacitor Setting | Open – Device Mode | Short for Host mode (>120uF). Open for Device or OTG modes (4.7uF). |
+| JP4 | CFGBVS Select | Not Populated | Pre-configuration I/O standard type for the dedicated configuration bank 0. Vcco_0 is 3.3V, Connected to 3.3V through a 10K resistor. This jumper connects to GND and should NOT be used. |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
