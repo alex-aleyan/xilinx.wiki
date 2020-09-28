@@ -99,8 +99,8 @@
 | JP4 | CFGBVS Select | Not Populated | Pre-configuration I/O standard type for the dedicated configuration bank 0. Vcco_0 is 3.3V, Connected to 3.3V through a 10K resistor. This jumper connects to GND and should NOT be used. |
 | JP5 | PUDC Select | Not Populated | Active Low input enables internal pull-ups during configuration on all SelectIO pins. Connected to Vadj through 10K resistor. |
 | JP6 | PS_MIO0 Pull-Down | Short | Install for SD Card boot on CES silicon. |
-| JP7 | Boot_Mode[3]/MIO[2] | GND – Cascaded JTAG | JTAG Mode. GND cascades PS and PL JTAG chains. VCC makes JTAG chains independent. |
-| JP8,JP9,JP10 | Boot_Mode[0]/MIO[3],Boot_Mode[1]/MIO[4],Boot_Mode[2]/MIO[5] | 110 – SD Card | Boot Device Select See Zynq [Configuration Modes](add link here) |
+| JP7 | Boot_Mode[3]/MIO[2] | GND – Cascaded JTAG, 3.3 - Independent JTAG | JTAG Mode. GND cascades PS and PL JTAG chains. VCC makes JTAG chains independent. |
+| JP10,JP9,JP8, | Boot_Mode[0]/MIO[5],Boot_Mode[2]/MIO[4],Boot_Mode[1]/MIO[3] | 000 - JTAG,<br> 100 – SD Card,<br> 110-SDcard | Boot Device Select See Zynq [Configuration Modes](add link here) |
 | JP11 | Boot_Mode[4]/MIO[6] | GND – PLL Used | PLL Select. GND uses PS PLLs. VCC bypasses internal PS PLLs |
 | JP12 | XADC Ferrite Bead Disable | Open | Short bypasses XADC-GND ferrite bead connection to board GND. |
 | JP13 | JTAG PS-RST | Open | Short connects JTAG PROG-RST to PS Reset. |
