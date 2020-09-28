@@ -2,9 +2,12 @@
 - [Zynq Geek: Zedboard - SDK HelloWorld Example](http://zedboard.org/content/zedboard-sdk-helloworld-example)
 - [Zynq_ZedBoard_Vivado_Workshop_ver1.0.pdf](http://www.zedboard.org/sites/default/files/design/Zynq_ZedBoard_Vivado_Workshop_ver1.0.pdf.zip)
 
-### Notes:
+### Setting up your environment:
 - Forget about windows. For some reason, Xilinx SDK has been struggling to find my hardware in Windows. Instead, do everything on CentOS. In VirtualBox settings for your guest OS: 
     - Enable USB Controller as USB 3.0 9xHCI) Controller
     - Hijack **2012 Cypress Semiconductor Cypress-USB2UART-Ver1.0g**
     - Hijack **Digilent USB Device[0900]**
+- When booting, make sure the ZedBoard PROG(J17) and UART (J14) cables are plugged in to your PC.
+- When running Vivado, make sure to launch with as sudo - otherwise the programmer does not see the board (FIXME: figure out why)
+### Notes:
 - 
