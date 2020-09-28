@@ -1,0 +1,2 @@
+- http://zedboard.org/content/zedboard-sdk-helloworld-example
+- Zynq_ZedBoard_Vivado_Workshop_ver1.0.pdf
