@@ -9,7 +9,7 @@
     - Hijack **Digilent USB Device[0900]**
 - When booting, make sure the ZedBoard PROG(J17) and UART (J14) cables are plugged in to your PC.
 - ISSUE: When running Vivado, make sure to launch with as sudo and the board powered up and conneccted - otherwise the programmer does not see the board (FIXME: figure out why)
-- Check if cable drivers are installed and install the drivers if not:
+- Check if cable drivers are installed and install the drivers if not ([source](https://forum.digilentinc.com/topic/4559-centos-vivado-xilinx-jtag-cable/)):
     - ```lsusb | grep future```
     - ```sudo <PATH_TO_VIVADO_INSTALLATION>/Vivado/<VERSION>/data/xicom/cable_drivers/lin64/install_script/install_drivers/install_drivers```
 ### Notes:
