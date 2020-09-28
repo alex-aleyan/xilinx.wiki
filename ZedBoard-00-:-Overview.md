@@ -106,7 +106,10 @@
 | JP13 | JTAG PS-RST | Open | Short connects JTAG PROG-RST to PS Reset. |
 | J18 | Vadj Select | 1.8V | Selects Vadj |
 
-
+| Xilinx TRM | MIO[6]<br>Boot_Mode[4] | MIO[5]<br>Boot_Mode[0] | MIO[4]<br>Boot_Mode[2] | MIO[3]<br>Boot_Mode[1] | MIO[2]<br>Boot_Mode[3] |
+| ---------- | ---------------------- | ---------------------- | ---------------------- | ---------------------- | ---------------------- |
+Cascaded JTAG | | | | | 0 |
+Independent JTAG | | | | | 1 |
 
 
 
