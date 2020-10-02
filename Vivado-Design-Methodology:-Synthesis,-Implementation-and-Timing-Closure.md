@@ -14,14 +14,21 @@
 - **WHS** = **W**orst **H**old **S**lack.
 - **THS** = **T**otal **H**old **S**lack (sum of the negative hold slack paths).
 - Keep in mind:
-  - At **Synthesis** (after Synthesis run is complete, but before Implementation is run):
+  - **At Synthesis** (after Synthesis run is complete, but before Implementation is run):
     - **Setup** violations: must be resolved thru timing constrains.
     - **Hold** violations: ignored and will be resolved by the tool during implementation thru introduction of delays into logic path.
-  - At **Implementation** (after Implementation run is complete) 
+  - **At Implementation** (after Implementation run is complete) 
     - **Hold** violation: should not occur at the completion of the implementation run.
     - **Setup** violations: ideally do not occur here; if occur, utilize logic optimization coding techniques in your design's code. 
-### Post-Synthesis
 
-```xilinx::designutils::report_failfast``` \
-**Flow Navigator -> Open Synthesized Design -> Report Clock Interactions** \
-**Flow Navigator -> Open Synthesized Design -> Report Timing Summary**
+### Post-Synthesis (see **At Synthesis** above):
+- ```xilinx::designutils::report_failfast```
+- **Flow Navigator -> Open Synthesized Design -> Report Clock Interactions**
+  - Check ```Timed (unsafe)``` - indicates issues with constrains.
+  - Check ```Partial False Path (unsafe)``` - indicates issues with constrains (CDC).
+- **Flow Navigator -> Open Synthesized Design -> Report Timing Summary**
+
+### Post-Implementation:
+- You must resolve Synthesis setup and Synthesis hold constrains prior launching Implementation.
+- No hold violations should exist after implementation is run (resolved by tool via routing delay insertions).
+- Resolve setup violations (See **At Implementation** above).
