@@ -3,10 +3,10 @@
 - **UG945** - [Using Constraints Tutorial](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug945-vivado-using-constraints-tutorial.pdf)
  - **UG949** - [Vivado Design Methodology](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug949-vivado-design-methodology.pdf)
 ### Notes :
-- WNS = Worst Negative Slack ([ref](https://www.xilinx.com/support/answers/51455.html)).
-- TNS = Total Negative Slack (sum of the negative slack paths).
-- WHS = Worst Hold Slack.
-- THS = Total Hold Slack (sum of the negative hold slack paths).
+- **WNS** = **W**orst **N**egative **S**lack ([ref](https://www.xilinx.com/support/answers/51455.html)).
+- **TNS** = **T**otal **N**egative **S**lack (sum of the negative slack paths).
+- **WHS** = **W**orst **H**old **S**lack.
+- **THS** = **T**otal **H**old **S**lack (sum of the negative hold slack paths).
 
 ### Post-Synthesis
 ```xilinx::designutils::report_failfast``` \
