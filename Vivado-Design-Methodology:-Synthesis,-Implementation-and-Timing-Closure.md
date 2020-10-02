@@ -29,6 +29,7 @@
 - **Flow Navigator -> Open Synthesized Design -> Report Timing Summary**
 
 ### Post-Implementation:
+- ```report_utilization -slr```
 - You must resolve Synthesis setup and Synthesis hold constrains prior launching Implementation.
 - No hold violations should exist after implementation is run (resolved by tool via routing delay insertions).
 - Resolve setup violations (See **At Implementation** above).
