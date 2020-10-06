@@ -14,6 +14,7 @@ Get Xilinx Document Navigator
 - **UG910** - [Getting Started](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug910-vivado-getting-started.pdf).
 - **UG892** - [Design Flows Overview(project mode; non-project mode)](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug892-vivado-design-flows-overview.pdf).
 - **UG893** - [Vivado IDE](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2018_1/ug893-vivado-ide.pdf).
+- **UG975** - [Vivado Quick Reference](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_2/ug975-vivado-quick-reference.pdf)
 - **UG894** - 
 - **UG895** - [System-Level Design Entry](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug895-vivado-system-level-design-entry.pdf) 
 - **UG896** - 
