@@ -13,4 +13,4 @@
     - ```lsusb | grep future```
     - ```sudo <PATH_TO_VIVADO_INSTALLATION>/Vivado/<VERSION>/data/xicom/cable_drivers/lin64/install_script/install_drivers/install_drivers```
 ### Notes:
-- 
+- Listing all board configurations ```regsub -all {\s+} [ get_board_parts ] \n```
