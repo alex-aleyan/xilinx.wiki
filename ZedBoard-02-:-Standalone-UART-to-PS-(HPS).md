@@ -14,3 +14,11 @@
     - ```sudo <PATH_TO_VIVADO_INSTALLATION>/Vivado/<VERSION>/data/xicom/cable_drivers/lin64/install_script/install_drivers/install_drivers```
 ### Notes:
 - Listing all board configurations ```regsub -all {\s+} [ get_board_parts ] \n```
+- Building PS on FPGA.
+    - FIXME: provide two method:
+        - via automated script.
+        - via manual procedure.
+- SDK Part
+    - **Flow Navigator->Open Implemented Design** (Gotta open Implemented Design before Exporting Hardware).
+    - **File->Export-> Export Hardware**
+    - **File->Launch SDK**
