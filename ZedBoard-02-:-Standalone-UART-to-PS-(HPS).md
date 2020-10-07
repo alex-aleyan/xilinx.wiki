@@ -18,7 +18,14 @@
     - FIXME: provide two method:
         - via automated script.
         - via manual procedure.
-- SDK Part
     - **Flow Navigator->Open Implemented Design** (Gotta open Implemented Design before Exporting Hardware).
     - **File->Export-> Export Hardware**
+        - ```write_hwdef -force  -file /opt/usr/admin/gitrepos/xilinx/zedboard/devel/projects/Zynq_ZedBoard_Vivado_Workshop/exerise_01/build_201007_131528/zedboard_base_proj.sdk/zedboard_top.hdf```
+- SDK Part
     - **File->Launch SDK**
+    - **File->New->Board Support Package**
+    - **File->New->Application Project**
+    - **SK Terminal -> + -> /dev/ttyACM0**
+    - **Xilinx -> Program FPGA**
+    - **Run -> Run As -> Launch On Hardware**
+    - Load software
