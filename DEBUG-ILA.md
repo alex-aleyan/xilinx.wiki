@@ -1,0 +1,5 @@
+- https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug936-vivado-tutorial-programming-debugging.pdf
+- https://www.so-logic.net/documents/knowledge/tutorial/Basic_EDK_Tutorial/converted_EDK/Basic_EDK_Tutorial5.html
+- http://web.mit.edu/6.111/www/f2017/handouts/labs/ila.html
+- https://www.element14.com/community/community/design-challenges/pathtoprogrammable/blog/2018/12/20/debugging-by-means-of-logic-analyzer-in-vivado
+- https://www.xilinx.com/support/documentation/ip_documentation/ila/v6_2/pg172-ila.pdf
