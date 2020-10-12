@@ -1,8 +1,8 @@
 ## Table of Contents
-- [ZedBoard 00 : Standalone UART to PS (HPS)](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-Tutorial:-Zynq-Workshop-for-Beginners#zedboard-00--standalone-uart-to-ps-hps)
+- [Standalone UART to PS (HPS)](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-Tutorial:-Zynq-Workshop-for-Beginners#standalone-uart-to-ps-hps)
 
 
-## ZedBoard 00 : Standalone UART to PS (HPS):
+## Standalone UART to PS (HPS):
 ### References:
 - [Zynq Geek: Zedboard - SDK HelloWorld Example](http://zedboard.org/content/zedboard-sdk-helloworld-example)
 - [Zynq_ZedBoard_Vivado_Workshop_ver1.0.pdf](http://www.zedboard.org/sites/default/files/design/Zynq_ZedBoard_Vivado_Workshop_ver1.0.pdf.zip)
