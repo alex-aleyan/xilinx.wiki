@@ -29,7 +29,7 @@
 - https://reference.digilentinc.com/learn/programmable-logic/tutorials/zedboard-getting-started-with-zynq/start
 - https://reference.digilentinc.com/learn/programmable-logic/tutorials/start
 ### Features
-- Zynq®-7000 All Programmable SoC **XC7Z020-CLG484-1**
+- Zynq®-7000 All Programmable SoC [**Artix-7: XC7Z020-CLG484-1**](https://www.xilinx.com/support/documentation/selection-guides/zynq-7000-product-selection-guide.pdf)
   - ARM dual-core Cortex A9 MPCores Processing System (**PS**; HPS Hard Processor System)
   - 7 series **85K PL**s (Programmable Logic Cells ; FPGA).
 - Configuration/Debug:
