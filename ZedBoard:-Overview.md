@@ -121,6 +121,7 @@ MIO Bank 501 | | | | | 1.8V |
 
 ### Constraints:
 #### Pin Cosntraints:
+[zedboard_master_XDC_RevC_D_v3.xdc](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/zedboard_master_XDC_RevC_D_v3.xdc)
 #### Clock Cosntraints:
 
 
