@@ -1,3 +1,9 @@
+## Table of Contents
+- [ZedBoard 00 : Standalone UART to PS (HPS)](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-00-:-Overview#study-plan---review-the-documents-below-in-the-next-order)
+- [Links](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-00-:-Overview#links)
+- [Features](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-00-%3A-Overview/#features)
+- [HPS vs FPGA](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-00-%3A-Overview/#hps-vs-fpga-peripherals)
+
 ## ZedBoard 00 : Standalone UART to PS (HPS):
 ### References:
 - [Zynq Geek: Zedboard - SDK HelloWorld Example](http://zedboard.org/content/zedboard-sdk-helloworld-example)
