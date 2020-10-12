@@ -119,6 +119,21 @@ PLL Bypassed | 1 | | | | |
 MIO Bank 500 | | | | | 3.3V |
 MIO Bank 501 | | | | | 1.8V |
 
+
+| Bank | Voltage (default) |
+| ---- | ----------------- |
+| **PS-Side** |  |
+| MIO Bank 0/500 | 3.3V |
+| MIO Bank 1/501 | 1.8V |
+| DDR | 1.5V |
+| **PL-Side** |  |
+| Bank 0 | 3.3V |
+| Bank 13 | 3.3V |
+| Bank 33 | 3.3V |
+| Bank 34 | Vadj (2.5V) |
+| Bank 35 | Vadj (2.5V) |
+
+
 ### Constraints:
 - [zynq-pins-deep-dive](http://zedboard.org/content/zynq-pins-deep-dive)
 - [ZedBoard_HW_UG_v2_2.pd](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/ZedBoard_HW_UG_v2_2.pdf)
