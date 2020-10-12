@@ -1,1 +1,1 @@
-ZedBoard Tutorial: Zynq Workshop for Beginners
+## ZedBoard 00 : Standalone UART to PS (HPS)
