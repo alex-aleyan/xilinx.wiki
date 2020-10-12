@@ -120,6 +120,8 @@ MIO Bank 500 | | | | | 3.3V |
 MIO Bank 501 | | | | | 1.8V |
 
 ### Constraints:
+- [zynq-pins-deep-dive](http://zedboard.org/content/zynq-pins-deep-dive)
+- [ZedBoard_HW_UG_v2_2.pd](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/ZedBoard_HW_UG_v2_2.pdf)
 #### Pin Cosntraints:
 [zedboard_master_XDC_RevC_D_v3.xdc](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/zedboard_master_XDC_RevC_D_v3.xdc)
 #### Clock Cosntraints:
