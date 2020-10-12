@@ -19,7 +19,7 @@
     - ```sudo <PATH_TO_VIVADO_INSTALLATION>/Vivado/<VERSION>/data/xicom/cable_drivers/lin64/install_script/install_drivers/install_drivers```
 ### Notes:
 - Listing all board configurations ```regsub -all {\s+} [ get_board_parts ] \n```
-- Building PS on FPGA.
+- PS on FPGA.
     - FIXME: provide two method:
         - via automated script (```vivado -mode batch -source do_build.tcl```).
         - via manual procedure.
