@@ -1,6 +1,6 @@
 ##### Table of Contents
 * [Study Plan](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard:-Overview#study-plan---review-the-documents-below-in-the-next-order)
-* [Links](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-00-:-Overview#links)
+* [Links](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard:-Overview#links)
 * [Features](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-00-%3A-Overview/#features)
 * [HPS vs FPGA](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-00-%3A-Overview/#hps-vs-fpga-peripherals)
 
