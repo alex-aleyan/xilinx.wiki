@@ -118,7 +118,9 @@ PLL Bypassed | 1 | | | | |
 MIO Bank 500 | | | | | 3.3V |
 MIO Bank 501 | | | | | 1.8V |
 
-
+### Constraints:
+#### Pin Cosntraints:
+#### Clock Cosntraints:
 
 
 
