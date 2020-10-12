@@ -21,7 +21,7 @@
 - Listing all board configurations ```regsub -all {\s+} [ get_board_parts ] \n```
 - Building PS on FPGA.
     - FIXME: provide two method:
-        - via automated script.
+        - via automated script (```vivado -mode batch -source do_build.tcl```).
         - via manual procedure.
     - **Flow Navigator->Open Implemented Design** (Gotta open Implemented Design before Exporting Hardware).
     - **File->Export-> Export Hardware**
