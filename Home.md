@@ -1,4 +1,9 @@
-Welcome to the xilinx wiki!
+##### Table of Contents
+* [Zedboard: Overview](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard:-Overview)
+* [ZedBoard: Book](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard:-The-Zynq-Book-Notes)
+* [Zedboard: Booting Linux](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard:-Boot-HPS-from-SD-card)
+* [ZedBoard: Zynq Workshop for Beginners](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard-Tutorial:-Zynq-Workshop-for-Beginners)
+
 
 ### Links:
 https://store.digilentinc.com/zedboard-zynq-7000-arm-fpga-soc-development-board/ \
