@@ -11,6 +11,6 @@
   signal reg_a std_logic_vector(15 downto 0)
   attribute mark_debug of reg_a: signal is "true";
   ```
-- Run **Synthesis**
-- Run **Setup Debug**
-- Run **Generate Bitstream** - very important to save the debug constraints upon pop-up!
+- Run **Synthesis->Run Synthesis**
+- Run **Synthesis->Setup Debug**
+- Run **PROGRAM AND DEBUG->Generate Bitstream** - very important to save the debug constraints upon pop-up!
