@@ -3,3 +3,14 @@
 - http://web.mit.edu/6.111/www/f2017/handouts/labs/ila.html
 - https://www.element14.com/community/community/design-challenges/pathtoprogrammable/blog/2018/12/20/debugging-by-means-of-logic-analyzer-in-vivado
 - https://www.xilinx.com/support/documentation/ip_documentation/ila/v6_2/pg172-ila.pdf
+
+### Procedure:
+- Add ```mark_debug``` **attributes** to your code. Example:
+  ```
+  attribute MARK_DEBUG : string;
+  signal reg_a std_logic_vector(15 downto 0)
+  attribute mark_debug of reg_a: signal is "true";
+  ```
+- Run **Synthesis**
+- Run **Setup Debug**
+- Run **Generate Bitstream** - very important to save the debug constraints upon pop-up!
