@@ -32,6 +32,8 @@
 - ```report_utilization -slr```
 - ```open_run impl_4; phys_opt_design``` if WNS is small, it will do another round of physical optimization and report any improvements. Keep running it until it passes or it reports no additional improvements to timing.
   - Upon completion: ```report_timing_summary -name timing_summary_2```
+  - ```write_dcp``` - help write_dcp
+  - ```write_bistream```
 - You must resolve Synthesis setup and Synthesis hold constrains prior launching Implementation.
 - No hold violations should exist after implementation is run (resolved by tool via routing delay insertions).
 - Resolve setup violations (See **At Implementation** above).
