@@ -1,0 +1,3 @@
+- https://www.digikey.com/en/products/detail/maxim-integrated/MAX31723PMB1/3758887
+- https://datasheets.maximintegrated.com/en/ds/MAX31723PMB1.pdf
+- https://pdfserv.maximintegrated.com/en/an/UG5483.pdf
