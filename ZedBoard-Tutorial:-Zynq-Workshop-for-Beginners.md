@@ -17,7 +17,7 @@
 - Check if cable drivers are installed and install the drivers if not ([source](https://forum.digilentinc.com/topic/4559-centos-vivado-xilinx-jtag-cable/)):
     - ```lsusb | grep future```
     - ```sudo <PATH_TO_VIVADO_INSTALLATION>/Vivado/<VERSION>/data/xicom/cable_drivers/lin64/install_script/install_drivers/install_drivers```
-### Exercise 1 - Getting something (anything!) working
+## Exercise 1 - Getting something (anything!) working
 - Listing all board configurations ```regsub -all {\s+} [ get_board_parts ] \n```
 - PS on FPGA.
     - FIXME: provide two method:
