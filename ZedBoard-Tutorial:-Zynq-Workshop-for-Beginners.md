@@ -34,7 +34,8 @@
     - **Xilinx -> Program FPGA**
     - **Run -> Run As -> Launch On Hardware**
     - Load software
-## Exercise 02
+## Exercise 2
+Same as Exercise01 but replace the content of helloworld.c with:
 ``` 
 #include <stdio.h>
 #include "platform.h"
