@@ -34,7 +34,59 @@
     - **Xilinx -> Program FPGA**
     - **Run -> Run As -> Launch On Hardware**
     - Load software
-## ZedBoard 01: ??? 
+## Exercise 02
+``` 
+#include <stdio.h>
+#include "platform.h"
+
+#include "xgpiops.h"
+#include "xparameters.h"
+
+int main()
+{
+	// typedef struct {
+	// 	   u16 DeviceId;		/**< Unique ID of device */
+	// 	   u32 BaseAddr;		/**< Register base address */
+	// } XGpioPs_Config;
+
+	XGpioPs_Config * xgpio_config_p ;
+
+	// typedef struct {
+	// 	   XGpioPs_Config  GpioConfig;	 /**< Device configuration */
+	// 	   u32             IsReady;		 /**< Device is initialized and ready */
+	// 	   XGpioPs_Handler Handler;	     /**< Status handlers for all banks */
+	// 	   void            *CallBackRef; /**< Callback ref for bank handlers */
+	// 	   u32             Platform;	 /**< Platform data */
+	// 	   u32             MaxPinNum;	 /**< Max pins in the GPIO device */
+	// 	   u8              MaxBanks;	 /**< Max banks in a GPIO device */
+	//     u32             PmcGpio;      /**< Flag for accessing PS GPIO for versal*/
+	// } XGpioPs;
+
+	XGpioPs xgpiops_p ;
+
+	int status, led = 0;
+
+    init_platform();
+
+    printf("Hello World\n\r");
+
+    xgpio_config_p = XGpioPs_LookupConfig(XPAR_PS7_GPIO_0_DEVICE_ID);
+
+    status = XGpioPs_CfgInitialize(&xgpiops_p, xgpio_config_p, xgpio_config_p->BaseAddr);
+    //status = XGpioPs_CfgInitialize(&xgpiops_p, xgpio_config_p, (*xgpio_config_p).BaseAddr);
+
+    XGpioPs_SetDirectionPin( &xgpiops_p, 7, 1) ;
+
+    while(1){
+            for (int count=0; count < 20000000; count++){}
+            XGpioPs_WritePin( &xgpiops_p, 7, 0 );
+            for (int count=0; count < 20000000; count++){}
+            XGpioPs_WritePin( &xgpiops_p, 7, 1 );
+    }
+    //cleanup_platform();
+    return 0;
+}
+```
 ## Exercise 9 - Talking to external components
 - Links:
   - https://www.digikey.com/en/products/detail/maxim-integrated/MAX31723PMB1/3758887
