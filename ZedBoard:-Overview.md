@@ -4,6 +4,7 @@
 * [Features](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard:-Overview#features)
 * [HPS vs FPGA](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard:-Overview#hps-vs-fpga-peripherals)
 * [Constraints](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard:-Overview#constraints)
+* [Pmod Modules](https://reference.digilentinc.com/reference/pmod/pmodcan/start?_ga=2.192326253.636022365.1603979226-1778928329.1600451749)
 
 ### Study Plan - review the documents below in the next order:
 1. glance thru these docs first:
