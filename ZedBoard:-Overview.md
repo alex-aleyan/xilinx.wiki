@@ -141,6 +141,9 @@ MIO Bank 501 | | | | | 1.8V |
 [zedboard_master_XDC_RevC_D_v3.xdc](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/zedboard_master_XDC_RevC_D_v3.xdc)
 #### Clock Cosntraints:
 
+### Pmod Modules
+- CAN:
+  - [CAN Pmod Modules](https://reference.digilentinc.com/reference/pmod/pmodcan/start?_ga=2.192326253.636022365.1603979226-1778928329.1600451749)
 
 
 
