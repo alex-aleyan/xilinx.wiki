@@ -144,6 +144,9 @@ MIO Bank 501 | | | | | 1.8V |
 
 ### Pmod Modules
 - CAN:
+  - https://forum.digilentinc.com/topic/4899-using-canbus-on-the-zynq-7000-board/
+  - http://zedboard.org/content/gpiocan-pins-zedboard
+  - https://www.xilinx.com/support/answers/55133.html
   - [CAN Pmod Modules](https://reference.digilentinc.com/reference/pmod/pmodcan/start?_ga=2.192326253.636022365.1603979226-1778928329.1600451749)
 
 
