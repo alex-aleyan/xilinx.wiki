@@ -17,7 +17,8 @@
     - [The_Zyng_Book_Tutorials_Aug_15.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/The_Zyng_Book_Tutorials_Aug_15.pdf).
     - [ug1165-zynq-embedded-design-tutorial.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/ug1165-zynq-embedded-design-tutorial.pdf).
 1. This book is long, so read it in parallel with (**3**):
-    - [The_Zyng_Book_ebook_3.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/The_Zyng_Book_ebook_3.pdf) ([The_Zynq_Book_Tutorial_Sources_Aug_15.zip](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/The_Zynq_Book_Tutorial_Sources_Aug_15.zip)) 1. Another good tutorial - https://www.beyond-circuits.com/wordpress/tutorial/
+    - [The_Zyng_Book_ebook_3.pdf](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/The_Zyng_Book_ebook_3.pdf) ([The_Zynq_Book_Tutorial_Sources_Aug_15.zip](https://github.com/alex-aleyan/xilinx/blob/master/zedboard/docs/The_Zynq_Book_Tutorial_Sources_Aug_15.zip)). 
+1. Another good tutorial - https://www.beyond-circuits.com/wordpress/tutorial/
 ### Links:
 - https://store.digilentinc.com/zedboard-zynq-7000-arm-fpga-soc-development-board/
 - https://reference.digilentinc.com/reference/programmable-logic/zedboard/start?redirect=1
