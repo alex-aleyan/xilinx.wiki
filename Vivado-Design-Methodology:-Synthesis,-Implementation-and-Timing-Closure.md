@@ -26,6 +26,7 @@
 - **Flow Navigator -> Open Synthesized Design -> Report Clock Interactions**
   - Check ```Timed (unsafe)``` - indicates issues with constraints.
   - Check ```Partial False Path (unsafe)``` - indicates issues with constrains (CDC).
+  - Resolve any negative **WNS** but ignore **WHS** (resolved during implementation by the tool by utilizing delay insertion).
 - **Flow Navigator -> Open Synthesized Design -> Report Timing Summary**
 
 ### Post-Implementation:
