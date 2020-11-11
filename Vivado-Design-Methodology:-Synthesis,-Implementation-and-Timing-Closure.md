@@ -24,7 +24,7 @@
 ### Post-Synthesis (see **At Synthesis** above):
 - ```xilinx::designutils::report_failfast```
 - **Flow Navigator -> Open Synthesized Design -> Report Clock Interactions**
-  - Check ```Timed (unsafe)``` - indicates issues with constrains.
+  - Check ```Timed (unsafe)``` - indicates issues with constraints.
   - Check ```Partial False Path (unsafe)``` - indicates issues with constrains (CDC).
 - **Flow Navigator -> Open Synthesized Design -> Report Timing Summary**
 
