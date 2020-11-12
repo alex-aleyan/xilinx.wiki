@@ -22,7 +22,8 @@
     - **Setup** violations: ideally do not occur here; if occur, utilize logic optimization coding techniques in your design's code. 
 
 ### Post-Synthesis (see **At Synthesis** above):
-- **Flow Navigator -> Open Synthesized Design -> Report DRC**
+- Perform
+  - Design Rule Check**Flow Navigator -> Open Synthesized Design -> Report DRC**
   - https://www.xilinx.com/video/hardware/running-design-rule-checks-drcs-in-vivado.html
 - ```xilinx::designutils::report_failfast```
 - **Flow Navigator -> Open Synthesized Design -> Report Clock Interactions**
