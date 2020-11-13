@@ -41,3 +41,10 @@
 - You must resolve Synthesis setup and Synthesis hold constrains prior launching Implementation.
 - No hold violations should exist after implementation is run (resolved by tool via routing delay insertions).
 - Resolve setup violations (See **At Implementation** above).
+- ```Router failed to resolve global congestion```
+  - Useful links:
+    - https://forums.xilinx.com/t5/Implementation/ERROR-Route-35-368-Router-failed-to-resolve-global-congestion/td-p/1111036
+    - https://forums.xilinx.com/t5/Design-and-Debug-Techniques-Blog/Improving-QoR-with-report-qor-suggestions-in-Vivado/ba-p/1033308
+    - https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_2/ug949-vivado-design-methodology.pdf#page=258
+    - https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_2/ug1292-ultrafast-timing-closure-quick-reference.pdf
+  - report_design_analysis, report_utilization, report_high_fanout_nets & xilinx::designutils::report_failfast
