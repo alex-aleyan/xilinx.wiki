@@ -31,6 +31,12 @@
   - Check ```Partial False Path (unsafe)``` - indicates issues with constrains (CDC).
   - Resolve any negative **WNS** but ignore **WHS** (resolved during implementation by the tool by utilizing delay insertion).
 - **Flow Navigator -> Open Synthesized Design -> Report Timing Summary**
+### Typical Implementation Strategies to explore:
+- Default / High Performance synthesis strategies
+- Performance_ExploreWithRemap
+- Congestion_SSI_SpreadLogic_Low
+- Congestion_SSI_SpreadLogic_High
+
 
 ### Post-Implementation:
 - ```report_utilization -slr```
