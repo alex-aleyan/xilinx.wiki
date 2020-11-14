@@ -93,6 +93,8 @@ int main()
 - Start with exercise 2
 - 
 
+## Exercise 4
+- [Link addressing the issue with SCLK](https://forums.xilinx.com/t5/Processor-System-Design-and-AXI/AXI-SPI-output-ports/td-p/826560)
 ## Exercise 9 - Talking to external components
 - Links:
   - https://www.digikey.com/en/products/detail/maxim-integrated/MAX31723PMB1/3758887
