@@ -95,6 +95,53 @@ int main()
 
 ## Exercise 4
 - ISSUE: In **AXI QUAD SPI** instance, uncheck the **Enable STARTUP Primitive**: [Link addressing the issue with SCLK](https://forums.xilinx.com/t5/Processor-System-Design-and-AXI/AXI-SPI-output-ports/td-p/826560)
+- Script from block design:
+```
+update_compile_order -fileset sources_1
+open_bd_design {/opt/usr/admin/gitrepos/xilinx/zedboard/devel/projects/Zynq_ZedBoard_Vivado_Workshop/exerise_04/build_201118_092207/zedboard_ex01.srcs/sources_1/bd/design_1/design_1.bd}
+startgroup
+endgroup
+startgroup
+set_property -dict [list CONFIG.PCW_USE_FABRIC_INTERRUPT {1} CONFIG.PCW_IRQ_F2P_INTR {1}] [get_bd_cells processing_system7_0]
+endgroup
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:axi_gpio:2.0 axi_gpio_0
+endgroup
+set_property location {2.5 764 -51} [get_bd_cells axi_gpio_0]
+set_property location {2.5 983 239} [get_bd_cells axi_gpio_0]
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:axi_quad_spi:3.2 axi_quad_spi_0
+endgroup
+set_property location {2 978 339} [get_bd_cells axi_quad_spi_0]
+set_property location {2 973 181} [get_bd_cells axi_gpio_0]
+set_property location {2 1042 374} [get_bd_cells axi_quad_spi_0]
+set_property location {2 1028 376} [get_bd_cells axi_quad_spi_0]
+set_property location {2 1063 378} [get_bd_cells axi_quad_spi_0]
+set_property location {2 965 188} [get_bd_cells axi_gpio_0]
+set_property -dict [list CONFIG.C_GPIO_WIDTH {16} CONFIG.C_INTERRUPT_PRESENT {0}] [get_bd_cells axi_gpio_0]
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+set_property -dict [list CONFIG.C_USE_STARTUP {0} CONFIG.C_USE_STARTUP_INT {0}] [get_bd_cells axi_quad_spi_0]
+startgroup
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/processing_system7_0/FCLK_CLK0 (100 MHz)} Clk_slave {Auto} Clk_xbar {Auto} Master {/processing_system7_0/M_AXI_GP0} Slave {/axi_gpio_0/S_AXI} intc_ip {New AXI Interconnect} master_apm {0}}  [get_bd_intf_pins axi_gpio_0/S_AXI]
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+Slave segment </axi_gpio_0/S_AXI/Reg> is being mapped into address space </processing_system7_0/Data> at <0x4120_0000 [ 64K ]>
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/processing_system7_0/FCLK_CLK0 (100 MHz)} Clk_slave {Auto} Clk_xbar {Auto} Master {/processing_system7_0/M_AXI_GP0} Slave {/axi_quad_spi_0/AXI_LITE} intc_ip {New AXI Interconnect} master_apm {0}}  [get_bd_intf_pins axi_quad_spi_0/AXI_LITE]
+Slave segment </axi_quad_spi_0/AXI_LITE/Reg> is being mapped into address space </processing_system7_0/Data> at <0x41E0_0000 [ 64K ]>
+endgroup
+connect_bd_net [get_bd_pins axi_quad_spi_0/ext_spi_clk] [get_bd_pins processing_system7_0/FCLK_CLK0]
+set_property location {3.5 1568 608} [get_bd_cells axi_quad_spi_0]
+set_property location {4 1551 220} [get_bd_cells axi_gpio_0]
+set_property location {3 1027 540} [get_bd_cells ps7_0_axi_periph]
+set_property location {2 679 528} [get_bd_cells rst_ps7_0_100M]
+set_property location {2 594 490} [get_bd_cells rst_ps7_0_100M]
+connect_bd_net [get_bd_pins axi_quad_spi_0/ip2intc_irpt] [get_bd_pins processing_system7_0/IRQ_F2P]
+set_property location {3 1048 250} [get_bd_cells ps7_0_axi_periph]
+set_property location {3 1041 402} [get_bd_cells ps7_0_axi_periph]
+set_property location {2 680 663} [get_bd_cells rst_ps7_0_100M]
+set_property location {2 656 430} [get_bd_cells rst_ps7_0_100M]
+make_wrapper -files [get_files /opt/usr/admin/gitrepos/xilinx/zedboard/devel/projects/Zynq_ZedBoard_Vivado_Workshop/exerise_04/build_201118_092207/zedboard_ex01.srcs/sources_1/bd/design_1/design_1.bd] -top
+```
+
 ## Exercise 9 - Talking to external components
 - Links:
   - https://www.digikey.com/en/products/detail/maxim-integrated/MAX31723PMB1/3758887
