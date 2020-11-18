@@ -140,6 +140,10 @@ set_property location {3 1041 402} [get_bd_cells ps7_0_axi_periph]
 set_property location {2 680 663} [get_bd_cells rst_ps7_0_100M]
 set_property location {2 656 430} [get_bd_cells rst_ps7_0_100M]
 make_wrapper -files [get_files /opt/usr/admin/gitrepos/xilinx/zedboard/devel/projects/Zynq_ZedBoard_Vivado_Workshop/exerise_04/build_201118_092207/zedboard_ex01.srcs/sources_1/bd/design_1/design_1.bd] -top
+startgroup
+apply_bd_automation -rule xilinx.com:bd_rule:board -config { Board_Interface {btns_5bits} Manual_Source {Auto}}  [get_bd_intf_pins axi_gpio_0/GPIO]
+apply_bd_automation -rule xilinx.com:bd_rule:board -config { Manual_Source {Auto}}  [get_bd_intf_pins axi_quad_spi_0/SPI_0]
+endgroup
 ```
 
 ## Exercise 9 - Talking to external components
