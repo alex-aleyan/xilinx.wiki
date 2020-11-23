@@ -97,45 +97,38 @@ int main()
 - ISSUE: In **AXI QUAD SPI** instance, uncheck the **Enable STARTUP Primitive**: [Link addressing the issue with SCLK](https://forums.xilinx.com/t5/Processor-System-Design-and-AXI/AXI-SPI-output-ports/td-p/826560)
 - Script from block design:
 ```
-update_compile_order -fileset sources_1
-open_bd_design {/opt/usr/admin/gitrepos/xilinx/zedboard/devel/projects/Zynq_ZedBoard_Vivado_Workshop/exerise_04/build_201118_092207/zedboard_ex01.srcs/sources_1/bd/design_1/design_1.bd}
+# LED and SW:
+open_bd_design {/opt/usr/admin/gitrepos/xilinx/zedboard/devel/projects/Zynq_ZedBoard_Vivado_Workshop/exerise_04/build_current/zedboard_ex01.srcs/sources_1/bd/design_1/design_1.bd}
 
-set_property -dict [list CONFIG.PCW_USE_FABRIC_INTERRUPT {1} CONFIG.PCW_IRQ_F2P_INTR {1}] [get_bd_cells processing_system7_0]
+#set_property -dict [list CONFIG.PCW_USE_M_AXI_GP0 {1}] [get_bd_cells processing_system7_0]
+#set_property -dict [list CONFIG.PCW_USE_FABRIC_INTERRUPT {1} CONFIG.PCW_IRQ_F2P_INTR {1}] [get_bd_cells processing_system7_0]
+set_property -dict [list CONFIG.PCW_USE_M_AXI_GP0 {1} CONFIG.PCW_USE_FABRIC_INTERRUPT {1} CONFIG.PCW_IRQ_F2P_INTR {1}] [get_bd_cells processing_system7_0]
 
 create_bd_cell -type ip -vlnv xilinx.com:ip:axi_gpio:2.0 axi_gpio_0
 
-set_property location {2.5 764 -51} [get_bd_cells axi_gpio_0]
-set_property location {2.5 983 239} [get_bd_cells axi_gpio_0]
-
-create_bd_cell -type ip -vlnv xilinx.com:ip:axi_quad_spi:3.2 axi_quad_spi_0
-
-set_property location {2 978 339} [get_bd_cells axi_quad_spi_0]
-set_property location {2 973 181} [get_bd_cells axi_gpio_0]
-set_property location {2 1042 374} [get_bd_cells axi_quad_spi_0]
-set_property location {2 1028 376} [get_bd_cells axi_quad_spi_0]
-set_property location {2 1063 378} [get_bd_cells axi_quad_spi_0]
-set_property location {2 965 188} [get_bd_cells axi_gpio_0]
-set_property -dict [list CONFIG.C_GPIO_WIDTH {16} CONFIG.C_INTERRUPT_PRESENT {0}] [get_bd_cells axi_gpio_0]
-set_property -dict [list CONFIG.C_USE_STARTUP {0} CONFIG.C_USE_STARTUP_INT {0}] [get_bd_cells axi_quad_spi_0]
+set_property location {2.5 746 178} [get_bd_cells axi_gpio_0]
+set_property location {2.5 868 190} [get_bd_cells axi_gpio_0]
+set_property -dict [list CONFIG.C_GPIO_WIDTH {8} CONFIG.C_GPIO2_WIDTH {8} CONFIG.C_IS_DUAL {1} CONFIG.C_ALL_INPUTS {1} CONFIG.C_ALL_OUTPUTS_2 {1}] [get_bd_cells axi_gpio_0]
 
 apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/processing_system7_0/FCLK_CLK0 (100 MHz)} Clk_slave {Auto} Clk_xbar {Auto} Master {/processing_system7_0/M_AXI_GP0} Slave {/axi_gpio_0/S_AXI} intc_ip {New AXI Interconnect} master_apm {0}}  [get_bd_intf_pins axi_gpio_0/S_AXI]
-apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/processing_system7_0/FCLK_CLK0 (100 MHz)} Clk_slave {Auto} Clk_xbar {Auto} Master {/processing_system7_0/M_AXI_GP0} Slave {/axi_quad_spi_0/AXI_LITE} intc_ip {New AXI Interconnect} master_apm {0}}  [get_bd_intf_pins axi_quad_spi_0/AXI_LITE]
 
-connect_bd_net [get_bd_pins axi_quad_spi_0/ext_spi_clk] [get_bd_pins processing_system7_0/FCLK_CLK0]
-set_property location {3.5 1568 608} [get_bd_cells axi_quad_spi_0]
-set_property location {4 1551 220} [get_bd_cells axi_gpio_0]
-set_property location {3 1027 540} [get_bd_cells ps7_0_axi_periph]
-set_property location {2 679 528} [get_bd_cells rst_ps7_0_100M]
-set_property location {2 594 490} [get_bd_cells rst_ps7_0_100M]
-connect_bd_net [get_bd_pins axi_quad_spi_0/ip2intc_irpt] [get_bd_pins processing_system7_0/IRQ_F2P]
-set_property location {3 1048 250} [get_bd_cells ps7_0_axi_periph]
-set_property location {3 1041 402} [get_bd_cells ps7_0_axi_periph]
-set_property location {2 680 663} [get_bd_cells rst_ps7_0_100M]
-set_property location {2 656 430} [get_bd_cells rst_ps7_0_100M]
-make_wrapper -files [get_files /opt/usr/admin/gitrepos/xilinx/zedboard/devel/projects/Zynq_ZedBoard_Vivado_Workshop/exerise_04/build_201118_092207/zedboard_ex01.srcs/sources_1/bd/design_1/design_1.bd] -top
+apply_bd_automation -rule xilinx.com:bd_rule:board -config { Board_Interface {Custom} Manual_Source {Auto}}  [get_bd_intf_pins axi_gpio_0/GPIO]
+apply_bd_automation -rule xilinx.com:bd_rule:board -config { Board_Interface {Custom} Manual_Source {Auto}}  [get_bd_intf_pins axi_gpio_0/GPIO2]
 
-apply_bd_automation -rule xilinx.com:bd_rule:board -config { Board_Interface {btns_5bits} Manual_Source {Auto}}  [get_bd_intf_pins axi_gpio_0/GPIO]
-apply_bd_automation -rule xilinx.com:bd_rule:board -config { Manual_Source {Auto}}  [get_bd_intf_pins axi_quad_spi_0/SPI_0]
+set_property name gpio_sw  [get_bd_intf_ports gpio_rtl]
+set_property name gpio_led [get_bd_intf_ports gpio_rtl_0]
+
+save_bd_design
+
+make_wrapper -files [get_files /opt/usr/admin/gitrepos/xilinx/zedboard/devel/projects/Zynq_ZedBoard_Vivado_Workshop/exerise_04/build_current/zedboard_ex01.srcs/sources_1/bd/design_1/design_1.bd] -top
+
+add_files -norecurse /opt/usr/admin/gitrepos/xilinx/zedboard/devel/projects/Zynq_ZedBoard_Vivado_Workshop/exerise_04/top.vhd
+set_property top top [current_fileset]
+update_compile_order -fileset sources_1
+
+
+
+
 
 ```
 
