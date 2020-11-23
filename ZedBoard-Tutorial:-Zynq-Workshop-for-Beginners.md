@@ -126,10 +126,9 @@ add_files -norecurse /opt/usr/admin/gitrepos/xilinx/zedboard/devel/projects/Zynq
 set_property top top [current_fileset]
 update_compile_order -fileset sources_1
 
-
-
-
-
+reset_run synth_1
+reset_run design_1_processing_system7_0_0_synth_1
+launch_runs impl_1 -to_step write_bitstream
 ```
 
 ## Exercise 9 - Talking to external components
