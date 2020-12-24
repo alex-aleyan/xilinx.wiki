@@ -5,6 +5,7 @@
 - https://www.xilinx.com/support/documentation/ip_documentation/ila/v6_2/pg172-ila.pdf
 
 ### Procedure:
+- Create **debug.xdc** file - it will be used to save generated debug constraints.
 - Add ```mark_debug``` **attributes** to your code. Example:
   ```
   attribute MARK_DEBUG : string;
@@ -13,4 +14,5 @@
   ```
 - Run **Synthesis->Run Synthesis**
 - Run **Synthesis->Setup Debug** -> **NEXT>** -> **NEXT>** -> **FINISH**
+- Run **Run Implementation** which should prompt you to save generated debug constrains into your **debug.xdc** file.
 - Run **PROGRAM AND DEBUG->Generate Bitstream** - very important to save the debug constraints upon pop-up!
