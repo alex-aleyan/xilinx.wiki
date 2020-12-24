@@ -12,5 +12,5 @@
   attribute mark_debug of reg_a: signal is "true";
   ```
 - Run **Synthesis->Run Synthesis**
-- Run **Synthesis->Setup Debug**
+- Run **Synthesis->Setup Debug** -> **NEXT>** -> **NEXT>** -> **FINISH**
 - Run **PROGRAM AND DEBUG->Generate Bitstream** - very important to save the debug constraints upon pop-up!
