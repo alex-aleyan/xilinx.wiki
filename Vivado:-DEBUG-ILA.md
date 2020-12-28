@@ -16,3 +16,4 @@
 - Run **Synthesis->Setup Debug** -> **NEXT>** -> **NEXT>** -> **FINISH**
 - Run **Run Implementation** which should prompt you to save generated debug constrains into your **debug.xdc** file.
 - Run **PROGRAM AND DEBUG->Generate Bitstream** - very important to save the debug constraints upon pop-up!
+- Run **Open Hardware Manager**
