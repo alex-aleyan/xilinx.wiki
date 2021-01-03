@@ -45,6 +45,12 @@
         3'b000
     ```
 - FIXME:resume with trying to put it into a list: https://stackoverflow.com/questions/43665075/get-result-of-tcl-exec-command-into-array
+    ```
+    set output_list [get_cells -hierarchical -regexp *OMX3200_10G_INPUT_TOP_. ]
+    foreach line $output_list { 
+        puts "[get_property C_PORT_ID [get_cells $line]]" 
+    }
+    ```
 ### Post-Implementation:
 - ```report_utilization -slr```
 - ```open_run impl_4; phys_opt_design``` if WNS is small, it will do another round of physical optimization and report any improvements. Keep running it until it passes or it reports no additional improvements to timing.
