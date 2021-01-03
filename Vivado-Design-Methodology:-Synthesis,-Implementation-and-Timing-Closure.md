@@ -48,7 +48,7 @@
     ```
     set output_list [get_cells -hierarchical -regexp *OMX3200_10G_INPUT_TOP_. ]
     foreach line $output_list { 
-        puts "[get_property C_PORT_ID [get_cells $line]]" 
+        puts "$line: [get_property C_PORT_ID [get_cells $line] ]" 
     }
     ```
 ### Post-Implementation:
