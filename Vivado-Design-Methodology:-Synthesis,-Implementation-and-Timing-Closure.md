@@ -37,8 +37,13 @@
 - Performance_ExploreWithRemap
 - Congestion_SSI_SpreadLogic_Low
 - Congestion_SSI_SpreadLogic_High
-
-
+### Show GENERIC values via tcl:
+- ```join [get_cells -hierarchical -regexp .*OMX3200_10G_INPUT_TOP_. ] "\n"```
+- 
+    ```
+    get_property C_PORT_ID [get_cells DUAL_QUAD_10G_INPUT_MODULE_1_I/A_QUAD_10G_INPUT_MODULE_I/GEN_10G_PORT_GROUP[1].OMX3200_10G_INPUT_TOP_I]
+        3'b000
+    ```
 ### Post-Implementation:
 - ```report_utilization -slr```
 - ```open_run impl_4; phys_opt_design``` if WNS is small, it will do another round of physical optimization and report any improvements. Keep running it until it passes or it reports no additional improvements to timing.
