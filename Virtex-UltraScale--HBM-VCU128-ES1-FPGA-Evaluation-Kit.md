@@ -58,7 +58,14 @@
             | FPGA U1 bank 67 GPIO user SMA clock | SMA J13 (N)     | SMA_REFCLK_INPUT_N |     AA41      | SMA J26.1           | Bank 131 series capacitor coupled SMA clock (SMA_REFCLK_INPUT_P/N) |
             
         - USER clock (from FPGA drives 32k10k-400L5 connectors):
-            
+            | Clock Name                          | Clock Ref. Dest | Schematic Net Name | FPGA (U1) Pin | Clk Src Dev/U3.Pin# | Description                                                        |
+            | ----------------------------------- | --------------- | ------------------ | ------------- | ------------------- | ------------------------------------------------------------------ |
+            | QSFP GTY131 REFCLK1 SMA clock       | SMA J24 (P)     | SMA_CLK_OUTPUT_P   |     BK26      | SMA J12.1           | Bank 67 QBC direct connect GPIOSMA (SMA_CLK_OUTPUT_P/N)            |
+            | QSFP GTY131 REFCLK1 SMA clock       | SMA J26 (N)     | SMA_CLK_OUTPUT_N   |     BL25      | SMA J13.1           | Bank 67 QBC direct connect GPIOSMA (SMA_CLK_OUTPUT_P/N)            |
     - Memory Interface Clocks
     - QSFP Interface Clocks
     - QSFP1/2 recovery clocks
+        | Clock Name                          | Clock Ref. Dest | Schematic Net Name | FPGA (U1) Pin | Clk Src Dev/U3.Pin# | Description                                                        |
+        | ----------------------------------- | --------------- | ------------------ | ------------- | ------------------- | ------------------------------------------------------------------ |
+        | QSFP1/2 jitter attenuated clock     | SI5328B/U87.29  | SI5328_CLOCK1_P    |     R40       | SMA J12.1           | Silicon Labs Si5328B LVDS precision clock.                         |
+        | QSFP1/2 jitter attenuated clock     | SI5328B/U87.28  | SI5328_CLOCK1_P    |     R41       | SMA J13.1           | Multiplier/jitter Attenuated Clock (SI5328_CLOCK1/2_P/N)           |
