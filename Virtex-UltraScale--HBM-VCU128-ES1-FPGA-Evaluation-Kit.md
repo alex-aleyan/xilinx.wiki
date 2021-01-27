@@ -38,8 +38,11 @@
     - 1 push-button switch
     - 8 LEDs
 - VITA 57.4 FMC+ HSPC connector (DP[0:23], LA[0:33])
-- 
-- 
+- Power management with I2C voltage monitoring through Intersil power controllers and GUI.
+- Configuration options:
+    - **Quad SPI flash memory**.
+    - **USB JTAG I/F** (FTDI FT4232HL).
+    - Platform cable **USB II interface 2x7 2 mm keyed connector**.
 ### Clocks:
 
 
