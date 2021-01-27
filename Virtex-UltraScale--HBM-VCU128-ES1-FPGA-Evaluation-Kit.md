@@ -49,5 +49,7 @@
     - **USB JTAG I/F** (FTDI FT4232HL).
     - Platform cable **USB II interface 2x7 2 mm keyed connector**.
 ### Clocks:
-
-
+- Clock Sources:
+    - SMA GTY REFCLK clock and USER clock:
+        - ```FPGA U1 bank 67 GPIO user SMA clock | SMA J12 (P) / SMA J13 (N) | Bank 131 series capacitor coupled SMA clock (SMA_REFCLK_INPUT_P/N)```
+        - ```QSFP GTY131 REFCLK1 SMA clock | SMA J24 (P)/SMA J26 (N) | Bank 67 QBC direct connect GPIOSMA (SMA_CLK_OUTPUT_P/N)```
