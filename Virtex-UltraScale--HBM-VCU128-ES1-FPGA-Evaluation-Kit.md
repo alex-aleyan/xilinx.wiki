@@ -2,9 +2,25 @@
 - https://www.avnet.com/shop/us/products/xilinx/ek-u1-vcu128-g-3074457345641321670
 - https://www.xilinx.com/products/boards-and-kits/vcu128-es1.html#overview
 - https://www.mouser.com/new/xilinx/xilinx-virtex-ultrascale-vcu128-eval-kit
-
 ### [Docs](https://github.com/alex-aleyan/xilinx/tree/master/VCU128/docs)
 - Start with [VCU128 Evaluation Board - User Guide](https://github.com/alex-aleyan/xilinx/blob/master/VCU128/docs/ug1302-vcu128-eval-bd.pdf)
 - [Running the VCU128 Board Interface Test (BIT)]()
 ### Overview:
 - FPGA: Virtex UltraScale+ XCVU37P-L2FSVH2892EES9837 FPGA
+- Zynq®-7000 SoC XC7Z010 based system controller
+- HBM (VU37P high bandwidth memory)
+- SSI stacked silicon interconnect technology which adds HBM die next to the FPGA die on the package substrate
+- memory:
+    - DDR4: 4.5 GB DDR4 72-bit component memory interface (4.5 x [512 Mb x 16])
+    - RLD-3: 288 MB 72-bit RLD3 component memory interface (2 x [1.125 Gb x 36])
+    - QDR-IV: 144 Mb 36-bit dual-port QDR-IV component memory interface (1 x [4M x 36])
+    - SPI Flash: 2 Gb Quad SPI flash configuration memory
+- QSFP28 connectors: Sixteen (16) GTY transceivers are allocated for a 1x4 QSFP cage
+- PCIe 16 lane interface.
+- Ethernet PHY
+- GPIO (general purpose IO)
+- UART Interface.
+
+### Clocks:
+
+
