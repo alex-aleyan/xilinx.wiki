@@ -49,6 +49,8 @@
     - **USB JTAG I/F** (FTDI FT4232HL).
     - Platform cable **USB II interface 2x7 2 mm keyed connector**.
 ### Clocks:
+- Tips:
+    - https://forums.xilinx.com/t5/Xilinx-Evaluation-Boards/VCU128-programmable-user-clock/td-p/960932
 - Clock Sources:
     - Memory Interface Clocks
         - RLD3 clock:
