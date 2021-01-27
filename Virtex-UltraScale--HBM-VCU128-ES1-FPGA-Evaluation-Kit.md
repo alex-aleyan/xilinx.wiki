@@ -18,7 +18,7 @@
         - Gen3 (x1, x2, x4, x8, x16)
         - Dual Gen4 (x1, x2, x4, x8)
     - HBM (VU37P high bandwidth memory)
-    - SSI stacked silicon interconnect technology which adds HBM die next to the FPGA die on the package substrate
+        - SSI stacked silicon interconnect technology which adds HBM die next to the FPGA die on the package substrate
 - Zynq®-7000 SoC XC7Z010 based system controller
 - memory:
     - DDR4: 4.5 GB DDR4 72-bit component memory interface (4.5 x [512 Mb x 16])
