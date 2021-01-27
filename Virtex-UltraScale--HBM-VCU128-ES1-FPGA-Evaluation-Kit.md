@@ -30,7 +30,12 @@
 - Ethernet PHY: Ethernet PHY SGMII interface with RJ-45 connector
 - GPIO (general purpose IO)
 - UART Interface: Dual USB-to-UART bridge with micro-B USB connector (shared FTDI FT4232HL)
-- Clocks: SMA IF clock, QSFP clock, Memory IF clock, PCIe IF clock, System Controller clock.
+- Clocks: 
+    - SMA IF clock. 
+    - QSFP clock.
+    - Memory IF clock.
+    - PCIe IF clock.
+    - System Controller clock.
 - 96 GTY transceivers (24 Quads): FMCP HSPC connector, 4x28Gb/s QSFP+ connectors, PCIe 16-lane edge connector
 - I2C bus
 - status LEDs
