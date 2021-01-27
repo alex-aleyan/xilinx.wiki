@@ -55,7 +55,8 @@
         | ----------------------------------- | ------------------------- | ------------------ | ------------- | --------------------------- | ------------------------------------------------------------------ |
         | FPGA U1 bank 67 GPIO user SMA clock | SMA J12 (P)               | SMA_REFCLK_INPUT_P |     AA40      |           SMA J24.1         | Bank 131 series capacitor coupled SMA clock (SMA_REFCLK_INPUT_P/N) |
         | FPGA U1 bank 67 GPIO user SMA clock | SMA J13 (N)               | SMA_REFCLK_INPUT_N |     AA41      |           SMA J26.1         | Bank 131 series capacitor coupled SMA clock (SMA_REFCLK_INPUT_P/N) |
-        | QSFP GTY131 REFCLK1 SMA clock       | SMA J24 (P) / SMA J26 (N) |                    |               |           SMA J24.1         | Bank 67 QBC direct connect GPIOSMA (SMA_CLK_OUTPUT_P/N)            |
+        | QSFP GTY131 REFCLK1 SMA clock       | SMA J24 (P)               | SMA_CLK_OUTPUT_P   |     BK26      |           SMA J12.1         | Bank 67 QBC direct connect GPIOSMA (SMA_CLK_OUTPUT_P/N)            |
+        | QSFP GTY131 REFCLK1 SMA clock       | SMA J26 (N)               | SMA_CLK_OUTPUT_N   |     BL25      |           SMA J13.1         | Bank 67 QBC direct connect GPIOSMA (SMA_CLK_OUTPUT_P/N)            |
     - Memory Interface Clocks
     - QSFP Interface Clocks
     - QSFP1/2 recovery clocks
