@@ -64,7 +64,7 @@
             | QSFP GTY131 REFCLK1 SMA clock       | SMA J26 (N)     | SMA_CLK_OUTPUT_N   |     BL25      | SMA J13.1           | Bank 67 QBC direct connect GPIOSMA (SMA_CLK_OUTPUT_P/N)            |
     - Memory Interface Clocks
     - QSFP Interface Clocks
-    - QSFP1/2 recovery clocks
+    - QSFP1/2 recovery clocks:
         | Clock Name                          | Clock Ref. Dest | Schematic Net Name | FPGA (U1) Pin | Clk Src Dev/U3.Pin# | Description                                                        |
         | ----------------------------------- | --------------- | ------------------ | ------------- | ------------------- | ------------------------------------------------------------------ |
         | QSFP1/2 jitter attenuated clock     | SI5328B/U87.29  | SI5328_CLOCK1_P    |     R40       | SMA J12.1           | Silicon Labs Si5328B LVDS precision clock.                         |
