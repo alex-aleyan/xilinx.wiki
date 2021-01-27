@@ -50,7 +50,7 @@
     - Platform cable **USB II interface 2x7 2 mm keyed connector**.
 ### Clocks:
 - Clock Sources:
-    - SMA GTY REFCLK clock and USER clock:
+    - SMA GTY REFCLK clock and USER clock (FGPA U1 bank 67 VCCO = VCC1V8 = 1.8v):
         | Clock Name                          | Clock Ref. Destination    | Schematic Net Name | FPGA (U1) Pin | Clock Source Device/U3.Pin# | Description                                                        |
         | ----------------------------------- | ------------------------- | ------------------ | ------------- | --------------------------- | ------------------------------------------------------------------ |
         | FPGA U1 bank 67 GPIO user SMA clock | SMA J12 (P)               | SMA_REFCLK_INPUT_P |     AA40      |           SMA J24.1         | Bank 131 series capacitor coupled SMA clock (SMA_REFCLK_INPUT_P/N) |
