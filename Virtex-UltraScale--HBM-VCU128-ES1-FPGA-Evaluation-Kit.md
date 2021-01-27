@@ -7,9 +7,19 @@
 - [Running the VCU128 Board Interface Test (BIT)]()
 ### Overview:
 - FPGA: Virtex UltraScale+ XCVU37P-L2FSVH2892EES9837 FPGA
+    - 96 GTY transceivers (24 Quads): 
+        - FMCP HSPC connector (24 GTY transceivers).
+        - 4x28Gb/s QSFP+ connectors (Qt: 8 GTY transceivers) 
+        - PCIe 16-lane edge connector (Qt: 16 GTY transceivers)
+        - unused (Qt: 48 GTY transceivers)
+    - PCIe:
+        - Gen1 (x1, x2, x4, x8, x16)
+        - Gen2 (x1, x2, x4, x8, x16)
+        - Gen3 (x1, x2, x4, x8, x16)
+        - Dual Gen4 (x1, x2, x4, x8)
+    - HBM (VU37P high bandwidth memory)
+    - SSI stacked silicon interconnect technology which adds HBM die next to the FPGA die on the package substrate
 - Zynq®-7000 SoC XC7Z010 based system controller
-- HBM (VU37P high bandwidth memory)
-- SSI stacked silicon interconnect technology which adds HBM die next to the FPGA die on the package substrate
 - memory:
     - DDR4: 4.5 GB DDR4 72-bit component memory interface (4.5 x [512 Mb x 16])
     - RLD-3: 288 MB 72-bit RLD3 component memory interface (2 x [1.125 Gb x 36])
@@ -17,10 +27,19 @@
     - SPI Flash: 2 Gb Quad SPI flash configuration memory
 - QSFP28 connectors: Sixteen (16) GTY transceivers are allocated for a 1x4 QSFP cage
 - PCIe 16 lane interface.
-- Ethernet PHY
+- Ethernet PHY: Ethernet PHY SGMII interface with RJ-45 connector
 - GPIO (general purpose IO)
-- UART Interface.
-
+- UART Interface: Dual USB-to-UART bridge with micro-B USB connector (shared FTDI FT4232HL)
+- Clocks: SMA IF clock, QSFP clock, Memory IF clock, PCIe IF clock, System Controller clock.
+- 96 GTY transceivers (24 Quads): FMCP HSPC connector, 4x28Gb/s QSFP+ connectors, PCIe 16-lane edge connector
+- I2C bus
+- status LEDs
+- USER IO
+    - 1 push-button switch
+    - 8 LEDs
+- VITA 57.4 FMC+ HSPC connector (DP[0:23], LA[0:33])
+- 
+- 
 ### Clocks:
 
 
