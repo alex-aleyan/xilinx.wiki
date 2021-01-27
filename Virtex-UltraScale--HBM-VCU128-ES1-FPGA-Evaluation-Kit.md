@@ -5,5 +5,6 @@
 
 ### [Docs](https://github.com/alex-aleyan/xilinx/tree/master/VCU128/docs)
 - Start with [VCU128 Evaluation Board - User Guide](https://github.com/alex-aleyan/xilinx/blob/master/VCU128/docs/ug1302-vcu128-eval-bd.pdf)
+- [Running the VCU128 Board Interface Test (BIT)]()
 ### Overview:
 - FPGA: Virtex UltraScale+ XCVU37P-L2FSVH2892EES9837 FPGA
