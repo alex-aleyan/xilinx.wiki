@@ -17,3 +17,11 @@ up to 3.3V.
 - HP and HR IO Banks - supported features:
     <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/io_000.PNG" width="600">
 - HP and HR IO Banks - supported features:
+- Each I/O bank contains 52 SelectIO interface pins.
+- HR I/O mini-banks containing 26 SelectIO pins (with its own power supply and VREF pin)
+- 
+- 
+- 
+- 
+- 
+- 
