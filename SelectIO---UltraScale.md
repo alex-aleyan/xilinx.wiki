@@ -24,7 +24,7 @@ up to 3.3V.
     - Series output termination control is available in HP I/O banks (improves signal integrity and eases board design).
     - **Internal VREF** level scan (**HP I/O** banks only). One dedicated **external VREF** pin per bank.
     - **Pre-emphasis** (reduces inter-symbol interference and minimizes the effects of transmission line losses) is available for the **DDR4 standard** in **HP I/O** banks and the **LVDS TX standard** in **HP/HR I/O** banks.
-    - 
+    - **Linear equalization** on **VREF-based receivers** (in **HP I/O** banks) and **differential receivers** (**HP/HR I/O** banks) is available to overcome high-frequency losses through the transmission channel.
     - 
     - 
     - 
