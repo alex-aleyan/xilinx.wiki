@@ -25,10 +25,14 @@ up to 3.3V.
     - **Internal VREF** level scan (**HP I/O** banks only). One dedicated **external VREF** pin per bank.
     - **Pre-emphasis** (reduces inter-symbol interference and minimizes the effects of transmission line losses) is available for the **DDR4 standard** in **HP I/O** banks and the **LVDS TX standard** in **HP/HR I/O** banks.
     - **Linear equalization** on **VREF-based receivers** (in **HP I/O** banks) and **differential receivers** (**HP/HR I/O** banks) is available to overcome high-frequency losses through the transmission channel.
-    - 
-    - 
-    - 
-    - 
+    - **Receiver offset cancellation** is available for some I/O standards to compensate for process variations (**HP I/O** banks only).
+    - **Digitally controlled impedance (DCI)** is only available in **HP I/O** banks. **DCI** uses only one reference resistor per bank, 240Ω to **GND** on the **VRP** pin. The values of the **driver** or **input termination** are determined by the **OUTPUT_IMPEDANCE** and **On-Die Termination (ODT)** attributes, respectively.
+    - **VCCAUX_IO** only supports a nominal voltage level of **1.8V**.
+    - A **SLEW** value of **MEDIUM** is supported in **HP I/O** banks
+    - The **DCITERMDISABLE port** can control both **DCI** and **non-DCI on-die input termination** features in **HP I/O** banks
+    - Where applicable, asserting **IBUFDISABLE** causes the input to the interconnect logic to be a **0**. This is different from the resulting 1 after asserting **IBUFDISABLE** in 7 series devices.
+    - The **bit slice** is effectively a **physical layer (PHY) block** that replaces and enhances the functionality of the **Component mode primitives**. This **PHY block** gives tighter control over timing and provides new features enabling higher data rate reception in UltraScale devices.
+    - **MIPI D-PHY** transmitter and receiver functions are supported in the **HP I/O**s specific to the **Virtex UltraScale+**, **Kintex UltraScale+**, and **Zynq UltraScale+** devices.
     - 
 - 
 - 
