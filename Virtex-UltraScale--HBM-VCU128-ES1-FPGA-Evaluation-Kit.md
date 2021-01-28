@@ -63,7 +63,7 @@
             | RLD3clock100MHz | U45 | RLD3_CLK_100MHZ_N  | F36 | LVDS |SI5328B/U87.34 | SiTime SiT9120AI 3.3V fixed frequency 100.000 MHz (RLD3_CLK_100MHZ_P/N) |
         - F35 and F36 pin available IOSTANDARDs:
         - F35 and F36 pin available IOSTANDARDs:
-            - ANALOG_SE
+            - ANALOG_SE (used with clock monitor
             - LVDCI (Low-Voltage, Digitally Controlled Impedance)
                 - LVDCI_15
                 - LVDCI_18
@@ -78,14 +78,14 @@
                 - HSTL_I_DCI
                 - HSTL_I_DCI_12
                 - HSTL_I_DCI_18
-            - HSUL_12 ???
+            - HSUL_12 (high speed unterminated logic)
                 - HSUL_I_12 ???
                 - HSUL_I_12_DCI
             - LVCMOS - Low voltage CMOS (LVCMOS)
                 - LVCMOS12
                 - LVCMOS15
                 - LVCMOS18
-            - POD12 and POD10
+            - POD12 and POD10 (Pseudo Open Drain (POD) standards POD12 and POD10; intended for DDR4, DDR4L, and LLDRAM3 applications)
                 - POD10
                 - POD10_DCI
                 - POD12
