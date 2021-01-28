@@ -4,7 +4,7 @@
     - **HR I/O banks** - designed to support a wider range of I/O standards with voltages
 up to 3.3V.
     - **HD I/O banks** - designed to support low-speed interfaces.
-- 
+- See UltraScale Architecture and Product Overview (DS890) [Ref 3] documents the available number of each type of bank for all devices.
 - 
 - 
 - 
