@@ -48,9 +48,10 @@
     - **Quad SPI flash memory**.
     - **USB JTAG I/F** (FTDI FT4232HL).
     - Platform cable **USB II interface 2x7 2 mm keyed connector**.
-### Clocks:
+### Clocks - setting up pins:
 - Tips:
     - https://forums.xilinx.com/t5/Xilinx-Evaluation-Boards/VCU128-programmable-user-clock/td-p/960932
+    - https://www.xilinx.com/support/documentation/sw_manuals/xilinx10/isehelp/pfp_p_drc.htm
 - Clock Sources:
     - Memory Interface Clocks
         - RLD3 clock:
