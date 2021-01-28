@@ -63,7 +63,7 @@
             | RLD3clock100MHz | U45 | RLD3_CLK_100MHZ_N  | F36 | LVDS |SI5328B/U87.34 | SiTime SiT9120AI 3.3V fixed frequency 100.000 MHz (RLD3_CLK_100MHZ_P/N) |
         - F35 and F36 pin available IOSTANDARDs:
         - F35 and F36 pin available IOSTANDARDs:
-            - ANALOG_SE (used with clock monitor
+            - ANALOG_SE ([used with sys monitor](https://www.xilinx.com/support/documentation/user_guides/ug580-ultrascale-sysmon.pdf))
             - LVDCI (Low-Voltage, Digitally Controlled Impedance)
                 - LVDCI_15
                 - LVDCI_18
