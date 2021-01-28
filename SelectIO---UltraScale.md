@@ -13,4 +13,6 @@ up to 3.3V.
 - **Zynq UltraScale+**, **Kintex UltraScale+**, and **Virtex UltraScale+** have:
     - **HP IO** banks (Ch: 1, 2 , 3).
     - **HD IO** banks (Ch: 1, 2 , 3).
-- 
+- HP and HR IO Banks - supported features:
+<img src="https://github.com/alex-aleyan/xilinx/VCU128/figures/io_00.PNG" width="800">
+- HP and HR IO Banks - supported features:
