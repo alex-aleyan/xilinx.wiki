@@ -1,5 +1,6 @@
 ### SelectIO - UltraScale
 - Note:
+    - Although LVDS is generally considered a 2.5V I/O standard, it is supported in both the HR and HP I/O banks
 - **High-performance (HP)** I/O banks, **high-range (HR)** I/O banks, and **high-density (HD)** I/O banks.
     - **HP I/O banks** - designed to meet the performance requirements of high-speed memory and other chip-to-chip interfaces with voltages up to 1.8V.
     - **HR I/O banks** - designed to support a wider range of I/O standards with voltages
