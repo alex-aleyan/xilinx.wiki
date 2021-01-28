@@ -18,7 +18,18 @@ up to 3.3V.
     <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/io_000.PNG" width="600">
 - HP and HR IO Banks - supported features:
 - Each I/O bank contains 52 SelectIO interface pins.
-- HR I/O mini-banks containing 26 SelectIO pins (with its own power supply and VREF pin)
+- UltraScale new features:
+    - HR I/O mini-banks containing 26 SelectIO pins (with its own **power supply** and **VREF** pin)
+    - pseudo-open-drain logic standards (POD).
+    - Series output termination control is available in HP I/O banks (improves signal integrity and eases board design).
+    - **Internal VREF** level scan (**HP I/O** banks only). One dedicated **external VREF** pin per bank.
+    - **Pre-emphasis** is available for the **DDR4 standard** in **HP I/O** banks and the **LVDS TX standard** in **HP/HR I/O** banks.
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
 - 
 - 
 - 
