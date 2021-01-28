@@ -5,6 +5,6 @@
 up to 3.3V.
     - **HD I/O banks** - designed to support low-speed interfaces.
 - See UltraScale Architecture and Product Overview (DS890) [Ref 3] documents the available number of each type of bank for all devices.
-- Kintex UltraScale and Virtex UltraScale have HP IO banks and HR IO banks.
-- Zynq UltraScale+, Kintex UltraScale+, and Virtex UltraScale+ have **HP IO** banks and **HD IO** banks
+- **Kintex UltraScale** and **Virtex UltraScale** have **HP IO** banks and **HR IO** banks.
+- **Zynq UltraScale+**, **Kintex UltraScale+**, and **Virtex UltraScale+** have **HP IO** banks and **HD IO** banks
 - 
