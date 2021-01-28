@@ -58,6 +58,35 @@
             | ---------- | --------------- | ------------------ | ------------- | ---- | ------------------- | ----------- |
             | RLD3clock100MHz | U45 | RLD3_CLK_100MHZ_P  | F35 | LVDS |SI5328B/U87.34 | SiTime SiT9120AI 3.3V fixed frequency 100.000 MHz (RLD3_CLK_100MHZ_P/N) |
             | RLD3clock100MHz | U45 | RLD3_CLK_100MHZ_N  | F36 | LVDS |SI5328B/U87.34 | SiTime SiT9120AI 3.3V fixed frequency 100.000 MHz (RLD3_CLK_100MHZ_P/N) |
+        - F35 and F36 pin available IOSTANDARDs:
+            - ANALOG_SE
+            - HSLVDCI_15
+            - HSLVDCI_1
+            - HSTL_I
+            - HSTL_I_12
+            - HSTL_I_18
+            - HSTL_I_DCI
+            - HSTL_I_DCI_12
+            - HSTL_I_DCI_18
+            - HSUL_I_12
+            - HSUL_I_12_DCI
+            - LVCMOS12
+            - LVCMOS15
+            - LVCMOS18
+            - LVDCI_15
+            - LVDCI_18
+            - POD10
+            - POD10_DCI
+            - POD12
+            - POD12_DCI
+            - SSTL12
+            - SSTL12_DCI
+            - SSTL135
+            - SSTL135_DCI
+            - SSTL15
+            - SSTL15_DCI
+            - SSTL118_I
+            - SSTL118_I_DCI
     - SMA GTY REFCLK clock and USER clock (FGPA U1 bank 67 VCCO = VCC1V8 = 1.8v):
         - SMA GTY REFCLK clock (to FPGA from 32k10k-400L5 connectors):
             | Clock Name                          | Clock Ref. Dest | Schematic Net Name | FPGA (U1) Pin | Clk Src Dev/U3.Pin# | Description                                                        |
