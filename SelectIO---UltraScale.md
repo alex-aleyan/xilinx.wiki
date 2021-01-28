@@ -36,9 +36,13 @@ up to 3.3V.
     - programmable control of **output strength** and **output slew rate**.
     - **digitally controlled impedance (DCI)** (on-chip termination).
     - ability to internally generate a reference voltage (**INTERNAL_VREF**).
-- Each IO bank contains 52 SelectIO pins:
-    - 48 capable of single-ended and differential IO standards.
-    - 4 are single-ended only IOBs (including multipurpose VRP pin).
+- Each IO bank contains **52 SelectIO pins**:
+    - **48** capable of single-ended and differential IO standards.
+    - **4** are single-ended only IOBs (including multipurpose VRP pin).
+        - Note: when not used as a **VRP** pin, the **multipurpose VRP** pin in each bank can only be used with **single-ended I/O standards**.
+    - Note: when not configured:
+        - **I/O drivers** are **3-stated**
+        - **I/O receivers** are weakly pulled-down.
 - Typical Single-ended IO standards:
     - LVCMOS.
     - LVTTL.
