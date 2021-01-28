@@ -14,5 +14,5 @@ up to 3.3V.
     - **HP IO** banks (Ch: 1, 2 , 3).
     - **HD IO** banks (Ch: 1, 2 , 3).
 - HP and HR IO Banks - supported features:
-    <img src="https://github.com/alex-aleyan/xilinx/VCU128/figures/io_00.PNG" width="800">
+    <img src="https://github.com/alex-aleyan/xilinx/VCU128/figures/io_00.PNG" width="600">
 - HP and HR IO Banks - supported features:
