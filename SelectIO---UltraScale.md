@@ -59,17 +59,17 @@ up to 3.3V.
     - differential  SSTL.
 
 ### SelectIO Interface
-    - IO Bank Rules:
-        - Each IO bank contains **52 SelectIO pins** (with exception of HR IO mini-banks consisting of 26 IOBs):
-            - **48** capable of single-ended and differential IO standards.
-            - **4** are single-ended only IOBs (including multipurpose VRP pin).
-                - Note: when not used as a **VRP** pin, the **multipurpose VRP** pin in each bank can only be used with **single-ended I/O standards**.
-            - Note: when not configured:
-                - **I/O drivers** are **3-stated**
-                - **I/O receivers** are weakly pulled-down.
-            - References: 
-                - **UltraScale Architecture and Product Overview (DS890)**
-                - **UltraScale and UltraScale+ FPGAs Packaging and Pinouts Product Specification (UG575)**
-                - **Zynq UltraScale+ Device Packaging and Pinouts Product Specification User Guide (UG1075)**
+- IO Bank Rules:
+    - Each IO bank contains **52 SelectIO pins** (with exception of HR IO mini-banks consisting of 26 IOBs):
+        - **48** capable of single-ended and differential IO standards.
+        - **4** are single-ended only IOBs (including multipurpose VRP pin).
+            - Note: when not used as a **VRP** pin, the **multipurpose VRP** pin in each bank can only be used with **single-ended I/O standards**.
+        - Note: when not configured:
+            - **I/O drivers** are **3-stated**
+            - **I/O receivers** are weakly pulled-down.
+        - References: 
+            - **UltraScale Architecture and Product Overview (DS890)**
+            - **UltraScale and UltraScale+ FPGAs Packaging and Pinouts Product Specification (UG575)**
+            - **Zynq UltraScale+ Device Packaging and Pinouts Product Specification User Guide (UG1075)**
 - 
 - 
