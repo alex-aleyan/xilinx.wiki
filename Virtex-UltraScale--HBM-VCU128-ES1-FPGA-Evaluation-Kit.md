@@ -52,6 +52,8 @@
 - Tips:
     - https://forums.xilinx.com/t5/Xilinx-Evaluation-Boards/VCU128-programmable-user-clock/td-p/960932
     - https://www.xilinx.com/support/documentation/sw_manuals/xilinx10/isehelp/pfp_p_drc.htm
+    - Single-ended I/O standards:  LVCMOS, LVTTL, HSTL, SSTL, HSUL, POD.
+    - Differential I/O standards: LVDS, Mini_LVDS, RSDS, PPDS, BLVDS, TMDS, SLVS, LVPECL, SUB_LVDS, and differential HSTL, POD, HSUL, and SSTL.
 - Clock Sources:
     - Memory Interface Clocks
         - RLD3 clock:
@@ -61,15 +63,18 @@
             | RLD3clock100MHz | U45 | RLD3_CLK_100MHZ_N  | F36 | LVDS |SI5328B/U87.34 | SiTime SiT9120AI 3.3V fixed frequency 100.000 MHz (RLD3_CLK_100MHZ_P/N) |
         - F35 and F36 pin available IOSTANDARDs:
         - F35 and F36 pin available IOSTANDARDs:
-            - [ANALOG_SE](https://www.xilinx.com/support/documentation/user_guides/ug580-ultrascale-sysmon.pdf)
-            - HSLVDCI
+            - ANALOG_SE
+            - LVDCI (Low-Voltage, Digitally Controlled Impedance)
+                - LVDCI_15
+                - LVDCI_18
+            - HSLVDCI (High Speed, Low-Voltage, Digitally Controlled Impedance)
                 - HSLVDCI_15
                 - HSLVDCI_18
-            - HSTL
+            - HSTL (High-Speed Transceiver Logic)
                 - HSTL_I
                 - HSTL_I_12
                 - HSTL_I_18
-            - HSTL_I_DCI
+            - HSTL_I_DCI (High-Speed Transceiver Logic with Digitally Controlled Impedance)
                 - HSTL_I_DCI
                 - HSTL_I_DCI_12
                 - HSTL_I_DCI_18
@@ -80,9 +85,6 @@
                 - LVCMOS12
                 - LVCMOS15
                 - LVCMOS18
-            - LVDCI_15
-                - LVDCI_15
-                - LVDCI_18
             - POD12 and POD10
                 - POD10
                 - POD10_DCI
