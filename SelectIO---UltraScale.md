@@ -32,9 +32,34 @@ up to 3.3V.
     - Where applicable, asserting **IBUFDISABLE** causes the input to the interconnect logic to be a **0**. This is different from the resulting 1 after asserting **IBUFDISABLE** in 7 series devices.
     - The **bit slice** is effectively a **physical layer (PHY) block** that replaces and enhances the functionality of the **Component mode primitives**. This **PHY block** gives tighter control over timing and provides new features enabling higher data rate reception in UltraScale devices.
     - **MIPI D-PHY** transmitter and receiver functions are supported in the **HP I/O**s specific to the **Virtex UltraScale+**, **Kintex UltraScale+**, and **Zynq UltraScale+** devices.
-    - 
-- 
-- 
+- HD IO Banks and HP IO Banks contain configurable SelectIO interface receivers/drivers with these features:
+    - programmable control of **output strength** and **output slew rate**.
+    - **digitally controlled impedance (DCI)** (on-chip termination).
+    - ability to internally generate a reference voltage (**INTERNAL_VREF**).
+- Each IO bank contains 52 SelectIO pins:
+    - 48 capable of single-ended and differential IO standards.
+    - 4 are single-ended only IOBs (including multipurpose VRP pin).
+- Typical Single-ended IO standards:
+    - LVCMOS.
+    - LVTTL.
+    - HSTL.
+    - SSTL.
+    - HSUL.
+    - POD.
+- Typical Differential I/O standards:
+    - LVDS
+    - Mini_LVDS
+    - RSDS 
+    - PPDS
+    - BLVDS
+    - TMDS
+    - SLVS
+    - LVPECL 
+    - SUB_LVDS,
+    - differential HSTL, 
+    - differential  POD, 
+    - differential  HSUL,
+    - differential  SSTL.
 - 
 - 
 - 
