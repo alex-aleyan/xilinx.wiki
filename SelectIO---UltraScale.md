@@ -148,7 +148,7 @@ up to 3.3V.
         - **QUIET**: Impedance calibration is done once at device initialization, or each time the **RST pin** is asserted on the **DCIRESET primitive** for designs that include this primitive.
 - Must include and use the **DCIRESET primitive** in your design when using **DCI IO standard** (in **HP I/O** bank devices) on pins in IO Banks 65 (60,70 on devices with multiple SLRs.
     - Pulse **RST intput** to the **DCIRESET primitive** and wait for **LOCKED signal** to be asserted prior using **IO** configured as **DCI standard**.
-    - This is required because these IO pins ignore the **initial DCI calibration** that happens during the normal device initialization.
+    - This is required because these IO pins ignore the **initial DCI calibration** that happens during the normal device initialization (If DCIRESET was not used and DCIUpdateMode was set to QUIET, these pins would never have their DCI values set).
 
 ### Supply Voltages for the SelectIO Pins:
 <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/io_001.PNG" width="600">
