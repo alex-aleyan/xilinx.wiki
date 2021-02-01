@@ -137,7 +137,14 @@ up to 3.3V.
 - If the device temperatues vary significantly from the time the device is configured, the **DCI calibration** can be reset by instantiating the **DCIRESET primitive**:
     - Toggling **RST input** to the **DCIRESET primitive** restarts the calibration process.
     - all IOs using DCI become unavailable until the **LOCKED output** from **DCIRESET block** is asserted.
-
+### Match_cycle Configuration Option (a.k.a. DCI match):
+- halt the start-up sequence at the end of the device configuration sequence until the DCI logic has performed the first match (calibration) to the external reference resistor.
+### DCIUpdateMode Configuration Option:
+- overrides the control of how often the DCI circuit updates the impedance matching to the VRP reference resistor.
+- defaults to ASREQUIRED in the Xilinx implementation tools.
+- Values: 
+    - **ASREQUIRED**: Initial impedance calibration is made at device initialization, and dynamic impedance adjustments are made as needed throughout device operation (default).
+    - **QUIET**: Impedance calibration is done once at device initialization, or each time the **RST pin** is asserted on the **DCIRESET primitive** for designs that include this primitive.
 
 
 ### Supply Voltages for the SelectIO Pins:
