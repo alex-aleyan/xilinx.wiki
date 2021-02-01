@@ -104,13 +104,21 @@ up to 3.3V.
 
 ### DCI (Digitally Controlled Impedance):
 - DCI is only available in **HP I/O** banks (not available in **HR I/O** banks).
-- DCI uses one **multipurpose reference VRP** pin in each **IO** bank to control the impedance of the **driver** or the **parallel-termination** value for all of the **I/O**s of that bank.
-- PC board traces must be properly terminated to avoid **reflections** or **ringing** to achieve better signal integrity.
 - To terminate a trace, resistors are added to make the output and/or input match the impedance of the receiver or driver to the impedance of the trace. 
+- PC board traces must be properly terminated to avoid **reflections** or **ringing** to achieve better signal integrity.
+- By placing the termination resistors as close as possible to the output driver or input buffer, DCI eleminates the need for termination resistor on the board which:
+    - simplifies board routing.
+    - reduces on the board component count.
+    - eliminating stub reflection thus imrpoving signal integrity by .
+- DCI uses one **multipurpose reference VRP** pin in each **IO** bank to control the impedance value of either:
+    - the **driver** for all of the **I/O**s of that bank.
+    - the **parallel-termination** for all of the **I/O**s of that bank.
 - To matching the characteristic impedance of the transmission line, DCI can either:
     - control the output impedance of a driver, 
-    - or add a parallel termination present at the receiver.
-- 
+    - or add a **controlled parallel termination** present at the receiver.
+- The value of the termination resistor is determined by 
+    - the **ODT attribute** for the **controlled parallel termination** of the receiver buffer.
+    - the **OUTPUT_IMPEDANCE attribute** for the **controlled impedance** of the driver. 
 - VRP pin:
     - For all DCI I/O standards, the external reference resistor (RVRP) should be terminated to GND using a 240Ω resistor.
     - each VRP pin requires a unique reference resistor.
@@ -119,7 +127,12 @@ up to 3.3V.
         - process variation.
         - variations of temperature.
         - supply voltage fluctuations.
-        
+- To utilize the DCI feature in the design:
+    1. Assing one of the DC IO standards in the HP IO Bank.
+    1. Connect the VRP multi-funcion pin to a precision resistor (240Ω) tied to GND.
+    1. To control the termination value, set: 
+        - the **ODT attribute** for all applicable I/Os with the **controlled parallel terminations**.
+        - the **OUTPUT_IMPEDANCE attribute** for all applicable I/Os with  the **controlled impedance driver**.
 
 
 
