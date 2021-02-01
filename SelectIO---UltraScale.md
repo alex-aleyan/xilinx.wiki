@@ -71,11 +71,12 @@ up to 3.3V.
             - **UltraScale Architecture and Product Overview (DS890)**
             - **UltraScale and UltraScale+ FPGAs Packaging and Pinouts Product Specification (UG575)**
             - **Zynq UltraScale+ Device Packaging and Pinouts Product Specification User Guide (UG1075)**
-- Vcco (Collector-to-Collector Output Voltage): Supply Voltages for the SelectIO Pins:
+- Vcco (Collector-to-Collector Output Voltage): 
     - primary power supply of the I/O circuitry.
     - All VCCO pins for a given **HP I/O bank** must be connected to the same external voltage supply on the board; thus, all pins sharing the same VCCO level.
     - If the voltage supplied to **VCCO** exceeds the **HR IO** Bank's requirements, the device enters **over-voltage protection mode**.
-- Vref
-    - 
-    - 
-    <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/io_001.PNG" width="600">
+- Vref:
+    - a
+    - b
+- Supply Voltages for the SelectIO Pins:
+<img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/io_001.PNG" width="600">
