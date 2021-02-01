@@ -71,12 +71,29 @@ up to 3.3V.
             - **UltraScale Architecture and Product Overview (DS890)**
             - **UltraScale and UltraScale+ FPGAs Packaging and Pinouts Product Specification (UG575)**
             - **Zynq UltraScale+ Device Packaging and Pinouts Product Specification User Guide (UG1075)**
-- Vcco (Collector-to-Collector Output Voltage): 
+- **Vcco** (Collector-to-Collector Output Voltage): 
     - primary power supply of the I/O circuitry.
     - All VCCO pins for a given **HP I/O bank** must be connected to the same external voltage supply on the board; thus, all pins sharing the same VCCO level.
     - If the voltage supplied to **VCCO** exceeds the **HR IO** Bank's requirements, the device enters **over-voltage protection mode**.
-- Vref:
-    - a
-    - b
+- **Vref** (Input Reference Voltage):
+    - Single-ended IO stadrads with differential input buffer require Vref voltage to be provded to an IO Bank.
+    - Can be either:
+        - supplied to IO Bank via a dedicated **Vref pin**.
+        - **Internally Generated Vref** by either:
+            - enabled via **INTERFNAL_VREF** constraint.
+            - **Vref Scan** for **HP IO** Banks (VREF pin must be connected to GND with a 500Ω or 1KΩ resistor).
+- **Vccaux** (global auxiliary supply rail voltage) - used to:
+    - provide power to the interconnect logic.
+    - provide power to **input buffer** circuits for some IO standards:
+        - **single-ended IO** standards operating at **1.8V**.
+        - **2.5V** standards on **HR IO** Banks.
+        - **differential input buffer circuit** for most **differential** and **Vref IO** Standards.
+- **Vccaux_io** (global auxiliary IO supply rail voltage):
+    - provides power to the I/O circuitry (should be powered by 1.8V).
+- **Vccint_io** (internal supply for IO Banks).
+
+
+
+
 - Supply Voltages for the SelectIO Pins:
 <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/io_001.PNG" width="600">
