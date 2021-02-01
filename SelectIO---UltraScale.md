@@ -92,8 +92,15 @@ up to 3.3V.
     - provides power to the I/O circuitry (should be powered by 1.8V).
 - **Vccint_io** (internal supply for IO Banks).
 
+### State of I/Os During and After Configuration (Banks 0,65; Bank 60,70):
+- During configuration:
+    - **IO drivers** are **3-states** on all banks except **Bank 0** and **Bank 65** (**Bank 60** and **Bank 70** excluded as well on devices with multiple **SLR**s).
+    - all **HP I/O** banks use the default **IOSTANDARD = LVCMOS18**, **SLEW = FAST**, and **DRIVE = 12 mA** setting.
+- **Bank 0**: 
+    - contains **cofniguration pins** dedicated to the configuration functions.
+- **Bank 65** (multi-function, configuration bank): 
+    - contains multi-function IO pins which can be used for configuration and converted to programmable IO pins after configuration is complete.
+- **Bank 60,70**: devices with multiple Super Logic Regions (SLRs) utilize pins on Bank 60 and Bank 70 similarly to multi-function pins (see Bank 65).
 
-
-
-- Supply Voltages for the SelectIO Pins:
+### Supply Voltages for the SelectIO Pins:
 <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/io_001.PNG" width="600">
