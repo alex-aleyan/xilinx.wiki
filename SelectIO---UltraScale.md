@@ -102,5 +102,28 @@ up to 3.3V.
     - contains multi-function IO pins which can be used for configuration and converted to programmable IO pins after configuration is complete.
 - **Bank 60,70**: devices with multiple Super Logic Regions (SLRs) utilize pins on Bank 60 and Bank 70 similarly to multi-function pins (see Bank 65).
 
+### DCI (Digitally Controlled Impedance):
+- DCI is only available in **HP I/O** banks (not available in **HR I/O** banks).
+- DCI uses one **multipurpose reference VRP** pin in each **IO** bank to control the impedance of the **driver** or the **parallel-termination** value for all of the **I/O**s of that bank.
+- PC board traces must be properly terminated to avoid **reflections** or **ringing** to achieve better signal integrity.
+- To terminate a trace, resistors are added to make the output and/or input match the impedance of the receiver or driver to the impedance of the trace. 
+- To matching the characteristic impedance of the transmission line, DCI can either:
+    - control the output impedance of a driver, 
+    - or add a parallel termination present at the receiver.
+- 
+- VRP pin:
+    - For all DCI I/O standards, the external reference resistor (RVRP) should be terminated to GND using a 240Ω resistor.
+    - each VRP pin requires a unique reference resistor.
+    - DCI actively adjusts these impedances inside the I/O to calibrate to an external, precision reference resistor placed on the VRP pin.
+    - Thus, compensating for changes in I/O impedance due to 
+        - process variation.
+        - variations of temperature.
+        - supply voltage fluctuations.
+        
+
+
+
+
+
 ### Supply Voltages for the SelectIO Pins:
 <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/io_001.PNG" width="600">
