@@ -138,15 +138,17 @@ up to 3.3V.
     - Xilinx design primitive that provides the capability to perform a reset of the DCI controller state machine during normal operation of the design.
     - Toggling **RST input** to the **DCIRESET primitive** restarts the calibration process.
     - all IOs using DCI become unavailable until the **LOCKED output** from **DCIRESET block** is asserted.
-### Match_cycle Configuration Option (a.k.a. DCI match):
-- halt the start-up sequence at the end of the device configuration sequence until the DCI logic has performed the first match (calibration) to the external reference resistor.
-### DCIUpdateMode Configuration Option:
-- overrides the control of how often the DCI circuit updates the impedance matching to the VRP reference resistor.
-- defaults to ASREQUIRED in the Xilinx implementation tools.
-- Values: 
-    - **ASREQUIRED**: Initial impedance calibration is made at device initialization, and dynamic impedance adjustments are made as needed throughout device operation (default).
-    - **QUIET**: Impedance calibration is done once at device initialization, or each time the **RST pin** is asserted on the **DCIRESET primitive** for designs that include this primitive.
-
+- Match_cycle Configuration Option (a.k.a. DCI match):
+    - halt the start-up sequence at the end of the device configuration sequence until the DCI logic has performed the first match (calibration) to the external reference resistor.
+- DCIUpdateMode Configuration Option:
+    - overrides the control of how often the DCI circuit updates the impedance matching to the VRP reference resistor.
+    - defaults to ASREQUIRED in the Xilinx implementation tools.
+    - Values: 
+        - **ASREQUIRED**: Initial impedance calibration is made at device initialization, and dynamic impedance adjustments are made as needed throughout device operation (default).
+        - **QUIET**: Impedance calibration is done once at device initialization, or each time the **RST pin** is asserted on the **DCIRESET primitive** for designs that include this primitive.
+- Must include and use the **DCIRESET primitive** in your design when using **DCI IO standard** (in **HP I/O** bank devices) on pins in IO Banks 65 (60,70 on devices with multiple SLRs.
+    - Pulse **RST intput** to the **DCIRESET primitive** and wait for **LOCKED signal** to be asserted prior using **IO** configured as **DCI standard**.
+    - This is required because these IO pins ignore the **initial DCI calibration** that happens during the normal device initialization.
 
 ### Supply Voltages for the SelectIO Pins:
 <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/io_001.PNG" width="600">
