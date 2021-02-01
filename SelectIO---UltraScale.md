@@ -134,6 +134,14 @@ up to 3.3V.
         - the **ODT attribute** for all applicable I/Os with the **controlled parallel terminations**.
         - the **OUTPUT_IMPEDANCE attribute** for all applicable I/Os with  the **controlled impedance driver**.
 - **DCI cascading** - allows cascading the **VRP node** for multiple IO banks on the same **IO Bank Column**, so that only one **VRP pin** is connected to a precision resistor (UltraScale and UltraScale+ FPGAs Packaging and Pinouts Product Specification (UG575)).
+    - The guidelines when using DCI cascading are as follows:
+        - DCI cascading is only available through a column of HP I/O banks
+        - The master and slave SelectIO technology banks must all reside on the same HP I/O column on the device and can span the entire column unless there is an interposer boundary.
+        - DCI cascading cannot pass through the interposer boundaries of the larger UltraScale devices with stacked silicon interconnect (SSI) technology
+        - Master and slave I/O banks must have the same VCCO and VREF (if applicable) voltage.
+        - I/O banks in the same HP I/O column that are not using DCI (pass-through banks) do not have to comply with the VCCO and VREF voltage rules for combining DCI settings.
+        - DCI I/O banking compatibility rules must be satisfied across all master and slave banks.
+        - To locate I/O banks that reside in the same I/O column, see the figures in the Die Level Bank Numbering Overview section of the UltraScale and UltraScale+ FPGAs Packaging and Pinouts Product Specification (UG57
 - If the device temperatues vary significantly from the time the device is configured, the **DCI calibration** can be reset by instantiating the **DCIRESET primitive**:
     - Xilinx design primitive that provides the capability to perform a reset of the DCI controller state machine during normal operation of the design.
     - Toggling **RST input** to the **DCIRESET primitive** restarts the calibration process.
