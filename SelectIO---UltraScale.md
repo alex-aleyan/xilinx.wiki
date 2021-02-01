@@ -135,6 +135,7 @@ up to 3.3V.
         - the **OUTPUT_IMPEDANCE attribute** for all applicable I/Os with  the **controlled impedance driver**.
 - **DCI cascading** - allows cascading the **VRP node** for multiple IO banks on the same **IO Bank Column**, so that only one **VRP pin** is connected to a precision resistor (UltraScale and UltraScale+ FPGAs Packaging and Pinouts Product Specification (UG575)).
 - If the device temperatues vary significantly from the time the device is configured, the **DCI calibration** can be reset by instantiating the **DCIRESET primitive**:
+    - Xilinx design primitive that provides the capability to perform a reset of the DCI controller state machine during normal operation of the design.
     - Toggling **RST input** to the **DCIRESET primitive** restarts the calibration process.
     - all IOs using DCI become unavailable until the **LOCKED output** from **DCIRESET block** is asserted.
 ### Match_cycle Configuration Option (a.k.a. DCI match):
