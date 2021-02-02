@@ -125,3 +125,5 @@
         | ----------------------------------- | --------------- | ------------------ | ------------- | ------------------- | ------------------------------------------------------------------ |
         | QSFP1/2 jitter attenuated clock     | SI5328B/U87.29  | SI5328_CLOCK1_P    |     R40       | SMA J12.1           | Silicon Labs Si5328B LVDS precision clock.                         |
         | QSFP1/2 jitter attenuated clock     | SI5328B/U87.28  | SI5328_CLOCK1_P    |     R41       | SMA J13.1           | Multiplier/jitter Attenuated Clock (SI5328_CLOCK1/2_P/N)           |
+
+### trasceivers:
