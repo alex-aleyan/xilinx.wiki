@@ -127,3 +127,12 @@
         | QSFP1/2 jitter attenuated clock     | SI5328B/U87.28  | SI5328_CLOCK1_P    |     R41       | SMA J13.1           | Multiplier/jitter Attenuated Clock (SI5328_CLOCK1/2_P/N)           |
 
 ### trasceivers:
+- GTY transceivers in the XCVU37P are grouped into 4 channels (quads).
+    - twelve GTY quads on the left side of the XCVU37P  device.
+    - twelve GTY Quads on the right side of the XCVU37P  device.
+- VCU128 board provides access to 14 of the 24 GTY Quads:
+    - 4 GTY Quads are wired to **QSFP[1:4]** Module Connectors (**J42, J39, J35, J32**).
+    - 6 GTY Quads are wired to **FMC+ HSPC** connector DP[0:23] (**J18**).
+    - 4 GTY Quads are wired to the **PCIe** 16-lane edge connector (**P1**).
+    - 10 GTY Quads are **NOT USED** (GTYs **130, 133, 228-235**)
+the device.
