@@ -4,7 +4,7 @@
 - [overview](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#overview)
 - [clocks](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#clocks---setting-up-pins)
 - [clocks](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#clocks---setting-up-pins)
-- [trasceivers](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#trasceivers)
+- [GTY trasceivers](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#gty-trasceivers)
 
 ### Links:
 - https://www.avnet.com/shop/us/products/xilinx/ek-u1-vcu128-g-3074457345641321670
@@ -126,7 +126,7 @@
         | QSFP1/2 jitter attenuated clock     | SI5328B/U87.29  | SI5328_CLOCK1_P    |     R40       | SMA J12.1           | Silicon Labs Si5328B LVDS precision clock.                         |
         | QSFP1/2 jitter attenuated clock     | SI5328B/U87.28  | SI5328_CLOCK1_P    |     R41       | SMA J13.1           | Multiplier/jitter Attenuated Clock (SI5328_CLOCK1/2_P/N)           |
 
-### trasceivers:
+### GTY trasceivers:
 - GTY transceivers in the XCVU37P are grouped into 4 channels (quads).
     - twelve GTY quads on the left side of the XCVU37P  device.
     - twelve GTY Quads on the right side of the XCVU37P  device.
