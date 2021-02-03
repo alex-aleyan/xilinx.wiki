@@ -5,7 +5,7 @@
 - [clocks](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#clocks---setting-up-pins)
 - [clocks](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#clocks---setting-up-pins)
 - [GTY trasceivers](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#gty-trasceivers)
-
+- [QSFPs](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#zqsfp-28-gbs-module-connectors)
 ### Links:
 - https://www.avnet.com/shop/us/products/xilinx/ek-u1-vcu128-g-3074457345641321670
 - https://www.xilinx.com/products/boards-and-kits/vcu128-es1.html#overview
