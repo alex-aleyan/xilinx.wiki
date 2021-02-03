@@ -13,6 +13,8 @@
 ### [Docs](https://github.com/alex-aleyan/xilinx/tree/master/VCU128/docs)
 - Start with [VCU128 Evaluation Board - User Guide](https://github.com/alex-aleyan/xilinx/blob/master/VCU128/docs/ug1302-vcu128-eval-bd.pdf)
 - [Running the VCU128 Board Interface Test (BIT)]()
+- UG571 UltraScale Architecture SelectIO Resources
+- UG575 UltraScale and UltraScale+ FPGAs Packaging and Pinouts
 ### Overview:
 - FPGA: **Virtex UltraScale+ xcvu37p-fsvh2892-2L-e** FPGA 
     - 96 GTY transceivers (24 Quads): 
