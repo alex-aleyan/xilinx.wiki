@@ -136,3 +136,4 @@
     - 4 GTY Quads are wired to the **PCIe** 16-lane edge connector (**P1**).
     - 10 GTY Quads are **NOT USED** (GTYs **130, 133, 228-235**)
 the device.
+- Note: reference clock for a Quad can be sourced from the Quad above or the Quad below the GTY Quad of interest.
