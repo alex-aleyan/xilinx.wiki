@@ -140,7 +140,7 @@ the device.
 - Right-side Quads (QSFP1, QSFP2, QSFP3, QSFP4, FMCP_HSPC[0:23])
     - Quad 135
         - MGTREFCLK0 – QSFP1_SI570_CLOCK_P/N
-        - MGTREFCLK1 – NC
+        - MGTREFCLK1 – NC (not connected)
         - Four GTY transceivers allocated to QSFP1_TX/RX[1:4]_P/N
     - Quad 134
         - MGTREFCLK0 – QSFP2_SI570_CLOCK_P/N
@@ -156,27 +156,27 @@ the device.
         - Four GTY transceivers allocated to QSFP4_TX/RX[1:4]_P/N
     - Quad 129
         - MGTREFCLK0 - FMCP_HSPC_GBTCLK5_M2C_P/N
-        - NC
+        - NC (not connected)
         - Four GTY transceivers allocated to FMCP_HSPC_DP[20:23]
     - Quad 128
         - MGTREFCLK0 - FMCP_HSPC_GBTCLK4_M2C_P/N
-        - NC
+        - NC (not connected)
         - Four GTY transceivers allocated to FMCP_HSPC_DP[16:19]
     - Quad 127
         - MGTREFCLK0 – FMCP_HSPC_GBTCLK3_M2C_P/N
-        - NC
+        - NC (not connected)
         - Four GTY transceivers allocated to FMCP_HSPC_DP[12:15]
     - Quad 126
         - MGTREFCLK0 – FMCP_HSPC_GBTCLK2_M2C_P/N
-        - NC
+        - NC (not connected)
         - Four GTY transceivers allocated to FMCP_HSPC_DP[8:11]
     - Quad 125
         - MGTREFCLK0 – FMCP_HSPC_GBTCLK1_M2C_P/N
-        - NC
+        - NC (not connected)
         - Four GTY transceivers allocated to FMCP_HSPC_DP[4:7]
     - Quad 124
         - MGTREFCLK0 – FMCP_HSPC_GBTCLK0_M2C_P/N
-        - NC
+        - NC (not connected)
         - Four GTY transceivers allocated to FMCP_HSPC_DP[0:3]
 
 
