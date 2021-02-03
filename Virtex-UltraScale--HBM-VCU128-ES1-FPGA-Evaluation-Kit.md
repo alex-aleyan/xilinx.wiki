@@ -143,47 +143,52 @@ the device.
     - Quad 135
         - MGTREFCLK0 – QSFP1_SI570_CLOCK_P/N
         - MGTREFCLK1 – NC (not connected)
-        - Four GTY transceivers allocated to QSFP1_TX/RX[1:4]_P/N
+        - 4 GTY transceivers allocated to QSFP1_TX/RX[1:4]_P/N
     - Quad 134
         - MGTREFCLK0 – QSFP2_SI570_CLOCK_P/N
         - MGTREFCLK1 – SI5328_CLOCK1_C_P/N
-        - Four GTY transceivers allocated to QSFP2_TX/RX[1:4]_P/N
+        - 4 GTY transceivers allocated to QSFP2_TX/RX[1:4]_P/N
     - Quad 132
         - MGTREFCLK0 – QSFP3_SI570_CLOCK_P/N
         - MGTREFCLK1 – SI5328_CLOCK2_C_P/N
-        - Four GTY transceivers allocated to QSFP3_TX/RX[1:4]_P/N
+        - 4 GTY transceivers allocated to QSFP3_TX/RX[1:4]_P/N
     - Quad 131
         - MGTREFCLK0 – QSFP4_SI570_CLOCK_P/N
         - MGTREFCLK1 – SMA_REFCLK_INPUT_P/N
-        - Four GTY transceivers allocated to QSFP4_TX/RX[1:4]_P/N
+        - 4 GTY transceivers allocated to QSFP4_TX/RX[1:4]_P/N
     - Quad 129
         - MGTREFCLK0 - FMCP_HSPC_GBTCLK5_M2C_P/N
         - NC (not connected)
-        - Four GTY transceivers allocated to FMCP_HSPC_DP[20:23]
+        - 4 GTY transceivers allocated to FMCP_HSPC_DP[20:23]
     - Quad 128
         - MGTREFCLK0 - FMCP_HSPC_GBTCLK4_M2C_P/N
         - NC (not connected)
-        - Four GTY transceivers allocated to FMCP_HSPC_DP[16:19]
+        - 4 GTY transceivers allocated to FMCP_HSPC_DP[16:19]
     - Quad 127
         - MGTREFCLK0 – FMCP_HSPC_GBTCLK3_M2C_P/N
         - NC (not connected)
-        - Four GTY transceivers allocated to FMCP_HSPC_DP[12:15]
+        - 4 GTY transceivers allocated to FMCP_HSPC_DP[12:15]
     - Quad 126
         - MGTREFCLK0 – FMCP_HSPC_GBTCLK2_M2C_P/N
         - NC (not connected)
-        - Four GTY transceivers allocated to FMCP_HSPC_DP[8:11]
+        - 4 GTY transceivers allocated to FMCP_HSPC_DP[8:11]
     - Quad 125
         - MGTREFCLK0 – FMCP_HSPC_GBTCLK1_M2C_P/N
         - NC (not connected)
-        - Four GTY transceivers allocated to FMCP_HSPC_DP[4:7]
+        - 4 GTY transceivers allocated to FMCP_HSPC_DP[4:7]
     - Quad 124
         - MGTREFCLK0 – FMCP_HSPC_GBTCLK0_M2C_P/N
         - NC (not connected)
-        - Four GTY transceivers allocated to FMCP_HSPC_DP[0:3]
+        - 4 GTY transceivers allocated to FMCP_HSPC_DP[0:3]
 - [XCVU37P and XCVU47P Bank Diagrams](https://github.com/alex-aleyan/xilinx/blob/master/docs/ug572-ultrascale-clocking.pdf) \
     <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/trx_002.PNG" width="600">
 - Assignments: \
     <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/trx_000.PNG" width="600">
     <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/trx_001.PNG" width="600">
-
-
+### zQSFP+ (28 Gb/s) Module Connectors:
+- 4 QSFP28 small form-factor pluggable (28 Gb/s QSFP+) connectors:
+    - QSFP1 J42 (Bank 135).
+    - QSFP2 J39 (Bank 134).
+    - QSFP3 J35 (Bank 132).
+    - QSFP4 J32 (Bank 131).
+    <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/qsfp_000.PNG" width="600">
