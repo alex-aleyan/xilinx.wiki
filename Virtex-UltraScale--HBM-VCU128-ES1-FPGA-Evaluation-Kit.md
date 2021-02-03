@@ -178,6 +178,8 @@ the device.
         - MGTREFCLK0 – FMCP_HSPC_GBTCLK0_M2C_P/N
         - NC (not connected)
         - Four GTY transceivers allocated to FMCP_HSPC_DP[0:3]
-
+- Assignments:
+    <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/trx_000.PNG" width="600">
+    <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/trx_001.PNG" width="600">
 
 
