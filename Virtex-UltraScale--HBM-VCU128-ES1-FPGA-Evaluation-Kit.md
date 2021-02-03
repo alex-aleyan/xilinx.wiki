@@ -191,4 +191,4 @@ the device.
     - QSFP2 J39 (Bank 134).
     - QSFP3 J35 (Bank 132).
     - QSFP4 J32 (Bank 131).
-    <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/qsfp_000.PNG" width="600">
+    <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/qsfp_000.PNG" width="1000">
