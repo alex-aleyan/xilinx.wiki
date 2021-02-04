@@ -210,4 +210,4 @@ the device.
 - Half of the U19 16-bits are used (4.5 x 16-bits = 72-bit wide interface).
 - DDR4 memory interface bank VREF pins are not connected, but coupled with an **XDC's** ```set_property INTERNAL VREF``` constraint to invoke the **INTERNAL VREF** mode.
 - 72-bit wide DDR4 memory system is connected to XCVU37P U1 **HP** banks **64**, **65** and **66**.
-<img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/ddr4_000.PNG" width="1000">
+<img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/ddr4_000.png" width="1000">
