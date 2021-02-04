@@ -192,3 +192,6 @@ the device.
     - QSFP3 J35 (Bank 132).
     - QSFP4 J32 (Bank 131).
     <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/qsfp_000.PNG" width="1000">
+### DDR4 Memory:
+- 72-bit DDR4 component memory I/F, (U17-U19), [U73,U74]
+- 5 x Micron MT40A256M16GE-075E
