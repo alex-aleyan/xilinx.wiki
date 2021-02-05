@@ -200,6 +200,7 @@ the device.
     - see the “DDR3/DDR4 Design Guidelines” section of [UltraScale Architecture-Based FPGAs Memory IP LogiCORE IP Product Guide (PG150)](https://www.xilinx.com/support/documentation/ip_documentation/ultrascale_memory_ip/v1_4/pg150-ultrascale-memory-ip.pdf) for constraints guidelines of the memory component interfaces.
     - see the Micron MT40A512M16LY data sheet for more details on Micron DDR4
     - https://www.xilinx.com/products/intellectual-property/do-di-10gemac.html
+    - ddr4 explained: https://www.systemverilog.io/ddr4-basics
 - IC:
     - Micron MT40A512M16LY-075E
     - 8 Gb (512 Mb x 16)
