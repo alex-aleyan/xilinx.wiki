@@ -208,6 +208,7 @@ the device.
         - ```RAS```: Row Access Strobe.
         - ```CAS```: Column Access Strobe.
         - Address Bus is comprised of (from MSB down to LSB):
+            - ```CS```: for Rank > 1 meaning more than 1 ICs are utilized to build up the memory.
             - ```BG```: Bank Group Address
             - ```BA```: Bank Address
             - ```Row Address``` (The Row specified by the Row Address is known as **Page** or **Bit Line**)
