@@ -222,7 +222,7 @@ the device.
             - Row Address: **16 bits** (A0-A15)
             - Column Address: **10 bits** (A0-A9)
             - Page Size: **2KB**
-            - Notice: 8 * 2^(1+2+16+10) = 4 Gb ???
+            - Notice: 16 (DQ width) * 2^(1+2+16+10) = 8 Gb
 - IC:
     - Micron MT40A512M16LY-075E
     - 8 Gb (512 Mb x 16)
