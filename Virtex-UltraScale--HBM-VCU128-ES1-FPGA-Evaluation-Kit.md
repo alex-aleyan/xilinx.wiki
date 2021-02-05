@@ -207,18 +207,21 @@ the device.
         - ```DQs```: Data Strobe.
         - ```RAS```: Row Access Strobe.
         - ```CAS```: Column Access Strobe.
-    - Address Bus is comprised of (from MSB down to LSB):
-        - ```BG```: Bank Group Address
-        - ```BA```: Bank Address
-        - ```Row Address``` (The Row specified by the Row Address is known as **Page** or **Bit Line**)
-            - The width is standardized and may be comprised of **4, 8, or 16** bits.
-        - ```Column Address```: selects the data on the page to be fetched onto DQ.
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
+        - Address Bus is comprised of (from MSB down to LSB):
+            - ```BG```: Bank Group Address
+            - ```BA```: Bank Address
+            - ```Row Address``` (The Row specified by the Row Address is known as **Page** or **Bit Line**)
+                - The width is standardized and may be comprised of **4, 8, or 16** bits.
+            - ```Column Address```: selects the data on the page to be fetched onto DQ.
+    - DRAM Sizing and Addressing is standardized by JEDEC spec (see DDR4 JEDEC spec JESD79-4B). This board has 512Mbx16:
+        - It's an 8 Gb Addressing Table
+        - Bank Address:
+            - # of Bank Groups: 2
+            - BG Address: 1 bit (BG0)
+            - Bank Addresses in a BG: 2 bits (BA0~BA1)
+            - Row Address: 16 bits (A0-A15)
+            - Column Address: 10 bits (A0-A9)
+            - Page Size: 2KB
 - IC:
     - Micron MT40A512M16LY-075E
     - 8 Gb (512 Mb x 16)
