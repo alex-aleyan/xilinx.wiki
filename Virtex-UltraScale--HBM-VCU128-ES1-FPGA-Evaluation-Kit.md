@@ -195,12 +195,12 @@ the device.
     <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/qsfp_000.PNG" width="1000">
 ### DDR4 Memory:
 - References:
+    - ddr4 explained: https://www.systemverilog.io/ddr4-basics
     - see this example: ```XTP531 - VCU128 MIG Tutorial (v1.1)``` @ https://www.xilinx.com/products/boards-and-kits/vcu128-es1.html#documentation
     - Interface Performance: see UltraScale+ FPGA Data Sheet: DC and AC Switching Characteristics (DS923)
     - see the “DDR3/DDR4 Design Guidelines” section of [UltraScale Architecture-Based FPGAs Memory IP LogiCORE IP Product Guide (PG150)](https://www.xilinx.com/support/documentation/ip_documentation/ultrascale_memory_ip/v1_4/pg150-ultrascale-memory-ip.pdf) for constraints guidelines of the memory component interfaces.
     - see the Micron MT40A512M16LY data sheet for more details on Micron DDR4
     - https://www.xilinx.com/products/intellectual-property/do-di-10gemac.html
-    - ddr4 explained: https://www.systemverilog.io/ddr4-basics
 - IC:
     - Micron MT40A512M16LY-075E
     - 8 Gb (512 Mb x 16)
