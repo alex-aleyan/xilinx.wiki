@@ -193,7 +193,7 @@ the device.
     - QSFP3 J35 (Bank 132).
     - QSFP4 J32 (Bank 131).
     <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/qsfp_000.PNG" width="1000">
-### DDR4 Memor:
+### DDR4 Memory:
 - References:
     - ddr4 explained: https://www.systemverilog.io/ddr4-basics
     - see this example: ```XTP531 - VCU128 MIG Tutorial (v1.1)``` @ https://www.xilinx.com/products/boards-and-kits/vcu128-es1.html#documentation
