@@ -201,6 +201,24 @@ the device.
     - see the “DDR3/DDR4 Design Guidelines” section of [UltraScale Architecture-Based FPGAs Memory IP LogiCORE IP Product Guide (PG150)](https://www.xilinx.com/support/documentation/ip_documentation/ultrascale_memory_ip/v1_4/pg150-ultrascale-memory-ip.pdf) for constraints guidelines of the memory component interfaces.
     - see the Micron MT40A512M16LY data sheet for more details on Micron DDR4
     - https://www.xilinx.com/products/intellectual-property/do-di-10gemac.html
+- DDR4 brief review and terminology:
+    - Signals:
+        - ```DQ```: Data Bus and is the same width as Column bus.
+        - ```DQs```: Data Strobe.
+        - ```RAS```: Row Access Strobe.
+        - ```CAS```: Column Access Strobe.
+    - Address Bus is comprised of (from MSB down to LSB):
+        - ```BG```: Bank Group Address
+        - ```BA```: Bank Address
+        - ```Row Address``` (The Row specified by the Row Address is known as **Page** or **Bit Line**)
+            - The width is standardized and may be comprised of **4, 8, or 16** bits.
+        - ```Column Address```: selects the data on the page to be fetched onto DQ.
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
 - IC:
     - Micron MT40A512M16LY-075E
     - 8 Gb (512 Mb x 16)
