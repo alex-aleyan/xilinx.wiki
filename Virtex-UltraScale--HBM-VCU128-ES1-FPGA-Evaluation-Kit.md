@@ -193,7 +193,7 @@ the device.
     - QSFP3 J35 (Bank 132).
     - QSFP4 J32 (Bank 131).
     <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/qsfp_000.PNG" width="1000">
-### DDR4 Memory:
+### DDR4 Memor:
 - References:
     - ddr4 explained: https://www.systemverilog.io/ddr4-basics
     - see this example: ```XTP531 - VCU128 MIG Tutorial (v1.1)``` @ https://www.xilinx.com/products/boards-and-kits/vcu128-es1.html#documentation
@@ -206,11 +206,11 @@ the device.
     - 8 Gb (512 Mb x 16)
     - 1.2V 96-ball TFBGA
     - DDR4-2666
-- 72-bit DDR4 component memory I/F (Board Pins: **U17-U19** top; **U73,U74** botom)
-- 5 x Micron MT40A256M16GE-075E
+- 72-bit DDR4 component memory I/F (Board Pins: **U17-U19** top; **U73,U74** bottom)
+- Only half of the **U19** 16-bits are used (4.5 x 16-bits = 72-bit wide interface).
+- 5 (but actually only 4.5 of 5 ICs are utilized) x Micron MT40A256M16GE-075E
 - 4.5 GB DDR4 component memory system is comprised of five 512 Mb x 16 DDR4 SDRAM
 - located at U17-U19 (top) and U73-U74 (bottom).
-- Half of the U19 16-bits are used (4.5 x 16-bits = 72-bit wide interface).
 - DDR4 memory interface bank VREF pins are not connected, but coupled with an **XDC's** ```set_property INTERNAL VREF``` constraint to invoke the **INTERNAL VREF** mode.
 - 72-bit wide (4.5x16=72) DDR4 memory system is connected to XCVU37P U1 **HP** banks **64**, **65** and **66**.
 <img src="https://github.com/alex-aleyan/xilinx/blob/master/VCU128/figures/ddr4_000.png" width="600">
