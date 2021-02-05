@@ -221,7 +221,7 @@ the device.
             - Bank Addresses in a BG: **2 bits** (BA0~BA1)
             - Row Address: **16 bits** (A0-A15)
             - Column Address: **10 bits** (A0-A9)
-            - Page Size: **2KB**
+            - Page Size = (2^Column Address) * width of DQ =  **2^10 * 16 = 16384 bits = 2KB**
             - Notice: **16 (DQ width) * 2^(1+2+16+10) = 8 Gb**
 - IC:
     - Micron MT40A512M16LY-075E
