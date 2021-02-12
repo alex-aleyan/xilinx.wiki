@@ -3,7 +3,6 @@
 - [docs](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#docs)
 - [overview](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#overview)
 - [clocks](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#clocks---setting-up-pins)
-- [clocks](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#clocks---setting-up-pins)
 - [GTY trasceivers](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#gty-trasceivers)
 - [QSFPs](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#zqsfp-28-gbs-module-connectors)
 - [DDR4 Memory](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#ddr4-memory)
