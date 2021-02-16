@@ -49,7 +49,7 @@ Get Xilinx Document Navigator
 - **UG936** - [Debugger/ILA](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug936-vivado-tutorial-programming-debugging.pdf)
 
 ### UltraScale+:
-- **UG949** - [Overall Design Flow](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug949-vivado-design-methodology.pdf).
+- **UG949** - [Design Methodology Guide for the Vivado Design Suite](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2020_2/ug949-vivado-design-methodology.pdf).
 
 
 
