@@ -1,3 +1,9 @@
+### Task:
+- Project files: ```\\JOHN-WIN7-XPS\FPGA_Designs\vcu128```
+- See \\PETYA-XPS-W7\FPGA_Designs\omx3200\omx3200_srcs\*idx files:
+    - omx3200_ipfix_13p_top.txt
+    - omx3200_ipfix_13p_proj.srcs.txt
+
 ### Content:
 - [links](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#links)
 - [docs](https://github.com/alex-aleyan/xilinx/wiki/Virtex-UltraScale--HBM-VCU128-ES1-FPGA-Evaluation-Kit#docs)
