@@ -13,7 +13,8 @@
         - report_utilization
             - report_utilization -slr
         - report_timing_summary
-        - [report_design_analysis](https://www.youtube.com/watch?v=Cm23RJWQX7E)
+        - report_design_analysis
+            - [xilinx youtube video](https://www.youtube.com/watch?v=Cm23RJWQX7E))
             - report_design_analysis -h 
             - UG835 - Vivado Design Suite Tcl Command Reference Guide.
             - UG904 - Vivado Implementation.
