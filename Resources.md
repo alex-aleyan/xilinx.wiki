@@ -13,8 +13,8 @@
         - report_utilization
             - report_utilization -slr
         - report_timing_summary
-        - report_design_analysys
-            - report_design_analysys -timing
+        - report_design_analysis
+            - [xilinx youtube](https://www.youtube.com/watch?v=Cm23RJWQX7E)
         - report_fanout_nets
         - report_failfast
 
