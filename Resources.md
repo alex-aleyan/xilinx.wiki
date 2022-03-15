@@ -1,6 +1,6 @@
 ### Constraints:
 - UG903 - Using Constraints
-- [UG945 vivado using constraints tutorial](https://www.xilinx.com/content/dam/xilinx/support/documentation/sw_manuals/xilinx2020_1/ug945-vivado-using-constraints-tutorial.pdf)
+- [UG945 - Vivado Design Suite Tutorial: using constraints](https://www.xilinx.com/content/dam/xilinx/support/documentation/sw_manuals/xilinx2020_1/ug945-vivado-using-constraints-tutorial.pdf)
 
 ### Clock Domain Crossings:
 - [Cummings](http://www.sunburst-design.com/papers/)
