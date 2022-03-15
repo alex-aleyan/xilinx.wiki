@@ -3,14 +3,14 @@
 - [UG945 - Vivado Design Suite Tutorial: using constraints](https://www.xilinx.com/content/dam/xilinx/support/documentation/sw_manuals/xilinx2020_1/ug945-vivado-using-constraints-tutorial.pdf)
 
 ### Clock Domain Crossings:
-- http://en.wikipedia.org/wiki/Clock_Domain_Crossing_Verification
+- [Coding Style](https://github.com/alex-aleyan/hdl/blob/master/text_books/VHDL_Coding_Style.pdf)
 - [Cummings](http://www.sunburst-design.com/papers/)
     - [Clock Domain Crossing (CDC) Design & Verification Techniques Using SystemVerilog](https://github.com/alex-aleyan/hdl/blob/master/text_books/CummingsSNUG2008Boston_CDC-%20Clock%20Domain%20Crossing%20Design%20and%20Verification%20Techniques%20Using%20SystemVerilog.pdf)
     - http://www.sunburst-design.com/papers/CummingsSNUG2002SJ_FIFO1.pdf
     - http://www.sunburst-design.com/papers/CummingsSNUG2002SJ_FIFO2.pdf
 - http://www.verilab.com/files/sva_cdc_paper_dvcon2006.pdf
 - “Clock Domain Crossing Demystified: The Second Generation Solution for CDC Verification,”
-- [Coding Style](https://github.com/alex-aleyan/hdl/blob/master/text_books/VHDL_Coding_Style.pdf)
+- http://en.wikipedia.org/wiki/Clock_Domain_Crossing_Verification - See references on this page!
 
 ### Resets:
 - [Cummings](http://www.sunburst-design.com/papers/)
