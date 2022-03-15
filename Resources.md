@@ -14,6 +14,7 @@
             - report_utilization -slr
         - report_timing_summary
         - [report_design_analysis](https://www.youtube.com/watch?v=Cm23RJWQX7E)
+            - report_design_analysis -h 
         - report_fanout_nets
         - report_failfast
 
