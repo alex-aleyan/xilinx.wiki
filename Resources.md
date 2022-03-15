@@ -2,3 +2,20 @@
 - [Cummings](http://www.sunburst-design.com/papers/)
     - [Clock Domain Crossing (CDC) Design & Verification Techniques Using SystemVerilog](https://github.com/alex-aleyan/hdl/blob/master/text_books/CummingsSNUG2008Boston_CDC-%20Clock%20Domain%20Crossing%20Design%20and%20Verification%20Techniques%20Using%20SystemVerilog.pdf)
 - [Coding Style](https://github.com/alex-aleyan/hdl/blob/master/text_books/VHDL_Coding_Style.pdf)
+
+### Vivado:
+- Reports:
+    - Post-Synthesis:
+        - Report DRC (Design Rule Check).
+        - Report Clock Interactions.
+        - Report Timing Summary.
+    - Post-Implementation:
+        - report_utilization
+            - report_utilization -slr
+        - report_timing_summary
+        - report_design_analysys
+            - report_design_analysys -timing
+        - report_fanout_nets
+        - report_failfast
+
+    
