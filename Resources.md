@@ -16,8 +16,8 @@
         - [report_design_analysis](https://www.youtube.com/watch?v=Cm23RJWQX7E)
             - report_design_analysis -h 
             - UG835 - Vivado Design Suite Tcl Command Reference Guide.
-            - UG904 - .
-            - UG949 - .
+            - UG904 - Vivado Implementation.
+            - UG949 - UltraFast Design Methodology Guide.
         - report_fanout_nets
         - report_failfast
 
