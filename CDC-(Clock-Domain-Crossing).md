@@ -1,9 +1,9 @@
 Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using SystemVerilog.pdf
 
-- multi-bit CDC techniques:
+- Multi-bit CDC techniques:
 - Multi-bit signal consolidation
 - Consolidation
-- consolidation and an extra flip-flop
+- Consolidation and an extra flip-flop
     - Multi-Cycle Path (MCP) formulation (settling the bus and adding enable signal)
         -  MCP formulation using a synchronized enable pulse
         - Closed-loop - MCP formulation with feedback
