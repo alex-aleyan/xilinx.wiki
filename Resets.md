@@ -28,8 +28,8 @@
         end if;
     end
     ```
-- 
-- 
+- FPGAs have dedicated reset trees and most things are already taken care of for you.
+- Don't mix follow flip flops and reset-able flip flops under a single process. Separate them! (straight from cummings). Better just reset all flipflops including the "follower" flipflops.
 - 
 - 
 - 
