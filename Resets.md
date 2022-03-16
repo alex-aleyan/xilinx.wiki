@@ -16,7 +16,18 @@
 - Synchronous Resets are automatically timed and don't require special timing constraints.
 - Synchronous Resets don't need special switches/settings to analyze timing.
 - Some FPGA components (**BRAM**'s output registers) utilize **Synchronous Resets** only - thus using async resets in you code will prevent the tool from utilizing the BRAM thus worsening the place&route effort.
-- Instead of using **Async Reset**, it has become a common technique to make at least the **deassertion** of the Reset __synchronous to the clock__ thus assuring that the reset is captured and maximum **Reset Recovery Time** is achieved.
+- Instead of using **Async Reset**, it has become a common technique to make at least the **deassertion** of the Reset __synchronous to the clock__ thus assuring that the reset is captured and maximum **Reset Recovery Time** is achieved:
+    ```
+    process(clk; rst_n) then
+        if (rst_n = '0') then
+            rff1 <= '0';
+            rff2 <= '0';
+        elsif ( rising_edge(clk) ) then -- notice we wait for the clock edge to deassert the rff1 and propogate to rff2
+            rff1 <= '1';
+            rff2 <= rff1 ;
+        end if;
+    end
+    ```
 - 
 - 
 - 
