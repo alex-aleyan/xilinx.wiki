@@ -32,7 +32,8 @@
 - Two philosophies for follower flip flops:
     - Don't mix follow flip flops and reset-able flip flops under a single process. Separate them! (straight from cummings). Better just reset all flipflops including the "follower" flipflops.
     - Don't reset shift registers at all! Instead, hold the reset long enough for the reset values to propagate thru the shift registers. I like this one better since it would utilize less logic thus easing the optimization effort of the tool!
-- Removing reset signal can save resources and improve timing tremendously. Avoid Set/Clear control signals.
+- Removing reset signal can save resources and improve timing tremendously. 
+- Avoid Set/Clear control signals.
 - 
 - 
 - 
