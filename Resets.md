@@ -29,7 +29,21 @@
     end
     ```
 - FPGAs have dedicated reset trees and most things are already taken care of for you.
-- Don't mix follow flip flops and reset-able flip flops under a single process. Separate them! (straight from cummings). Better just reset all flipflops including the "follower" flipflops.
+- Don't mix follow flip flops and reset-able flip flops under a single process. Separate them! (straight from cummings). Better just reset all flipflops including the "follower" flipflops (but other resources recommend not resetting shift registers at all - hold the reset long enough for the reset value to propogate).
+- Removing reset signal can save resources and improve timing tremendously. Avoid Set/Clear control signals.
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
 - 
 - 
 - 
