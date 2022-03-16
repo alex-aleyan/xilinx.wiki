@@ -9,8 +9,8 @@
 - Most reset signals are active low since the CMOS transistors can easier sink the current than to source the current.
 - Most FPGAs provide elements with both Synch Resets (preferred) and Async Resets. 
 - It's always a good idea to use as fewer control signals (Reset, Set, Clear) as possible.
-- 
-- 
+- The advantage of Async Resets is that datapath is guaranteed to be clean (no extra logic is utilized to implement a Sync Reset; this comes straight from Cummings papers by the way).
+- Minimum Recover Time (MRT; a.k.a. Reset Recovery Time) is the time between the diassertion of the reset and the next triggering edge of the clock.
 - 
 - 
 - 
