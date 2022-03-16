@@ -3,20 +3,20 @@
 ### Lecture 11 Notes:
 - Tools are tuned for synchronous logic/resets.
 - Asynchronous logic **used to be** popular due to lower power consumption (fewer voltage switching yields less power consumption; typically clock consumes 50% of the power on a chip).
-- **A**sync logic utilizes hand shaking which essentially consumes almost as much power as clocks.
-- Async is utilized seldomly but maybe implemented due to protocol requirements, to meet speed requirements, or solve sepcial problems like implementing a frequency divider if low-skew buffer in unavailable. 
-- Async Reset is independent of the clock.
-- Sync Reset - a reset is considered synchronous if assertion and desertion are both synchronous with the clock.
-- Most reset signals are active low since the CMOS transistors can easier sink the current than to source the current.
-- Most FPGAs provide elements with both Synch Resets (preferred) and Async Resets. 
-- It's always a good idea to use as fewer control signals (Reset, Set, Clear) as possible.
-- The advantage of Async Resets is that datapath is guaranteed to be clean (no extra logic is utilized to implement a Sync Reset; this comes straight from Cummings papers by the way).
-- Minimum Recover Time (**RT**; a.k.a. Reset Recovery Time) is the time between the deassertion of the reset and the next triggering edge of the clock.
-- Violation of MRT may leave a circuit in metastable state (the data did not have enough time to "settle"). Utilize double flopps to drive the Async Reset on a flip flop (insert the double flop between the source of the reset signal and the Async Pin on the flop - see figure at 36:00 of Lecture 11).
-- Synchronous Resets are automatically timed and don't require special timing constraints.
-- Synchronous Resets don't need special switches/settings to analyze timing.
-- Some FPGA components (**BRAM**'s output registers) utilize **Synchronous Resets** only - thus using async resets in you code will prevent the tool from utilizing the BRAM thus worsening the place&route effort.
-- Instead of using **Async Reset**, it has become a common technique to make at least the **deassertion** of the Reset __synchronous to the clock__ thus assuring that the reset is captured and maximum **Reset Recovery Time** is achieved:
+- **Async logic** utilizes hand shaking which essentially consumes almost as much power as clocks.
+- **Async logic** is utilized seldomly but maybe implemented due to protocol requirements, to meet speed requirements, or solve special problems like implementing a frequency divider if low-skew buffer in unavailable. 
+- **Async Reset** - a reset independent of the clock.
+- **Sync Reset** - a reset is considered synchronous if assertion and desertion are both synchronous with the clock.
+- Most **Resets** are **active low** since the CMOS transistors can easier **sink the current** than to **source the current**.
+- Most FPGAs provide elements with both **Synch Resets** (preferred) and **Async Resets**. Always check the device documentation for details.
+- Try to minimize usage of control signals (**Reset**, **Set**, **Clear**) as much as possible.
+- The advantage of **Async Resets** is that **datapath** is guaranteed to be clean (no extra logic is utilized to implement an **Async Reset**; this comes straight from **Cummings papers** by the way).
+- Minimum **Recover Time** (**RT**; a.k.a. **Reset Recovery Time**) is the **time between the de-assertion of the reset and the next triggering edge of the clock**.
+- Violation of **RT** may leave a circuit in **metastable state** (the data did not have enough time to "settle"). Utilize double flops to drive the Async Reset on a flip flop (insert the double flop between the source of the reset signal and the Async Pin on the flop thus synchronizing it before it reaches the flop - see figure at 36:00 of Lecture 11).
+- **Synchronous Resets** are automatically timed and **don't require special timing constraints**.
+- **Synchronous Resets** don't require switches/settings to analyze timing.
+- Some FPGA components (**BRAM**'s output registers) utilize **Synchronous Resets** only - thus using **Async Resets** in you code will prevent the tool from utilizing the **BRAM** thus worsening the **place&route effort**.
+- Instead of using **Async Reset**, it has become a common technique to make at least the **de-assertion** of the Reset **synchronous to the clock** thus assuring that the reset is captured and maximum **Reset Recovery Time** is achieved:
     ```
     process(clk; rst_n) then
         if (rst_n = '0') then
@@ -28,12 +28,11 @@
         end if;
     end
     ```
-- FPGAs have dedicated reset trees and most things are already taken care of for you.
-- Two philosophies for follower flip flops:
-    - Don't mix follow flip flops and reset-able flip flops under a single process. Separate them! (straight from cummings). Better just reset all flipflops including the "follower" flipflops.
+- FPGAs have dedicated **reset trees** and most things are already taken care of for you.
+- Two philosophies for follower flip flops (shift registers):
+    - Don't mix follower flip flops and reset-able flip flops under a single process. Separate them! (straight from cummings). Better just reset all flipflops including the "follower" flipflops.
     - Don't reset shift registers at all! Instead, hold the reset long enough for the reset values to propagate thru the shift registers. I like this one better since it would utilize less logic thus easing the optimization effort of the tool!
 - Removing reset signal can save resources and improve timing tremendously. 
-- Avoid Set/Clear control signals.
 - 
 - 
 - 
