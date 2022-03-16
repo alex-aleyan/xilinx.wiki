@@ -34,11 +34,17 @@
     - Don't mix follower flip flops and reset-able flip flops under a single process. Separate them as shown below! (straight from cummings). Better just reset all flipflops including the "follower" flipflops.
         ```
         // Splitting resettable and follower flops into two separate always blocks!
-        always @(posedge clk)
-            if (!rst_n) q1 <= 1'b0;
-            else q1 <= d;
-
-        always @(posedge clk)
+        // Resettable FF:
+        always @(posedge clk) begin
+            if (!rst_n) begin
+                rff1 <= 1'b0;
+            end else begin
+                rff1 <= d;
+            end
+        end
+        // Follower FF:
+        always @(posedge clk) begin
             q2 <= q1;
+        end
         ```
     - BETTER: Don't reset shift registers at all! Instead, hold the reset long enough for the reset values to propagate thru the shift registers. I like this one better since it would utilize less logic thus easing the optimization effort of the tool! Removing reset signal can save resources and improve timing tremendously. 
