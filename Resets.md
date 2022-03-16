@@ -12,9 +12,9 @@
 - The advantage of Async Resets is that datapath is guaranteed to be clean (no extra logic is utilized to implement a Sync Reset; this comes straight from Cummings papers by the way).
 - Minimum Recover Time (**MRT**; a.k.a. Reset Recovery Time) is the time between the diassertion of the reset and the next triggering edge of the clock.
 - Violation of MRT may leave a circuit in metastable state (the data did not have enough time to "settle"). Utilize double flopps to drive the Async Reset on a flip flop (insert the double flop between the source of the reset signal and the Async Pin on the flop - see figure at 36:00 of Lecture 11).
-- 
-- 
-- 
+- Synchronous Resets are automatically timed and don't require special timing constraints.
+- Synchronous Resets don't need special switches/settings to analyze timing.
+- Some FPGA components (**BRAM**) utilize **Synchronous Resets** only - thus using async resets in you code will prevent the tool from utilizing the BRAM thus worsening the place&route effort.
 - 
 - 
 - 
