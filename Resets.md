@@ -31,20 +31,23 @@
     ```
 - FPGAs have dedicated **reset trees** and most things are already taken care of for you.
 - Two philosophies for follower flip flops (shift registers):
-    - Don't mix follower flip flops and reset-able flip flops under a single process. Separate them as shown below! (straight from cummings). Better just reset all flipflops including the "follower" flipflops.
+    - Don't mix follower flip flops and reset-able flip flops under a single process (otherwise extra logic is utilized to reset the follower FFs). Separate them as shown below! (straight from cummings). In this case, better just reset all flipflops including the "follower" flipflops.
         ```
         // Splitting resettable and follower flops into two separate always blocks!
-        // Resettable FF:
+        // Such mix bag is an indication of congested design being optimized/patched here and there; bag practice but works.
+        // Resettable follower FF:
         always @(posedge clk) begin
             if (!rst_n) begin
                 rff1 <= 1'b0;
+                rff2 <= 1'b0;
             end else begin
                 rff1 <= d;
+                rff2 <= rff1 ;
             end
         end
-        // Follower FF:
+        // Follower FF without Reset:
         always @(posedge clk) begin
-            q2 <= q1;
+            rff3 <= rff2 ;
         end
         ```
     - BETTER: Don't reset shift registers at all! Instead, hold the reset long enough for the reset values to propagate thru the shift registers. I like this one better since it would utilize less logic thus easing the optimization effort of the tool! Removing reset signal can save resources and improve timing tremendously. 
