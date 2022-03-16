@@ -1,6 +1,7 @@
 ### Sources: 
 - https://github.com/alex-aleyan/xilinx/wiki/Sources
 ### Resets
+- System reset is required in order to put the logic into a known state.
 - Tools are tuned for synchronous logic/resets.
 - Asynchronous logic **used to be** popular due to lower power consumption (fewer voltage switching yields less power consumption; typically clock consumes 50% of the power on a chip).
 - **Async logic** utilizes hand shaking which essentially consumes almost as much power as clocks.
@@ -30,5 +31,14 @@
     ```
 - FPGAs have dedicated **reset trees** and most things are already taken care of for you.
 - Two philosophies for follower flip flops (shift registers):
-    - Don't mix follower flip flops and reset-able flip flops under a single process. Separate them! (straight from cummings). Better just reset all flipflops including the "follower" flipflops.
+    - Don't mix follower flip flops and reset-able flip flops under a single process. Separate them as shown below! (straight from cummings). Better just reset all flipflops including the "follower" flipflops.
+        ```
+        // Splitting resettable and follower flops into two separate always blocks!
+        always @(posedge clk)
+            if (!rst_n) q1 <= 1'b0;
+            else q1 <= d;
+
+        always @(posedge clk)
+            q2 <= q1;
+        ```
     - BETTER: Don't reset shift registers at all! Instead, hold the reset long enough for the reset values to propagate thru the shift registers. I like this one better since it would utilize less logic thus easing the optimization effort of the tool! Removing reset signal can save resources and improve timing tremendously. 
