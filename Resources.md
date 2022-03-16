@@ -1,3 +1,10 @@
+### YouTube Channels:
+- [Greg Stitt] (https://www.youtube.com/channel/UCxWas99LHAJj5Q_lky7D8eg)
+- [Nandland](https://www.youtube.com/c/Nandland)
+- [XilinxInc](https://www.youtube.com/user/XilinxInc)
+- [cadencedesignsystems](https://www.youtube.com/c/cadencedesignsystems)
+
+
 ### Constraints:
 - UG903 - Using Constraints
 - [UG945 - Vivado Design Suite Tutorial: using constraints](https://www.xilinx.com/content/dam/xilinx/support/documentation/sw_manuals/xilinx2020_1/ug945-vivado-using-constraints-tutorial.pdf)
