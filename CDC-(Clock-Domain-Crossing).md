@@ -10,4 +10,6 @@ Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using Syste
         - Closed-loop - MCP formulation with acknowledge feedback
 - Multi-bit CDC signal passing using asynchronous FIFOS
 - Multi-bit CDC signal passing using 1-deep / 2-register FIFO synchronizer
- 
+
+### Notes:
+- Use clock manager when dividing the clocks. Do not do it via logic. 
