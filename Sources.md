@@ -25,23 +25,6 @@
     - http://www.sunburst-design.com/papers/CummingsSNUG2003Boston_Resets.pdf
     - http://www.sunburst-design.com/papers/HunterSNUGSV_UVM_Resets_paper.pdf
 
-### Vivado:
-- Reports:
-    - Post-Synthesis:
-        - Report DRC (Design Rule Check).
-        - Report Clock Interactions.
-        - Report Timing Summary.
-    - Post-Implementation:
-        - report_utilization
-            - report_utilization -slr
-        - report_timing_summary
-        - report_design_analysis
-            - [xilinx youtube video](https://www.youtube.com/watch?v=Cm23RJWQX7E))
-            - report_design_analysis -h 
-            - UG835 - Vivado Design Suite Tcl Command Reference Guide.
-            - UG904 - Vivado Implementation.
-            - UG949 - UltraFast Design Methodology Guide.
-        - report_fanout_nets
-        - report_failfast
+
 
     
