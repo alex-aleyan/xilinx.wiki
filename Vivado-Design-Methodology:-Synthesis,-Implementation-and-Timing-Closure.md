@@ -44,7 +44,7 @@
 
 ### Post-Synthesis (see **At Synthesis** above):
 - Perform
-  - Check VDS
+  - **Check VDS**
   - **Design Rule Check**: Flow Navigator -> Open Synthesized Design -> Report DRC
   - https://www.xilinx.com/video/hardware/running-design-rule-checks-drcs-in-vivado.html
 - ```xilinx::designutils::report_failfast```
