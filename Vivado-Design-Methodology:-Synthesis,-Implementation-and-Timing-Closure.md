@@ -29,7 +29,7 @@
         - **Report Timing Summary** (report_timing_summary).
     - Post-Implementation:
         - **Report DRC** (Design Rule Check).
-        - **report_utilization**
+        - **Report Utilization**
             - report_utilization -slr
         - **Report Timing Summary** (Check Timing, Intra-Clock Paths, Inter-Clock Paths, Unconstrained Paths).
         - **Report Clock Interactions** (Black - no path between clocks exist, Green - 2 clocks interact and constrained, Yellow - partial false path, Red - clocks interact and constraints are missing).
