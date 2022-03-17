@@ -26,12 +26,12 @@
     - Post-Synthesis:
         - Report DRC (Design Rule Check).
         - Report Clock Interactions.
-        - Report Timing Summary.
+        - Report Timing Summary (report_timing_summary).
     - Post-Implementation:
         - Report DRC (Design Rule Check).
         - report_utilization
             - report_utilization -slr
-        - report_timing_summary
+        - Report Timing Summary (report_timing_summary)
         - report_design_analysis
             - [xilinx youtube video](https://www.youtube.com/watch?v=Cm23RJWQX7E))
             - report_design_analysis -h 
