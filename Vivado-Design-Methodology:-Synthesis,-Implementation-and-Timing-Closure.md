@@ -21,6 +21,25 @@
     - **Hold** violation: should not occur at the completion of the implementation run.
     - **Setup** violations: ideally do not occur here; if occur, utilize logic optimization coding techniques in your design's code. 
 
+### Vivado Reports:
+- Reports:
+    - Post-Synthesis:
+        - Report DRC (Design Rule Check).
+        - Report Clock Interactions.
+        - Report Timing Summary.
+    - Post-Implementation:
+        - report_utilization
+            - report_utilization -slr
+        - report_timing_summary
+        - report_design_analysis
+            - [xilinx youtube video](https://www.youtube.com/watch?v=Cm23RJWQX7E))
+            - report_design_analysis -h 
+            - UG835 - Vivado Design Suite Tcl Command Reference Guide.
+            - UG904 - Vivado Implementation.
+            - UG949 - UltraFast Design Methodology Guide.
+        - report_fanout_nets
+        - report_failfast
+
 ### Post-Synthesis (see **At Synthesis** above):
 - Perform
   - Check VDS
