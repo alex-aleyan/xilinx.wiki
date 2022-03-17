@@ -24,16 +24,16 @@
 ### Vivado Reports:
 - Reports:
     - Post-Synthesis:
-        - Report DRC (Design Rule Check).
-        - Report Clock Interactions.
-        - Report Timing Summary (report_timing_summary).
+        - **Report DRC** (Design Rule Check).
+        - **Report Clock Interactions**.
+        - **Report Timing Summary** (report_timing_summary).
     - Post-Implementation:
-        - Report DRC (Design Rule Check).
-        - report_utilization
+        - **Report DRC** (Design Rule Check).
+        - **report_utilization**
             - report_utilization -slr
-        - Report Timing Summary (Check Timing, Intra-Clock Paths, Inter-Clock Paths, Unconstrained Paths).
-        - Report Clock Interactions (Black - no path between clocks exist, Green - 2 clocks interact and constrained, Yellow - partial false path, Red - clocks interact and constraints are missing).
-        - report_design_analysis
+        - **Report Timing Summary** (Check Timing, Intra-Clock Paths, Inter-Clock Paths, Unconstrained Paths).
+        - **Report Clock Interactions** (Black - no path between clocks exist, Green - 2 clocks interact and constrained, Yellow - partial false path, Red - clocks interact and constraints are missing).
+        - **report_design_analysis**
             - [xilinx youtube video](https://www.youtube.com/watch?v=Cm23RJWQX7E))
             - report_design_analysis -h 
             - UG835 - Vivado Design Suite Tcl Command Reference Guide.
@@ -45,14 +45,14 @@
 ### Post-Synthesis (see **At Synthesis** above):
 - Perform
   - Check VDS
-  - Design Rule Check**Flow Navigator -> Open Synthesized Design -> Report DRC**
+  - **Design Rule Check**: Flow Navigator -> Open Synthesized Design -> Report DRC
   - https://www.xilinx.com/video/hardware/running-design-rule-checks-drcs-in-vivado.html
 - ```xilinx::designutils::report_failfast```
-- **Flow Navigator -> Open Synthesized Design -> Report Clock Interactions**
+- **Report Clock Interactions**: Flow Navigator -> Open Synthesized Design -> Report Clock Interactions
   - Check ```Timed (unsafe)``` - indicates issues with constraints.
   - Check ```Partial False Path (unsafe)``` - indicates issues with constrains (CDC).
   - Resolve any negative **WNS** but ignore **WHS** (resolved during implementation by the tool by utilizing delay insertion).
-- **Flow Navigator -> Open Synthesized Design -> Report Timing Summary**
+- **Report Timing Summary**: Flow Navigator -> Open Synthesized Design -> Report Timing Summary
   - Should not report any ***Setup*** violations; only ***Hold*** and ***Pulse Width???*** are allows.
 ### Typical Implementation Strategies to explore:
 - Default / High Performance synthesis strategies
