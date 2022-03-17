@@ -28,6 +28,7 @@
         - Report Clock Interactions.
         - Report Timing Summary.
     - Post-Implementation:
+        - Report DRC (Design Rule Check).
         - report_utilization
             - report_utilization -slr
         - report_timing_summary
