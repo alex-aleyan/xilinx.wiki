@@ -31,7 +31,8 @@
         - Report DRC (Design Rule Check).
         - report_utilization
             - report_utilization -slr
-        - Report Timing Summary (report_timing_summary)
+        - Report Timing Summary (Check Timing, Intra-Clock Paths, Inter-Clock Paths, Unconstrained Paths).
+        - Report Clock Interactions (Black - no path between clocks exist, Green - 2 clocks interact and constrained, Yellow - partial false path, Red - clocks interact and constraints are missing).
         - report_design_analysis
             - [xilinx youtube video](https://www.youtube.com/watch?v=Cm23RJWQX7E))
             - report_design_analysis -h 
