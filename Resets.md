@@ -1,5 +1,6 @@
 ### Sources: 
 - https://github.com/alex-aleyan/xilinx/wiki/Sources
+
 ### Resets
 - System reset is required in order to put the logic into a known state.
 - Tools are tuned for synchronous logic/resets.
