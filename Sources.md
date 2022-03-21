@@ -24,7 +24,7 @@
     - http://www.sunburst-design.com/papers/CummingsSNUG2002SJ_Resets.pdf
     - http://www.sunburst-design.com/papers/CummingsSNUG2003Boston_Resets.pdf
     - http://www.sunburst-design.com/papers/HunterSNUGSV_UVM_Resets_paper.pdf
-
+- https://www.xilinx.com/support/documentation/white_papers/wp272.pdf
 
 
     
