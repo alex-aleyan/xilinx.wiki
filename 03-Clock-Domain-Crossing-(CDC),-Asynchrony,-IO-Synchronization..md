@@ -14,3 +14,7 @@ Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using Syste
 ### Notes:
 - Use clock manager when dividing the clocks. Do not do it via logic.
 - The [ODDR output module](https://support.xilinx.com/s/question/0D52E00006hpcgDSAQ/why-oddr-for-forwarded-clock?language=en_US) has to be utilized when bringing FPGA's internal clocks to an external pin.
+- when pin planning, remember that the data input and its corresponding clock should enter the FPGA on the same clock region.
+- When bridging data between clock domains - use a SINGLE Control Signal.
+- Always double-register the control signals in the new clock domain and never use metastable signals as Write Enable or Address to RAM.
+    - The double registers should be placed as close as possible to reduce the propagation of metastable signal.
