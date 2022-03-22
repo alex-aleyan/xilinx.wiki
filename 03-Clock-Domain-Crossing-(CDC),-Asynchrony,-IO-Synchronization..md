@@ -18,3 +18,19 @@ Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using Syste
 - When bridging data between clock domains - use a SINGLE Control Signal.
 - Always double-register the control signals in the new clock domain and never use metastable signals as Write Enable or Address to RAM.
     - The double registers should be placed as close as possible to reduce the propagation of metastable signal.
+- Pulse Synchronization:
+    - In addition to double-register, add the edge detector logic consisting of 1 more register and an AND gate with one of two inputs inverted:
+    ```
+    process(Clock_Fast)
+    begin
+    if (rising_edge(Clock_Fast)) then
+        -- Double Register Synchronization Logic:
+        Strobe_Fast_Clk <= Strobe_Slow_Clk;      -- Strobe_Fast_Clk       is meta-stable signal
+        Strobe_Fast_Clk_dly1 <= Strobe_Fast_Clk; -- Strobe_Fast_Clk_dly1  is stable after double reg
+
+        -- Edge Detect Logic:
+        Strobe_Fast_Clk_dly2 <= Strobe_Fast_Clk_dly1;
+        Strobe_RE_Detect_xS <= Strobe_Fast_Clk_dly1_xS and (not Strobe_Fast_Clk_dly2_xS);
+    end if;
+    end process;
+    ```
