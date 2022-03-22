@@ -21,7 +21,17 @@ Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using Syste
 - Pulse Synchronization:
     - **Two Flip-Flop Synchronizer**:
         <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_rr.png" width="600">
-    - **Two Flip-Flop Synchronizer with Edge Detector**: double In addition to double-register, add the edge detector logic consisting of 1 more register and an AND gate with one of two inputs inverted:
+        ```
+        process(Clock_Fast)
+        begin
+        if (rising_edge(Clock_Fast)) then
+            -- Double Register Synchronization Logic:
+            Strobe_Fast_Clk <= Strobe_Slow_Clk;      -- Strobe_Fast_Clk       is meta-stable signal
+            Strobe_Fast_Clk_dly1 <= Strobe_Fast_Clk; -- Strobe_Fast_Clk_dly1  is stable after double reg
+        end if;
+        end process;
+        ```
+    - **Two Flip-Flop Synchronizer with Edge Detector**: in addition to double-register, add the edge detector logic consisting of 1 more register and an AND gate with one of two inputs inverted:
         <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_edge_detect.png" width="600">
         ```
         process(Clock_Fast)
