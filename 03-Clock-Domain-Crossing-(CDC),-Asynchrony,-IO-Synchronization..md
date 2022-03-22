@@ -19,6 +19,8 @@ Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using Syste
 - Always double-register the control signals in the new clock domain and never use metastable signals as Write Enable or Address to RAM.
     - The double registers should be placed as close as possible to reduce the propagation of metastable signal.
 - Pulse Synchronization:
+    - Double Flip-Flop:
+    <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_rr.png" width="600">
     - In addition to double-register, add the edge detector logic consisting of 1 more register and an AND gate with one of two inputs inverted:
         ```
         process(Clock_Fast)
@@ -34,4 +36,3 @@ Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using Syste
         end if;
         end process;
         ```
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_rr.png" width="600">
