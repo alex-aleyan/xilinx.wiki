@@ -12,4 +12,5 @@ Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using Syste
 - Multi-bit CDC signal passing using 1-deep / 2-register FIFO synchronizer
 
 ### Notes:
-- Use clock manager when dividing the clocks. Do not do it via logic. 
+- Use clock manager when dividing the clocks. Do not do it via logic.
+- The [ODDR output module](https://support.xilinx.com/s/question/0D52E00006hpcgDSAQ/why-oddr-for-forwarded-clock?language=en_US) has to be utilized when bringing FPGA's internal clocks to an external pin.
