@@ -38,7 +38,7 @@ Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using Syste
         end process;
         ```
 - Data Synchronization:
-    - Because each signals on a data bus undergoes different propagation delay, we have to make sure each line of the bus is stable:
+    - Bus Synchronizer: Because each signals on a data bus undergoes different propagation delay, we have to make sure each line of the bus is stable:
         <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_data.png" width="600">
         ```
         process(Clock_Fast)
@@ -56,4 +56,4 @@ Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using Syste
         end if;
         end process;
         ```
-    - Utilizing Dual Clock FIFOs yields the best results.
+    - **Dual Clock FIFO**s - yields the best results.
