@@ -45,7 +45,7 @@
 	end if;
     end process;
     ```
-- Don't implement resets when data is evaluated only when VALID signal is set (this strategy will yield reduced fan out):
+- When data is evaluated only when VALID signal is set, no need to implement resets (this strategy will yield reduced fan out):
     ```
     process(Clock)
     begin
