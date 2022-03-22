@@ -49,10 +49,12 @@
     process(Clock)
     begin
         if (rising_edge(Clock)) then
-            if (Reset = ‘1’) then -- Unnecessary Reset!!!
-                Output <= (others => ‘0’);
+            if (Reset = ‘1’) then -- BAD: Unnecessary Reset!!!
+                Data_Out <= (others => ‘0’);
             else
-                Output <= Data_Out;
+                if (Data_Valid = ‘1’) then
+                    Data_Out <= Data_In;
+                end if;
             end if;
         end if;
     end process;
@@ -61,7 +63,7 @@
     begin
         if (rising_edge(Clock)) then
             if (Data_Valid = ‘1’) then
-                Data_Register <= Data_Input;
+                Data_Out <= Data_In;
             end if;
         end if;
     end process;
