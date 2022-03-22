@@ -37,6 +37,7 @@ Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using Syste
         end if;
         end process;
         ```
+- Data Synchronization:
     - Because each signals on a data bus undergoes different propagation delay, we have to make sure each line of the bus is stable:
         <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_data.png" width="600">
         ```
