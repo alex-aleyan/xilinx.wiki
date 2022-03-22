@@ -37,3 +37,21 @@ Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using Syste
         end if;
         end process;
         ```
+    - Because each signals on a data bus undergoes different propagation delay, we have to make sure each line of the bus is stable:
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_data.png" width="600">
+        ```
+        process(Clock_Fast)
+        begin
+        if (rising_edge(Clock_Fast)) then
+            -- Double Register Synchronization Logic:
+            Metastable_Data_Clk_O  <= Data_Clk_I;            -- single register
+            Stable_Data_Clk_O_xD   <= Metastable_Data_Clk_O; -- double register
+
+            -- Comparison to make sure each line of the bus has stabilized :
+            Stable_Data_Clk_O_dly1 <= Stable_Data_Clk_O;     
+            if (Stable_Data_Clk_O = Stable_Data_Clk_O_dly1) then
+                Output_Data_Clk_O <= Stable_Data_Clk_O_dly1;
+            end if;
+        end if;
+        end process;
+        ```
