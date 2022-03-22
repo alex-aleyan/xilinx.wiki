@@ -44,7 +44,28 @@
 	end if;
     end process;
     ```
-- Don't implement resets when data is evaluated only when VALID signal is set:
+- Don't implement resets when data is evaluated only when VALID signal is set (this strategy will yield reduced fan out):
+    ```
+    process(Clock)
+    begin
+        if (rising_edge(Clock)) then
+            if (Reset = ‘1’) then -- Unnecessary Reset!!!
+                Output <= (others => ‘0’);
+            else
+                Output <= Data_Out;
+            end if;
+        end if;
+    end process;
+
+    process(Clock)
+    begin
+        if (rising_edge(Clock)) then
+            if (Data_Valid = ‘1’) then
+                Data_Register <= Data_Input;
+            end if;
+        end if;
+    end process;
+    ```
 - Two philosophies for follower flip flops (shift registers):
     - Don't mix follower flip flops and reset-able flip flops under a single process (otherwise extra logic is utilized to reset the follower FFs). Separate them as shown below! (straight from cummings). In this case, better just reset all flipflops including the "follower" flipflops.
         ```
