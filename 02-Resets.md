@@ -11,6 +11,7 @@
 - **Sync Reset** - a reset is considered synchronous if assertion and desertion are both synchronous with the clock.
 - Most **Resets** are **active low** since the CMOS transistors can easier **sink the current** than to **source the current**.
 - Most FPGAs provide elements with both **Synch Resets** (preferred) and **Async Resets**. Always check the device documentation for details.
+- The Reset level (active high vs active low) is vendor specific to avoid utilizing extra logic from data path. Always check the device documentation for details.
 - Try to minimize usage of control signals (**Reset**, **Set**, **Clear**) as much as possible.
 - The advantage of **Async Resets** is that **datapath** is guaranteed to be clean (no extra logic is utilized to implement an **Async Reset**; this comes straight from **Cummings papers** by the way).
 - Minimum **Recover Time** (**RT**; a.k.a. **Reset Recovery Time**) is the **time between the de-assertion of the reset and the next triggering edge of the clock**.
