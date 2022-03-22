@@ -22,6 +22,7 @@ Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using Syste
     - Double Flip-Flop
         <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_rr.png" width="600">
     - In addition to double-register, add the edge detector logic consisting of 1 more register and an AND gate with one of two inputs inverted:
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_edge_detect.png" width="600">
         ```
         process(Clock_Fast)
         begin
