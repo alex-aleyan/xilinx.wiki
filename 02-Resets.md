@@ -33,17 +33,18 @@
 - FPGAs have dedicated **reset trees** and most things are already taken care of for you. On older FPGAs, the reset trees were implemented in HDL to allow all modules to come out of a reset on the same clock cycle.
 - Utilize Reset Synchronizer to controls the number of clock cycles to hold active the reset for:
     ```
-    p_Reset : process (Async_Reset_xRI, Clock_xCI)
+    process (Async_Reset, Clock)
     begin
-	if (Async_Reset_xRI = ‘1’) then
-		Reset_reg_xR <= (others => ‘1’);
-		Reset_xRO <= ‘1’;
-	elsif ( rising_edge(Clock_xCI) ) then
-		Reset_reg_xR <= Reset_reg_xR(RESET_WIDTH-2 downto 0) & ‘0’;
-		Reset_xRO <= Reset_reg_xR(RESET_WIDTH-1);
+	if (Async_Reset = ‘1’) then
+		Reset_reg <= (others => ‘1’);
+		Reset <= ‘1’;
+	elsif ( rising_edge(Clock) ) then
+		Reset_reg <= Reset_reg(RESET_WIDTH-2 downto 0) & ‘0’;
+		Reset     <= Reset_reg(RESET_WIDTH-1);
 	end if;
     end process;
     ```
+- Don't implement resets when data is evaluated only when VALID signal is set:
 - Two philosophies for follower flip flops (shift registers):
     - Don't mix follower flip flops and reset-able flip flops under a single process (otherwise extra logic is utilized to reset the follower FFs). Separate them as shown below! (straight from cummings). In this case, better just reset all flipflops including the "follower" flipflops.
         ```
