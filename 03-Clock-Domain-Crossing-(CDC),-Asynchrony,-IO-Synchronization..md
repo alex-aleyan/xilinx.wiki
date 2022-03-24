@@ -66,4 +66,4 @@ Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using Syste
         end if;
         end process;
         ```
-    - **Dual Clock FIFO**s - yields the best results.
+    - **Dual Clock FIFO**s (preferred) - yields the best results.
