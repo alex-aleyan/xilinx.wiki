@@ -10,5 +10,5 @@
     - never infer multiplexors in the next state or the output logic - implement the MUXs outside the FSM.
     - must contain RESET state (driven by synchronous reset on the same clock domain as the FSM is on).
     - make sure to provide the default values for the FF to avoid latches and resultant undetermined behaviour.
-- Floor planning (Chip View)
+- Floor planning (Device View)
     - Perform preliminary floor planning to allocate the primitive (DSP and such) appropriate close to the PINS these primitives will be getting the data from.
