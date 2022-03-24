@@ -87,6 +87,7 @@
         // Follower FF without Reset:
         always @(posedge clk) begin
             rff3 <= rff2 ;
+            rff4 <= rff3 ;
         end
         ```
     - BETTER: Don't reset shift registers at all! Instead, hold the reset long enough for the reset values to propagate thru the shift registers. I like this one better since it would utilize less logic thus easing the optimization effort of the tool! Removing reset signal can save resources and improve timing tremendously. 
