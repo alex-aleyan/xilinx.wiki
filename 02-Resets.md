@@ -73,7 +73,8 @@
     - Don't mix follower flip flops and reset-able flip flops under a single process (otherwise extra logic is utilized to reset the follower FFs). Separate them as shown below! (straight from cummings). In this case, better just reset all flipflops including the "follower" flipflops.
         ```
         // Splitting resettable and follower flops into two separate always blocks!
-        // Such mix bag is an indication of congested design being optimized/patched here and there; bag practice but works.
+        // Such mix bag is an indication of congested design being optimized/patched here and there; bad practice but works.
+        // Possibly no longer an issue with current tools and devices.
         // Resettable follower FF:
         always @(posedge clk) begin
             if (!rst_n) begin
