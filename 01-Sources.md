@@ -18,6 +18,9 @@
 - http://www.verilab.com/files/sva_cdc_paper_dvcon2006.pdf
 - “Clock Domain Crossing Demystified: The Second Generation Solution for CDC Verification,”
 - http://en.wikipedia.org/wiki/Clock_Domain_Crossing_Verification - See references on this page!
+- Look into "Sunburst Design - Expert Clock Domain Crossing (CDC) & FIFO Design Techniques" TRAINING!
+- https://www.verilogpro.com/clock-domain-crossing-part-1/
+- https://systemverilogdesign.com/tag/cdc/
 
 ### Resets:
 - [Cummings](http://www.sunburst-design.com/papers/)
