@@ -1,5 +1,5 @@
 ### Source: 
-- [See 01-Sources#clock-domain-crossings](hhttps://github.com/alex-aleyan/xilinx/wiki/01-Sources#clock-domain-crossings)
+- [See 01-Sources: clock-domain-crossings](https://github.com/alex-aleyan/xilinx/wiki/01-Sources#clock-domain-crossings)
 
 ### Overview:
 - Multi-bit CDC techniques:
