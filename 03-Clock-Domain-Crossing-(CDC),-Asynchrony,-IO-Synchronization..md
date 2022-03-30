@@ -37,7 +37,7 @@
         end process;
         ```
     - **Three Flip-Flop Synchronizer** (**Open-Loop Synchronizer**):
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_rr.png" width="600">
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_rrr.png" width="600">
         ```
         process(Clock_Fast)
         begin
