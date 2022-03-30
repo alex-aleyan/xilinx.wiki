@@ -107,3 +107,10 @@
     - The 3 edge requirement applies to both Closed-Loop and Open-Loop synchronizers. The Closed-Loop synchronizer automatically endusres that at least 3 edges are detected for all CDC signals.
     - At the minimum, the signal sent by the sending clock domain must at least last for **1 full clock period + (2 x setup time) + (2 x hold time)**.
 - In case of Fast to Slow domain crossing, if the CDC signal is only pulsed for one fast-clock cycle, the CDC signal could go high and low between the rising edges of a slower clock and not be captured into the slower clock domain as (copy/paste from Cummings).
+
+### Multi-bit CDC:
+- Cummings handles multibit CDC via next 3 strategies:
+    - Multi-bit signal consolidation.
+    - multi-cycle path formulation.
+    - Pass multiple CDC bits using gray codes.
+- 
