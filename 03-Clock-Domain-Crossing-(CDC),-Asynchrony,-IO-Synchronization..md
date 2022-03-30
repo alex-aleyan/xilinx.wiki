@@ -24,7 +24,7 @@
 - Always double-register the control signals in the new clock domain and never use metastable signals as Write Enable or Address to RAM.
     - The double registers should be placed as close as possible to reduce the propagation of metastable signal.
 - Pulse Synchronization:
-    - **Two Flip-Flop Synchronizer**:
+    - **Two Flip-Flop Synchronizer** (**Open-Loop Synchronizer**):
         <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_rr.png" width="600">
         ```
         process(Clock_Fast)
@@ -36,7 +36,7 @@
         end if;
         end process;
         ```
-    - **Two Flip-Flop Synchronizer with Edge Detector**: in addition to double-register, add the edge detector logic consisting of 1 more register and an AND gate with one of two inputs inverted:
+    - **Two Flip-Flop Synchronizer with Edge Detector** (**Open-Loop Synchronizer**): in addition to double-register, add the edge detector logic consisting of 1 more register and an AND gate with one of two inputs inverted:
         <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_edge_detect.png" width="600">
         ```
         process(Clock_Fast)
@@ -53,7 +53,7 @@
         end process;
         ```
 - Bus Synchronization:
-    - **Bus Synchronizer**: Because each signals on a data bus undergoes different propagation delay, we have to make sure each line of the bus is stable:
+    - **Bus Synchronizer** (**Open-Loop Synchronizer**): Because each signals on a data bus undergoes different propagation delay, we have to make sure each line of the bus is stable:
         <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_data.png" width="600">
         ```
         process(Clock_Fast)
@@ -71,7 +71,7 @@
         end if;
         end process;
         ```
-    - **Dual Clock FIFO**s (preferred) - yields the best results.
+    - **Dual Clock FIFO**s  (**Closed-Loop Synchronizer**) - yields the best results.
 - MTBF (Mean Time Between Synchronization Failures; see Dally and Poulton) depends on clock frequencies of the two domains
     - Larger MTBF are desired since larger MTBF indicates longer periods between failures.
     - MTBF=1/(Fsynch * Fdata * X)
