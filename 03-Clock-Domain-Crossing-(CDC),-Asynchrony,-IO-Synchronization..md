@@ -113,6 +113,6 @@
     - **Multi-bit Signal Consolidation**.
     - **Multi-cycle Path Formulation**.
     - **Pass multiple CDC Bits Using Gray Codes**.
-#### **Multi-bit Signal Consolidation**
-#### **Multi-cycle Path Formulation**
-#### **Pass multiple CDC Bits Using Gray Codes**
+- **Multi-bit Signal Consolidation**
+- **Multi-cycle Path Formulation**
+- **Pass multiple CDC Bits Using Gray Codes**
