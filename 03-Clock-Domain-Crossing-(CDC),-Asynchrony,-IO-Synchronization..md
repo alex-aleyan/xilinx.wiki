@@ -71,3 +71,9 @@
         end process;
         ```
     - **Dual Clock FIFO**s (preferred) - yields the best results.
+- MTBF (Mean Time Between Synchronization Failures; see Dally and Poulton) depends on clock frequencies of the two domains
+    - Larger MTBF are desired since larger MTBF indicates longer periods between failures.
+    - MTBF=1/(Fsynch * Fdata * X)
+        - Fsynch - Frequency of the Synchronizing clock (slower clocks yield higher MTBF).
+        - Fdata - Data changing frequency (slower data yield higher MTBF).
+        - X - other factors.
