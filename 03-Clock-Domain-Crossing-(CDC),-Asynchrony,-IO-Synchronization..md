@@ -36,6 +36,19 @@
         end if;
         end process;
         ```
+    - **Three Flip-Flop Synchronizer** (**Open-Loop Synchronizer**):
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_rr.png" width="600">
+        ```
+        process(Clock_Fast)
+        begin
+        if (rising_edge(Clock_Fast)) then
+            -- Double Register Synchronization Logic:
+            Strobe_Fast_Clk      <= Strobe_Slow_Clk;       -- Strobe_Fast_Clk       is meta-stable signal
+            Strobe_Fast_Clk_dly1 <= Strobe_Fast_Clk;       -- Strobe_Fast_Clk_dly1  is stable after double reg
+            Strobe_Fast_Clk_dly2 <= Strobe_Fast_Clk_dly1 ; -- Strobe_Fast_Clk_dly2  is even more stable after tripple reg
+        end if;
+        end process;
+        ```
     - **Two Flip-Flop Synchronizer with Edge Detector** (**Open-Loop Synchronizer**): in addition to double-register, add the edge detector logic consisting of 1 more register and an AND gate with one of two inputs inverted:
         <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_edge_detect.png" width="600">
         ```
