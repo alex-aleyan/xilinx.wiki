@@ -1,8 +1,5 @@
 ### Source: 
-- Clock Domain Crossing (CDC) Design & Verification Techniques Using SystemVerilog.pdf
-- Look into "Sunburst Design - Expert Clock Domain Crossing (CDC) & FIFO Design Techniques"
-- https://www.verilogpro.com/clock-domain-crossing-part-1/
-- https://systemverilogdesign.com/tag/cdc/
+- [See 01-Sources#clock-domain-crossings](hhttps://github.com/alex-aleyan/xilinx/wiki/01-Sources#clock-domain-crossings)
 
 ### Overview:
 - Multi-bit CDC techniques:
