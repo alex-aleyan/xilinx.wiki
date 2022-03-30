@@ -116,11 +116,11 @@
 - **Multi-Bit Signal Consolidation**
     - consolidate multiple CDC signals into a 1bit CDC signal.
     - Example: we can consolidate ENABLE and LOAD signals into a single LOAD_ENABLE signal.
-- **Multi-Cycle Path Formulation (MCP)**:
-    - Useful when two or more encoded signals are being passed between clock domains. Each may arrive slightly skewed producing erroneous output.
-        - Both MCP and FIFO techniques can provide solution to :
-            - Closed-loop MVC with feedback
-            - Closed-loop MVC with acknowledge feedback
-            - Asynch FIFO
-            - 2-deep FIFO
+- **Multi-Cycle Path Formulation (MCP Formulation)**:
+    - Problem : two or more encoded signals are being passed between clock domains. Each may arrive slightly skewed producing erroneous output.
+        - Solution: both **MCP Formulation** and **FIFO** techniques can provide solution to :
+            - **Closed-loop MVC with feedback**.
+            - **Closed-loop MVC with acknowledge feedback**.
+            - **Async FIFO**.
+            - **2-deep FIFO**.
 - **Pass Multiple CDC Bits Using Gray Codes**
