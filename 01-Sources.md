@@ -21,7 +21,7 @@
 - Look into "Sunburst Design - Expert Clock Domain Crossing (CDC) & FIFO Design Techniques" TRAINING!
 - https://www.verilogpro.com/clock-domain-crossing-part-1/
 - https://systemverilogdesign.com/tag/cdc/
-
+- https://www.realintent.com/technical-papers/ - also see https://www.realintent.com/clock-domain-crossing-demystified/
 ### Resets:
 - [Cummings](http://www.sunburst-design.com/papers/)
     - http://www.sunburst-design.com/papers/CummingsSNUG2002SJ_Resets.pdf
