@@ -15,6 +15,7 @@
 - Multi-bit CDC signal passing using 1-deep / 2-register FIFO synchronizer
 
 ### Notes:
+- Synchronization failure is caused by an output going metastable and not converging to a legal stable state by the time the output must be sampled again (Source: Cummings). Metastability caused by the data input to a FF changing during the setup and hold times.
 - Use clock manager when dividing the clocks. Do not do it via logic.
 - The [ODDR output module](https://support.xilinx.com/s/question/0D52E00006hpcgDSAQ/why-oddr-for-forwarded-clock?language=en_US) has to be utilized when bringing FPGA's internal clocks to an external pin.
 - when pin planning, remember that the data input and its corresponding clock should enter the FPGA on the same clock region.
