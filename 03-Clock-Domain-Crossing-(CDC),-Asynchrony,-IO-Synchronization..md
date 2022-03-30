@@ -100,6 +100,8 @@
         - con: if design requirements change, each Open-Loop Synchronizer must be revised by the engineer. Can be minimized via SysteVerilog assertion to detect if the input pulse fails to meet the "three edges" requirement.
     - Closed-Loop (with ACK) synchronization.
         - The sender adds an **enable** signal, the enable signals is synchronized to the receiver clock domain, and then passed thru the sending clock synchronizer prior being passed back to the sender.
+        - pro: synchronizing a feedback signal is a safe way to assure the sender that the control signal has successfully made it to the new clock domain.
+        - con: synchronizing the control signals from sender to receiver domains, and then from receiver to sender clock domains introduces a delay.
 - Synchronizing Slower to Faster clock domains is not a problem as long as the faster (receiving) clock domain is at least 1.5 faster than the slower (sending) clock domain. We want the slower data to last at least 3 edges of the faster clock to avoid metastability.
     - In simulations, it's easier to use assertions to assure 3 clock edges requirements than to measure a fractional width of a CDS signal during simulation.
     - The 3 edge requirement applies to both Closed-Loop and Open-Loop synchronizers. The Closed-Loop synchronizer automatically endusres that at least 3 edges are detected for all CDC signals.
