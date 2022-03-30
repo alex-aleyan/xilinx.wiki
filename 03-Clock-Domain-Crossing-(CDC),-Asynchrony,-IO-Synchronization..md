@@ -1,8 +1,8 @@
-# STOPPED AT 5.6.1 MCP Formulatio nusing a synchronized enable pusle 
+# STOPPED AT 5.6.1 MCP Formulation using a synchronized enable pusle 
 
 ### Source: 
 - [See 01-Sources: clock-domain-crossings](https://github.com/alex-aleyan/xilinx/wiki/01-Sources#clock-domain-crossings)
-
+- See the code in appendix of the source!
 ### Overview:
 - Multi-bit CDC techniques:
 - Multi-bit signal consolidation
