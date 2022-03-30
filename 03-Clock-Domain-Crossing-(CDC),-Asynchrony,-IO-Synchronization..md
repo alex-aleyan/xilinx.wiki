@@ -117,10 +117,18 @@
     - consolidate multiple CDC signals into a 1bit CDC signal.
     - Example: we can consolidate ENABLE and LOAD signals into a single LOAD_ENABLE signal.
 - **Multi-Cycle Path Formulation (MCP Formulation)**:
+    - common technique for safely passing multiple CDC signals.
+    - MCP Formulation technique:
+        - sending unsynchronized data to a receiving clock domain paired with a synchronized control signal. 
+        - The data and control signals are sent simultaneously allowing the data to setup on the inputs of the destination register while the control signal is synchronized for two receiving clock cycles before it arrives at the load input of the destination register.
+    - Advantages:
+        - The sending clock domain is not required to calculate the appropriate pulse width to send between clock domains.
+        - the sending clock domain is only required to toggle an enable into the receiving clock domain to indicate that data has been passed and is ready to be loaded. The enable signal is not required to return to its initial logic level (Open-Loop).
     - Problem : two or more encoded signals are being passed between clock domains. Each may arrive slightly skewed producing erroneous output.
         - Solution: both **MCP Formulation** and **FIFO** techniques can provide solution to :
             - **Closed-loop MVC with feedback**.
             - **Closed-loop MVC with acknowledge feedback**.
             - **Async FIFO**.
             - **2-deep FIFO**.
-- **Pass Multiple CDC Bits Using Gray Codes**
+    - MCP Formulation with Synchronized Enable Pulse.
+- **Pass Multiple CDC Bits Using Gray Codes**.
