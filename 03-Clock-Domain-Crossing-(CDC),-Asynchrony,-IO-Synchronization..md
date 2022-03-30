@@ -21,6 +21,10 @@
 - The [ODDR output module](https://support.xilinx.com/s/question/0D52E00006hpcgDSAQ/why-oddr-for-forwarded-clock?language=en_US) has to be utilized when bringing FPGA's internal clocks to an external pin.
 - when pin planning, remember that the data input and its corresponding clock should enter the FPGA on the same clock region.
 - When bridging data between clock domains - use a SINGLE Control Signal.
+- Synchronizing Slower to Faster clock domains is not a problem as long as the faster (receiving) clock domain is at least 1.5 faster than the slower (sending) clock domain. 
+    - We want the slower data to last at least 3 edges of the faster clock to avoid metastability.
+    - In simulations, it's easier to use assertions to assure 3 clock edges requirements than to measure a fractional width of a CDS signal during simulation.
+    - The 3 edge requirement applies to both Closed-Loop and Open-Loop synchronizers. The Closed-Loop synchronizer automatically endusres that at least 3 edges are detected for all CDC signals.
 - Always double-register the control signals in the new clock domain and never use metastable signals as Write Enable or Address to RAM.
     - The double registers should be placed as close as possible to reduce the propagation of metastable signal.
 - Pulse Synchronization:
@@ -79,3 +83,7 @@
         - Fdata - Data changing frequency (slower data yield higher MTBF).
         - X - other factors.
 ### Fast to Slow clock domain crossing:
+- Note if we don't utilize Fast to Slow synchronization techniques, it's possible for the sending signal to change twice before the slow clock domain samples the signal.
+- Two approaches are utilzied:
+    - Open-Loop (without ACK) synchronization.
+    - Closed-Loop (with ACK) synchronization.
