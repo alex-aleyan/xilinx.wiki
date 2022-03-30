@@ -1,5 +1,8 @@
-Source: Clock Domain Crossing (CDC) Design & Verification Techniques Using SystemVerilog.pdf
+### Source: 
+- Clock Domain Crossing (CDC) Design & Verification Techniques Using SystemVerilog.pdf
+- Look into "Sunburst Design - Expert Clock Domain Crossing (CDC) & FIFO Design Techniques"
 
+### Overview:
 - Multi-bit CDC techniques:
 - Multi-bit signal consolidation
 - Consolidation
