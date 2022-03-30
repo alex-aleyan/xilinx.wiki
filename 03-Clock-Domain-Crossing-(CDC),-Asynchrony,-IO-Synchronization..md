@@ -96,6 +96,9 @@
 - Note if we don't utilize Fast to Slow synchronization techniques, it's possible for the sending signal to change twice before the slow clock domain samples the signal.
 - Two approaches are utilzied:
     - Open-Loop (without ACK) synchronization.
+        - pro: can be used when relative clock frequencies are fixed and understood (harmonic, phase shifted, etc) by the designer.
+        - pro: cheap, fast, and easy to implement.
+        - con: if design requirements change, each Open-Loop Synchronizer must be revised by the engineer. Can be minimized via SysteVerilog assertion to detect if the input pulse fails to meet the "three edges" requirement.
     - Closed-Loop (with ACK) synchronization.
 - Synchronizing Slower to Faster clock domains is not a problem as long as the faster (receiving) clock domain is at least 1.5 faster than the slower (sending) clock domain. We want the slower data to last at least 3 edges of the faster clock to avoid metastability.
     - In simulations, it's easier to use assertions to assure 3 clock edges requirements than to measure a fractional width of a CDS signal during simulation.
