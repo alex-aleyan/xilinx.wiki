@@ -110,7 +110,9 @@
 
 ### Multi-bit CDC:
 - Cummings handles multibit CDC via next 3 strategies:
-    - Multi-bit signal consolidation.
-    - multi-cycle path formulation.
-    - Pass multiple CDC bits using gray codes.
-- 
+    - **Multi-bit Signal Consolidation**.
+    - **Multi-cycle Path Formulation**.
+    - **Pass multiple CDC Bits Using Gray Codes**.
+#### **Multi-bit Signal Consolidation**
+#### **Multi-cycle Path Formulation**
+#### **Pass multiple CDC Bits Using Gray Codes**
