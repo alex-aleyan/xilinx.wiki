@@ -78,3 +78,4 @@
         - Fsynch - Frequency of the Synchronizing clock (slower clocks yield higher MTBF).
         - Fdata - Data changing frequency (slower data yield higher MTBF).
         - X - other factors.
+### Fast to Slow clock domain crossing:
