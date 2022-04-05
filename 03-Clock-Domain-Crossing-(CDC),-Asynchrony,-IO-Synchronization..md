@@ -13,7 +13,7 @@
         - Closed-loop - MCP formulation with feedback
         - Closed-loop - MCP formulation with acknowledge feedback
 - Multi-bit CDC signal passing using asynchronous FIFOS
-- Multi-bit CDC signal passing using 1-deep / 2-register FIFO synchronizer
+- Multi-bit CDC signal passing using 1-deep/2-register FIFO synchronizer
 
 ### Notes:
 - Synchronization failure is caused by an output going metastable and not converging to a legal stable state by the time the output must be sampled again (Source: Cummings). Metastability caused by the data input to a FF changing during the setup and hold times.
