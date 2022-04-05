@@ -135,20 +135,19 @@
     - MCP Formulation with Synchronized Enable Pulse.
         - The most common method to pass a synchronized enable signal between clock domains is by implementing a toggling enable signal that is passed to a synchronized pulse generator to indicate that the unsynchronized multi-cycle data word can be captured on the next receiving clock edge (Cummings).
         - The key feature - the polarity of the input signal does not matter.
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/mcp_with_synch_pulse_gen.png" width="600">
-        ```
-        process(Clock_Fast)
-        begin
-        if (rising_edge(Clock_Fast)) then
-            -- Double Register Synchronization Logic:
-            Strobe_Fast_Clk      <= Strobe_Slow_Clk; -- Strobe_Fast_Clk       is meta-stable signal
-            Strobe_Fast_Clk_dly1 <= Strobe_Fast_Clk; -- Strobe_Fast_Clk_dly1  is stable after double reg
-            
-            -- Edge Detect Logic:
-            Strobe_Fast_Clk_dly2 <= Strobe_Fast_Clk_dly1;
-            Strobe_RE_Detect_xS  <= Strobe_Fast_Clk_dly1_xS XOR Strobe_Fast_Clk_dly2_xS;
-        end if;
-        end process;
-        ```
-
+            <img src="https://github.com/alex-aleyan/xilinx/blob/master/mcp_with_synch_pulse_gen.png" width="600">
+            ```
+            process(Clock_Fast)
+            begin
+            if (rising_edge(Clock_Fast)) then
+                -- Double Register Synchronization Logic:
+                Strobe_Fast_Clk      <= Strobe_Slow_Clk; -- Strobe_Fast_Clk       is meta-stable signal
+                Strobe_Fast_Clk_dly1 <= Strobe_Fast_Clk; -- Strobe_Fast_Clk_dly1  is stable after double reg
+                
+                -- Edge Detect Logic:
+                Strobe_Fast_Clk_dly2 <= Strobe_Fast_Clk_dly1;
+                Strobe_RE_Detect_xS  <= Strobe_Fast_Clk_dly1_xS XOR Strobe_Fast_Clk_dly2_xS;
+            end if;
+            end process;
+            ```
 - **Pass Multiple CDC Bits Using Gray Codes**.
