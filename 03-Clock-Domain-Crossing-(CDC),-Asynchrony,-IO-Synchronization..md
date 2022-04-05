@@ -135,4 +135,5 @@
     - MCP Formulation with Synchronized Enable Pulse.
         - The most common method to pass a synchronized enable signal between clock domains is by implementing a toggling enable signal that is passed to a synchronized pulse generator to indicate that the unsynchronized multi-cycle data word can be captured on the next receiving clock edge (Cummings).
         - The key feature - the polarity of the input signal does not matter.
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/mcp_with_synch_pulse_gen.png" width="600">
 - **Pass Multiple CDC Bits Using Gray Codes**.
