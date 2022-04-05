@@ -141,13 +141,13 @@
             process(Clock_Fast)
             begin
             if (rising_edge(Clock_Fast)) then
-                -- Double Register Synchronization Logic:
-                Strobe_Fast_Clk      <= Strobe_Slow_Clk; -- Strobe_Fast_Clk       is meta-stable signal
-                Strobe_Fast_Clk_dly1 <= Strobe_Fast_Clk; -- Strobe_Fast_Clk_dly1  is stable after double reg
+                -- Fast Clock: Double Register Synchronization Logic:
+                q0 <= sig_from_slow_clk; -- Strobe_Fast_Clk       is meta-stable signal
+                q1 <= q0;  -- Strobe_Fast_Clk_dly1  is stable after double reg
                 
-                -- Edge Detect Logic:
-                Strobe_Fast_Clk_dly2 <= Strobe_Fast_Clk_dly1;
-                Strobe_RE_Detect_xS  <= Strobe_Fast_Clk_dly1_xS XOR Strobe_Fast_Clk_dly2_xS;
+                -- Fast Clock: Any Edge Detect Logic:
+                q2      <= q1;
+                load_en <= q3 XOR q2;
             end if;
             end process;
             ```
