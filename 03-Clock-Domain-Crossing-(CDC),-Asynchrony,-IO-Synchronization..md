@@ -134,7 +134,7 @@
             - **2-deep FIFO**.
     - MCP Formulation with Synchronized Enable Pulse.
         - The most common method to pass a synchronized enable signal between clock domains is by implementing a toggling enable signal that is passed to a synchronized pulse generator to indicate that the unsynchronized multi-cycle data word can be captured on the next receiving clock edge (Cummings).
-        - The key feature - the polarity of the input signal does not matter.
+        - The key feature - the polarity of the input signal does not matter ([image sources](https://www.verilogpro.com/clock-domain-crossing-part-2/)).
             <img src="https://github.com/alex-aleyan/xilinx/blob/master/mcp_with_synch_pulse_gen.png" width="600">
             <img src="https://github.com/alex-aleyan/xilinx/blob/master/mcp_with_synch_pulse_gen_wave.png" width="600">
             ```
