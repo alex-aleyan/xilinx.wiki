@@ -6,8 +6,8 @@
 ### Overview:
 - Multi-bit CDC techniques:
 - Multi-bit signal consolidation
-- Consolidation
-- Consolidation and an extra flip-flop
+- Consolidation.
+- Consolidation and an extra flip-flop.
     - Multi-Cycle Path (MCP) formulation (settling the bus and adding enable signal)
         -  MCP formulation using a synchronized enable pulse
         - Closed-loop - MCP formulation with feedback
