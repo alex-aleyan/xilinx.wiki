@@ -18,7 +18,7 @@
 ### Notes:
 - Synchronization failure is caused by an output going metastable and not converging to a legal stable state by the time the output must be sampled again (Source: Cummings). Metastability caused by the data input to a FF changing during the setup and hold times.
 - Use clock manager when dividing the clocks. Do not do it via logic.
-- Always register the data leaving the "sending" domain to reduce the oscillation from the combinatorial circuit - do NOT leave it driven by combinatorial logic.
+- Always register the data leaving the "sending" domain to reduce the oscillation from the combinatorial circuit - do NOT let the signals leave the combinatorial logic unregistered at the tail.
 - The [ODDR output module](https://support.xilinx.com/s/question/0D52E00006hpcgDSAQ/why-oddr-for-forwarded-clock?language=en_US) has to be utilized when bringing FPGA's internal clocks to an external pin.
 - when pin planning, remember that the data input and its corresponding clock should enter the FPGA on the same clock region.
 - When bridging data between clock domains - use a SINGLE Control Signal.
