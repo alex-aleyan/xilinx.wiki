@@ -61,7 +61,7 @@
             Strobe_Fast_Clk      <= Strobe_Slow_Clk; -- Strobe_Fast_Clk       is meta-stable signal
             Strobe_Fast_Clk_dly1 <= Strobe_Fast_Clk; -- Strobe_Fast_Clk_dly1  is stable after double reg
             
-            -- Edge Detect Logic:
+            -- Rising Edge Detect Logic:
             Strobe_Fast_Clk_dly2 <= Strobe_Fast_Clk_dly1;
             Strobe_RE_Detect_xS  <= Strobe_Fast_Clk_dly1_xS AND (NOT Strobe_Fast_Clk_dly2_xS);
         end if;
