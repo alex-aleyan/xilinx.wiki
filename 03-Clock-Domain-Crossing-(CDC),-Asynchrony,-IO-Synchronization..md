@@ -77,11 +77,13 @@
             Metastable_Data_Clk_O  <= Data_Clk_I;            -- single register
             Stable_Data_Clk_O_xD   <= Metastable_Data_Clk_O; -- double register
 
-            -- Comparison to make sure each line of the bus has stabilized :
-            Stable_Data_Clk_O_dly1 <= Stable_Data_Clk_O;     
+            -- Comparison to make sure each line of the bus has stabilized:
+            Stable_Data_Clk_O_dly1 <= Stable_Data_Clk_O;  
+            Output_Data_Clk_O <= Output_Data_Clk_O; -- default to its own value to avoid latch inference
             if (Stable_Data_Clk_O = Stable_Data_Clk_O_dly1) then
                 Output_Data_Clk_O <= Stable_Data_Clk_O_dly1;
             end if;
+
         end if;
         end process;
         ```
