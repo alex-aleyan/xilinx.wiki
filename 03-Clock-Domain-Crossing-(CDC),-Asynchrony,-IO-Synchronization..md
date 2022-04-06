@@ -53,17 +53,18 @@
         ```
     - **Two Flip-Flop Synchronizer with Edge Detector** (**Open-Loop Synchronizer**): in addition to double-register, add the edge detector logic consisting of 1 more register and an AND gate with one of two inputs inverted:
         <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_edge_detect.png" width="600">
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_edge_detect.png" width="600">
         ```
         process(Clock_Fast)
         begin
         if (rising_edge(Clock_Fast)) then
             -- Double Register Synchronization Logic:
-            Strobe_Fast_Clk      <= Strobe_Slow_Clk; -- Strobe_Fast_Clk       is meta-stable signal
-            Strobe_Fast_Clk_dly1 <= Strobe_Fast_Clk; -- Strobe_Fast_Clk_dly1  is stable after double reg
+            q1 <= sig_from_slow_clk; -- Strobe_Fast_Clk       is meta-stable signal
+            q2 <= q1;                -- Strobe_Fast_Clk_dly1  is stable after double reg
             
             -- Rising Edge Detect Logic:
-            Strobe_Fast_Clk_dly2 <= Strobe_Fast_Clk_dly1;
-            Strobe_RE_Detect_xS  <= Strobe_Fast_Clk_dly1_xS AND (NOT Strobe_Fast_Clk_dly2_xS);
+            q3         <= q2;
+            re_detect  <= q2 AND (NOT q3);
         end if;
         end process;
         ```
