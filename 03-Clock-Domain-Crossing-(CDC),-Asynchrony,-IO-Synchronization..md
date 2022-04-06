@@ -68,7 +68,7 @@
         end if;
         end process;
         ```
-        - Note: in the case as shown above, the original VALID signal and data lasts for 3 clock cycles - we might want to add a flop to shift the re_detect signal to the 2nd clock cycle of the valid data to assure it's settled.
+        - Note: in the case as shown above, the original VALID signal and data lasts for 3 clock cycles - we might want to add a flop to shift the re_detect signal to the 2nd clock cycle of the valid data to assure the data is settled during re_detect pulled high indicating valid data crossing.
             <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_edge_detect.tif_centered.png" width="600">
 - Bus Synchronization:
     - **Bus Synchronizer** (**Open-Loop Synchronizer**): Because each signals on a data bus undergoes different propagation delay, we have to make sure each line of the bus is stable:
