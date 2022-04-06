@@ -154,3 +154,5 @@
             end process;
             ```
 - **Pass Multiple CDC Bits Using Gray Codes**.
+- **Pass Multiple CDC Bits Using Asynchronous FIFOs**.
+- **Pass Multiple CDC Bits Using 1-deep/2-register FIFO synchronizer**.
