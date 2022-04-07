@@ -68,7 +68,7 @@
         end if;
         end process;
         ```
-        - Note: in the case as shown above, the original VALID signal and data lasts for 3 clock cycles - we might want to add a flop to shift the re_detect signal to the 2nd clock cycle of the valid data to assure the data is settled during re_detect pulled high indicating valid data crossing.
+        - Note: in the case we are using re_detect as data_valid signal to pass data across clock domains, we might want to add a flop to shift the re_detect signal to the middle of the valid data to assure the data is settled during re_detect pulled high indicating valid data crossing.
             ```
             process(Clock_Fast)
             begin
