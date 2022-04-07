@@ -69,6 +69,21 @@
         end process;
         ```
         - Note: in the case as shown above, the original VALID signal and data lasts for 3 clock cycles - we might want to add a flop to shift the re_detect signal to the 2nd clock cycle of the valid data to assure the data is settled during re_detect pulled high indicating valid data crossing.
+            ```
+            process(Clock_Fast)
+            begin
+            if (rising_edge(Clock_Fast)) then
+                -- Double Register Synchronization Logic:
+                q1 <= sig_from_slow_clk; -- Strobe_Fast_Clk       is meta-stable signal
+                q2 <= q1;                -- Strobe_Fast_Clk_dly1  is stable after double reg
+            
+                -- Rising Edge Detect Logic:
+                q3         <= q2;
+                re_detect  <= q2 AND (NOT q3);
+                re_detect_strobe  <= re_detect;
+            end if;
+            end process;
+            ```
             <img src="https://github.com/alex-aleyan/xilinx/blob/master/cdc_edge_detect.tif_centered.png" width="600">
 - Bus Synchronization:
     - **Bus Synchronizer** (**Open-Loop Synchronizer**): Because each signals on a data bus undergoes different propagation delay, we have to make sure each line of the bus is stable:
