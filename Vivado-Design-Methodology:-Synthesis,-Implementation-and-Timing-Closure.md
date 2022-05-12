@@ -87,4 +87,4 @@
     - https://forums.xilinx.com/t5/Design-and-Debug-Techniques-Blog/Improving-QoR-with-report-qor-suggestions-in-Vivado/ba-p/1033308
     - https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_2/ug949-vivado-design-methodology.pdf#page=258
     - https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_2/ug1292-ultrafast-timing-closure-quick-reference.pdf
-  - report_design_analysis, report_utilization, report_high_fanout_nets & xilinx::designutils::report_failfast
+  - ``report_design_analysis``, ``report_utilization``, ``report_high_fanout_nets`` & ``xilinx::designutils::report_failfast``
