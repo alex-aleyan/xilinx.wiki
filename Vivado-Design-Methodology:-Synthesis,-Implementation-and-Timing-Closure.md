@@ -1,3 +1,7 @@
+### References:
+- youtube:
+    - [Messages, Reports and Log Files Overview](https://www.youtube.com/watch?v=Krvd6bOpYG4)
+    
 ### Docs/Links:
 - [Design Analysis and Timing Closure Hub](https://www.xilinx.com/support/documentation-navigation/design-hubs/dh0006-vivado-design-analysis-and-timing-closure-hub.html)
 - [Xilinx Timing Closure Slides](https://www.xilinx.com/publications/prod_mktg/club_vivado/presentation-2015/paris/Xilinx-TimingClosure.pdf)
