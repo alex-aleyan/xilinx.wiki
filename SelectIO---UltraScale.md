@@ -1,3 +1,12 @@
+### Source:
+- YouTube:
+    - https://www.youtube.com/watch?v=3xZsTBEUkFI
+    - https://www.youtube.com/watch?v=608TPRam3G8
+    - https://www.youtube.com/watch?v=42OI1AZZvWQ
+    - https://www.youtube.com/watch?v=vaSpYeIKsHU
+    - https://www.youtube.com/watch?v=kr9ZaRPLsJ4
+- UG571 UltraScale Architecture SelectIO Resources
+
 ### Overview:
 - Note:
     - Although LVDS is generally considered a 2.5V I/O standard, it is supported in both the HR and HP I/O banks
