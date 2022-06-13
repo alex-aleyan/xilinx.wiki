@@ -5,3 +5,4 @@
     - https://www.youtube.com/watch?v=42OI1AZZvWQ
     - https://www.youtube.com/watch?v=vaSpYeIKsHU
     - https://www.youtube.com/watch?v=kr9ZaRPLsJ4
+- UG571 UltraScale Architecture SelectIO Resources
