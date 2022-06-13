@@ -1,1 +1,1 @@
-Virtex UltraScale  HBM VCU128 ES1 FPGA Evaluation Kit
+Virtex UltraScale+  HBM VCU128 ES1 FPGA Evaluation Kit (XCVU37P-L2FSVH2892EES9837 FPGA)
