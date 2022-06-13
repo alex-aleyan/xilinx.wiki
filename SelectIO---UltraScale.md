@@ -6,6 +6,7 @@
     - https://www.youtube.com/watch?v=vaSpYeIKsHU
     - https://www.youtube.com/watch?v=kr9ZaRPLsJ4
 - UG571 UltraScale Architecture SelectIO Resources
+- https://www.xilinx.com/products/technology/high-speed-serial.html
 
 ### Overview:
 - Note:
