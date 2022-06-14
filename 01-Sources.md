@@ -3,7 +3,9 @@
 - [Nandland](https://www.youtube.com/c/Nandland)
 - [XilinxInc](https://www.youtube.com/user/XilinxInc)
 - [cadencedesignsystems](https://www.youtube.com/c/cadencedesignsystems)
-
+- [FPGAsforBeginners](https://www.youtube.com/c/FPGAsforBeginners)
+### Forums:
+- https://www.reddit.com/r/FPGA/comments/omrnrk/list_of_useful_links_for_beginners_and_veterans/
 
 ### Constraints:
 - UG903 - Using Constraints
