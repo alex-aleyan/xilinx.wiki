@@ -4,8 +4,17 @@
 - [XilinxInc](https://www.youtube.com/user/XilinxInc)
 - [cadencedesignsystems](https://www.youtube.com/c/cadencedesignsystems)
 - [FPGAsforBeginners](https://www.youtube.com/c/FPGAsforBeginners)
+- [MohammadSSadri](https://www.youtube.com/c/MohammadSSadri)
+- [Alex Forencich](https://www.youtube.com/channel/UC3DvtBSb_A3B96ZhgDcMpGw)
+- [BenEater](https://www.youtube.com/c/BenEater)
+
 ### Forums:
 - https://www.reddit.com/r/FPGA/comments/omrnrk/list_of_useful_links_for_beginners_and_veterans/
+    - https://www.adiuvoengineering.com/blog
+    - https://www.chipverify.com/verilog/verilog-tutorial
+    - https://www.fpga4fun.com/
+    - https://vhdlguide.readthedocs.io/en/latest/
+    - https://www.joelw.id.au/FPGA/CheapFPGADevelopmentBoards
 
 ### Constraints:
 - UG903 - Using Constraints
