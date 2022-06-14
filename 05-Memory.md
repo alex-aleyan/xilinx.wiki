@@ -11,4 +11,7 @@
     - **Memory Ranks**
 - DDR4 IC level: 
     - **Bank Group**
-    - **Bank**
+    - **Bank Address**
+    - **Row Address**
+    - **Column Address**
+    - **Data Bus/Strobe x2,x4,x8,x16**
