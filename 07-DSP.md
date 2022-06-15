@@ -10,7 +10,7 @@
     - https://signalsmith-audio.co.uk/writing/2021/lets-write-a-reverb/
     - https://www.musicdsp.org/en/latest/
     - https://github.com/pichenettes/eurorack
-- Forums:
+- Theory:
     - https://www.reddit.com/r/DSP/comments/vbj0fo/hardware_projects_that_involve_dsp_work/
     - https://www.reddit.com/r/DSP/comments/vb117u/how_can_i_start_selfteaching_myself_dsp/
         - Books by Steven Smith and Rick Lyons
@@ -34,6 +34,7 @@
 - Floating Point:
     - https://www.reddit.com/r/FPGA/comments/22g9z2/float_mantissa_width_and_dsp_block_width/
     - https://www.reddit.com/r/FPGA/comments/kud6jj/efficient_implementation_of_fir_filters_on_fpga/
+    - https://www.reddit.com/r/FPGA/comments/t9kzu1/fixed_vs_floatingpoint_processing_in_fpgas/PGA/comments/t9kzu1/fixed_vs_floatingpoint_processing_in_fpgas/
 - Audio Processing:
     - https://www.reddit.com/r/FPGA/comments/qkhudv/fpga_audio_processing/
-    - https://www.reddit.com/r/FPGA/comments/t9kzu1/fixed_vs_floatingpoint_processing_in_fpgas/PGA/comments/t9kzu1/fixed_vs_floatingpoint_processing_in_fpgas/
+    -
