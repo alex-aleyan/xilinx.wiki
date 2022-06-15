@@ -37,4 +37,3 @@
     - https://www.reddit.com/r/FPGA/comments/t9kzu1/fixed_vs_floatingpoint_processing_in_fpgas/PGA/comments/t9kzu1/fixed_vs_floatingpoint_processing_in_fpgas/
 - Audio Processing:
     - https://www.reddit.com/r/FPGA/comments/qkhudv/fpga_audio_processing/
-    -
