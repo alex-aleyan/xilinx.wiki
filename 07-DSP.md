@@ -21,15 +21,17 @@
     - https://www.reddit.com/r/FPGA/comments/v3re5p/how_to_get_started_with_dsp_on_fpga/
     - https://www.reddit.com/r/FPGA/comments/szcp16/what_resource_do_you_suggest_to_learn_dsp_from/
     - https://www.reddit.com/r/FPGA/comments/r4hyz1/fpga_dsp_course_recommendations/
-    - https://www.reddit.com/r/FPGA/comments/plmef0/fir_vs_iir_filters_dsp_slices_usage/
     - https://www.reddit.com/r/FPGA/comments/mq78zt/which_grad_course_should_i_take_im_trying_to_get/
     - https://www.reddit.com/r/FPGA/comments/iuiso2/how_to_get_into_dsp_with_fpgas/
     - https://www.reddit.com/r/FPGA/comments/djurtz/designing_dsp_systems_for_xilinx_7series_fpga/
     - https://www.reddit.com/r/FPGA/comments/qxtyqv/resources_to_improve_digital_signal_processing/
     - https://www.reddit.com/r/FPGA/comments/9a176k/any_good_resources_on_implementing_dsp_on_fpga/
     - https://www.reddit.com/r/FPGA/comments/bl5542/any_good_dsp_books_targeting_fpgas/
+- FIR Filters:
     - https://www.reddit.com/r/FPGA/comments/qtgo6x/fir_design_and_translating_coefficienttap_values/
     - https://www.reddit.com/r/FPGA/comments/qq2y7q/implementing_an_fir_filter/
+    - https://www.reddit.com/r/FPGA/comments/plmef0/fir_vs_iir_filters_dsp_slices_usage/
+- Floating Point:
     - https://www.reddit.com/r/FPGA/comments/22g9z2/float_mantissa_width_and_dsp_block_width/
     - https://www.reddit.com/r/FPGA/comments/kud6jj/efficient_implementation_of_fir_filters_on_fpga/
 - Audio Processing:
