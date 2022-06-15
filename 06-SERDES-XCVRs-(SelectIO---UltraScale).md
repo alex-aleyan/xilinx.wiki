@@ -8,6 +8,7 @@
 - UG571 UltraScale Architecture SelectIO Resources
 - https://www.xilinx.com/products/technology/high-speed-serial.html
 
+
 ### Overview:
 - Note:
     - Although LVDS is generally considered a 2.5V I/O standard, it is supported in both the HR and HP I/O banks
