@@ -21,3 +21,4 @@
     - UltraRAM (6.8Mb ~ 717Mb)
     - High Bandwidth Memory (4GB ~ 32GB)
     - [Hard interface for External DDR4 (2133~2666 Transactions per Second or Mb/s)](https://www.xilinx.com/products/technology/memory.html#externalMemory).
+
