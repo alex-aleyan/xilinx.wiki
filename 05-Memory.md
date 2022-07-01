@@ -21,7 +21,4 @@
     - UltraRAM (6.8Mb ~ 717Mb)
     - High Bandwidth Memory (4GB ~ 32GB)
     - [Hard interface for External DDR4 (2133~2666 Transactions per Second or Mb/s)](https://www.xilinx.com/products/technology/memory.html#externalMemory).
-    - **CCIX** (**C**ache **C**oherent **I**nterconnect for **Acc**elerators) - allows multiple CPUs share a common memory space via **"hardware semaphorse"**:
-        - https://www.youtube.com/watch?v=OUCf7twWzq0
-        - https://www.synopsys.com/designware-ip/technical-bulletin/introduction-ccix-2017q3.html)
-        - https://docs.xilinx.com/r/en-US/pg118-system-cache/CCIX-Example
+
