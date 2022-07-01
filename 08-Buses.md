@@ -10,3 +10,4 @@ Buses:
     - https://www.youtube.com/watch?v=OUCf7twWzq0
     - https://www.synopsys.com/designware-ip/technical-bulletin/introduction-ccix-2017q3.html)
     - https://docs.xilinx.com/r/en-US/pg118-system-cache/CCIX-Example
+    - https://www.xilinx.com/support/documents/architecture-manuals/am016-versal-cpm-ccix.pdf
