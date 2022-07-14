@@ -1,3 +1,8 @@
+### Resources:
+- Multicycle Path
+    - https://www.youtube.com/watch?v=OE_fZakFoZM&list=PLrAD71IQv85d0kyUMK0I4xHVZKHQiY-Eq&index=17&t=321s
+    - https://www.youtube.com/watch?v=L7drJ_-M-N8&list=PLrAD71IQv85d0kyUMK0I4xHVZKHQiY-Eq&index=19&t=85s
+    - https://support.xilinx.com/s/article/44651?language=en_US
 ### Notes:
 - Limit the nesting of the control constructs (if, else, for, when, case) to a depth greater than 5.
 - When performing comparisons
