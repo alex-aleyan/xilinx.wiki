@@ -12,3 +12,4 @@
     - make sure to provide the default values for the FF to avoid latches and resultant undetermined behaviour.
 - Floor planning (Device View)
     - Perform preliminary floor planning to allocate the primitive (DSP and such) appropriate close to the PINS these primitives will be getting the data from.
+#### Multicycle Path
