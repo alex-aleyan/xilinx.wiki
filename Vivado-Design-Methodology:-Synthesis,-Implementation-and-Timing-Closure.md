@@ -2,7 +2,7 @@
 - youtube:
     - [Messages, Reports and Log Files Overview](https://www.youtube.com/watch?v=Krvd6bOpYG4)
     - [Using the Vivado Timing Constraint Wizard](https://www.youtube.com/watch?v=UmQ0PUEaOuk)
-    - [Analyzing Implementation Results - Reports + **Device View** + Schematic](https://www.youtube.com/watch?v=VwVyNUslYJo)
+    - [Analyzing Implementation Results - **Reports** + **Device View** + **Schematic**](https://www.youtube.com/watch?v=VwVyNUslYJo)
     
 ### Docs/Links:
 - [Design Analysis and Timing Closure Hub](https://www.xilinx.com/support/documentation-navigation/design-hubs/dh0006-vivado-design-analysis-and-timing-closure-hub.html)
