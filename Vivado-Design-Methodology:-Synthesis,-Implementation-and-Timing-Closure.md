@@ -1,5 +1,5 @@
 ### References:
-- youtube (search multicycle, cdc, reports, clock constraints, constraints):
+- youtube (search **multicycle, cdc, reports, clock constraints, constraints**):
     - [Messages, Reports and Log Files Overview](https://www.youtube.com/watch?v=Krvd6bOpYG4)
     - [Using the Vivado Timing Constraint Wizard](https://www.youtube.com/watch?v=UmQ0PUEaOuk)
     - [Analyzing Implementation Results - **Reports** + **Device View** + **Schematic**](https://www.youtube.com/watch?v=VwVyNUslYJo)
