@@ -4,6 +4,7 @@
 ### Source: 
 - [See 01-Sources: clock-domain-crossings](https://github.com/alex-aleyan/xilinx/wiki/01-Sources#clock-domain-crossings)
 - See the code in appendix of the source!
+- Crossing clock domains with an Asynchronous FIFO: https://zipcpu.com/blog/2018/07/06/afifo.html
 ### Overview:
 - Multi-bit CDC techniques:
 - Multi-bit signal consolidation
