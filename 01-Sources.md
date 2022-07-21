@@ -26,6 +26,8 @@
     - [Clock Domain Crossing (CDC) Design & Verification Techniques Using SystemVerilog](https://github.com/alex-aleyan/hdl/blob/master/text_books/CummingsSNUG2008Boston_CDC-%20Clock%20Domain%20Crossing%20Design%20and%20Verification%20Techniques%20Using%20SystemVerilog.pdf)
     - http://www.sunburst-design.com/papers/CummingsSNUG2002SJ_FIFO1.pdf
     - http://www.sunburst-design.com/papers/CummingsSNUG2002SJ_FIFO2.pdf
+
+- Crossing clock domains with an Asynchronous FIFO: https://zipcpu.com/blog/2018/07/06/afifo.html
 - http://www.verilab.com/files/sva_cdc_paper_dvcon2006.pdf
 - “Clock Domain Crossing Demystified: The Second Generation Solution for CDC Verification,”
 - http://en.wikipedia.org/wiki/Clock_Domain_Crossing_Verification - See references on this page!
