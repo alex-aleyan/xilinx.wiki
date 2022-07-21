@@ -174,4 +174,9 @@
             ```
 - **Pass Multiple CDC Bits Using Gray Codes**.
 - **Pass Multiple CDC Bits Using Asynchronous FIFOs**.
+    - Crossing clock domains with an Asynchronous FIFO: https://zipcpu.com/blog/2018/07/06/afifo.html
 - **Pass Multiple CDC Bits Using 1-deep/2-register FIFO synchronizer**.
+### Other
+- CDC FIFO min depth:
+    - Xilinx LUTRAM is configurable as a 2x32 or 1x64 RAM, meaning the minimum depth of a FIFO the tool can even infer will be 32 therefore inferring smaller FIFO than 32 deep is unbeneficial.
+    - Because async clocks experience jitter, an 8 entry FIFO can and will overflow depending on the average clock skew between a read and write domain with the same nominal frequency unless you insert a dead cycle on the write side every once in awhile. Inserting a single dead cycle every few million clocks is sufficient to allow such a FIFO to avoid overflow.
