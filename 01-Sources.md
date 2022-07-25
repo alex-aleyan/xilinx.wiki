@@ -38,6 +38,7 @@
 - https://semiwiki.com/eda/aldec/7344-clock-domain-crossing-in-fpga/
 - https://www.edn.com/synchronizer-techniques-for-multi-clock-domain-socs-fpgas/
 - https://web.stanford.edu/class/ee183/handouts/synchronization_pres.pdf
+- https://www.reddit.com/r/FPGA/comments/w4gydg/minimum_depth_of_a_cdc_fifo/
 ### Resets:
 - [Cummings](http://www.sunburst-design.com/papers/)
     - http://www.sunburst-design.com/papers/CummingsSNUG2002SJ_Resets.pdf
