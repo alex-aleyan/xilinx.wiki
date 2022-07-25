@@ -39,6 +39,9 @@
 - https://www.edn.com/synchronizer-techniques-for-multi-clock-domain-socs-fpgas/
 - https://web.stanford.edu/class/ee183/handouts/synchronization_pres.pdf
 - https://www.reddit.com/r/FPGA/comments/w4gydg/minimum_depth_of_a_cdc_fifo/
+- https://hardwarebee.com/clock-domain-crossing-techniques-for-fpga/
+- Tools
+    - Synopsys SpyGlass - https://semiwiki.com/eda/synopsys/6794-cdc-verification-for-fpga-beyond-the-basics/
 ### Resets:
 - [Cummings](http://www.sunburst-design.com/papers/)
     - http://www.sunburst-design.com/papers/CummingsSNUG2002SJ_Resets.pdf
