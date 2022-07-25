@@ -44,6 +44,8 @@
     - Synopsys SpyGlass 
         - https://semiwiki.com/eda/synopsys/6794-cdc-verification-for-fpga-beyond-the-basics/
         - https://www.synopsys.com/verification/static-and-formal-verification/spyglass/spyglass-fpga.html
+    - Xilinx
+        - https://www.xilinx.com/video/hardware/cross-clock-domain-checking-cdc-analysis.html
 ### Resets:
 - [Cummings](http://www.sunburst-design.com/papers/)
     - http://www.sunburst-design.com/papers/CummingsSNUG2002SJ_Resets.pdf
