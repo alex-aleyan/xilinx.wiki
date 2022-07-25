@@ -1,7 +1,8 @@
-### YouTube Channels:
+### YouTube Channels and Videos:
 - [Greg Stitt](https://www.youtube.com/channel/UCxWas99LHAJj5Q_lky7D8eg)
 - [Nandland](https://www.youtube.com/c/Nandland)
 - [XilinxInc](https://www.youtube.com/user/XilinxInc)
+    - [xilix.com](https://www.xilinx.com/video.html)
 - [cadencedesignsystems](https://www.youtube.com/c/cadencedesignsystems)
 - [FPGAsforBeginners](https://www.youtube.com/c/FPGAsforBeginners)
 - [MohammadSSadri](https://www.youtube.com/c/MohammadSSadri)
