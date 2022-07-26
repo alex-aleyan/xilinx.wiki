@@ -7,9 +7,9 @@ Buses:
     - General Classification:
         - CPU Bus (Memory Mapped Bus)
         - Local Bus (Streaming or Memory Mapped Bus)
-    - AXI (ARM)
-    - WishBone (OpenCore IPs)
-    - IBM Core-Connect (uncommon nowaday)
+    - **AXI** (ARM)
+    - **WishBone** (OpenCore IPs)
+    - **IBM Core-Connect** (uncommon nowaday)
 - **CCIX** (**C**ache **C**oherent **I**nterconnect for **Acc**elerators) - allows multiple CPUs share a common memory space via **"hardware semaphorse"**:
     - https://www.youtube.com/watch?v=OUCf7twWzq0
     - https://www.synopsys.com/designware-ip/technical-bulletin/introduction-ccix-2017q3.html)
