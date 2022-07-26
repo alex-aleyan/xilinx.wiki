@@ -10,7 +10,7 @@ Buses:
     - **AXI** (ARM)
         - AXI Master/Root
         - AXI Slave/Target/Leaf
-        - AXI Interconnect
+        - AXI Interconnect/Arbitrator
     - **WishBone** (OpenCore IPs)
     - **IBM Core-Connect** (uncommon nowaday)
 - **CCIX** (**C**ache **C**oherent **I**nterconnect for **Acc**elerators) - allows multiple CPUs share a common memory space via **"hardware semaphorse"**:
