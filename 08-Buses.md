@@ -8,8 +8,8 @@ Buses:
         - CPU Bus (Memory Mapped Bus)
         - Local Bus (Streaming or Memory Mapped Bus)
     - **AXI** (ARM)
-        - AXI Master
-        - AXI Slave
+        - AXI Master/Root
+        - AXI Slave/Target/Leaf
         - AXI Interconnect
     - **WishBone** (OpenCore IPs)
     - **IBM Core-Connect** (uncommon nowaday)
