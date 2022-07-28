@@ -8,9 +8,14 @@ Buses:
         - CPU Bus (Memory Mapped Bus)
         - Local Bus (Streaming or Memory Mapped Bus)
     - **AXI** (ARM)
-        - **AXI Master**/Root
-        - **AXI Slave**/Target/Leaf
-        - **AXI Interconnect**/Arbitrator
+        - Types:
+            - Memory Mapped (Burst)
+            - Memory Mapped Lite (No Burst)
+            - Streaming
+        - Topology:
+            - **AXI Master**/Root
+            - **AXI Slave**/Target/Leaf
+            - **AXI Interconnect**/Arbitrator
     - **WishBone** (OpenCore IPs)
     - **IBM Core-Connect** (uncommon nowaday)
 - **CCIX** (**C**ache **C**oherent **I**nterconnect for **Acc**elerators) - allows multiple CPUs share a common memory space via **"hardware semaphorse"**:
