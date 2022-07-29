@@ -1,4 +1,8 @@
-Buses:
+### References:
+- AXI:
+    - [Mohammad S. Sadri YouTube channel](https://youtube.com/playlist?list=PLUzCVTnytgRfGjBkaNbDF7KL_Z8nmUcvz)
+    - [Mohammad S. Sadri - microelectronic systems design research group](https://youtube.com/playlist?list=PL4D6H9w4Ihdp0YRExoQXfbVMRL1GgEPCm)
+### Buses:
 - UART
 - I2C
 - SPI
