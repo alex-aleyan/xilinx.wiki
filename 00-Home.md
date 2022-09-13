@@ -30,7 +30,8 @@ Get Xilinx Document Navigator
 - **UG1262** - 
 - **UG902** - 
 - **UG899** - [I/O and Clock Planning](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug899-vivado-io-clock-planning.pdf).
-- **ug575** - [UltraScale and UltraScale+ FPGAs Packaging and Pinouts](https://github.com/alex-aleyan/xilinx/blob/master/VCU128/docs/ug575-ultrascale-pkg-pinout.pdf)
+- **UG575** - [UltraScale and UltraScale+ FPGAs Packaging and Pinouts](https://github.com/alex-aleyan/xilinx/blob/master/VCU128/docs/ug575-ultrascale-pkg-pinout.pdf)
+- **UG585** - [Zynq-7000 SoC Technical Reference Manual](https://docs.xilinx.com/v/u/en-US/ug585-Zynq-7000-TRM)
 - **UG900** - [Logic Simulation - Full support for System Verilog is still in development and coverage differs between what is possible in Synthesis and Simulation; Appendix C covers what is supported for Simulation and UG901, Chapter 8 covers Synthesis](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug900-vivado-logic-simulation.pdf).
 - **UG440** - 
 - **UG903** - [Using Constraints](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug903-vivado-using-constraints.pdf)
