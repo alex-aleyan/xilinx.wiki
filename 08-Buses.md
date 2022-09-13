@@ -13,7 +13,7 @@
         - Local Bus (Streaming or Memory Mapped Bus)
     - **AXI** (ARM)
         - Referecnes:
-            - https://support.xilinx.com/s/question/0D52E00006hpbg3SAA/axi-gp-vs-axi-hp-what-difference-in-performance?language=en_US
+            - [AXI GP vs AXI HP](https://support.xilinx.com/s/question/0D52E00006hpbg3SAA/axi-gp-vs-axi-hp-what-difference-in-performance?language=en_US)
         - Types:
             - Memory Mapped (Burst)
             - Memory Mapped Lite (No Burst)
