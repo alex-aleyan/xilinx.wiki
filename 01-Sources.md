@@ -16,6 +16,8 @@
     - https://www.fpga4fun.com/
     - https://vhdlguide.readthedocs.io/en/latest/
     - https://www.joelw.id.au/FPGA/CheapFPGADevelopmentBoards
+### PCB/pins:
+- https://www.youtube.com/watch?v=THLdycw9-Vs
 
 ### Constraints:
 - UG903 - Using Constraints
