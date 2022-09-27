@@ -2,6 +2,7 @@
 - [DDR Memory Playlist](https://www.youtube.com/watch?v=w2bFzQTQ9aI&list=PLrAD71IQv85ewLkgXYLbfTtmmjUNylEvD)
 - https://www.systemverilog.io/ddr4-basics
 - https://www.youtube.com/watch?v=kCmu5k6jfXM&list=PLQgOKy0AlWh9SfysI81pNwQVxzq6ROiN6
+- "UG954 ZC706 eval board" contains good notes on DDR memory @ page 18 DDR3 SODIMM Memory (PL)
 
 ### Terminology:
 - CPU/Mother board level:
