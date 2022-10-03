@@ -25,3 +25,4 @@
 - https://support.xilinx.com/s/question/0D52E00006iHrE6SAK/what-is-xmd?language=en_US
     - https://www.xilinx.com/htmldocs/xilinx12_1/est_rm.pdf
 - https://support.xilinx.com/s/question/0D52E00006iI5X0SAK/xmd-changed-to-xsct-?language=en_US
+    - https://www.xilinx.com/htmldocs/xilinx2018_1/SDK_Doc/xsct/use_cases/xsdb_standalone_app_debug.html
