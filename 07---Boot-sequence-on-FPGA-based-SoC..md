@@ -3,10 +3,12 @@
       Power on
          || 
          \/ 
-    FSBL (PS init)
+        FSBL 
+ (PS init; ps7_init)
          || 
          \/ 
-    FSBL (program PL)
+        FSBL 
+(program PL; bit stream)
          || 
          \/ 
        U-BOOT 
