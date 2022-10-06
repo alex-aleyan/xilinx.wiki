@@ -16,7 +16,7 @@
 (program PL; bit stream)
          || 
          \/ 
-       U-BOOT 
+       U-BOOT (System V)
          || 
          \/ 
      Linux KERNEL 
