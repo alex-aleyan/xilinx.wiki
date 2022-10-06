@@ -12,10 +12,10 @@
        U-BOOT 
          || 
          \/ 
-     Linux KERNEL 
+     Linux KERNEL (Kernel Image)
          || 
          \/ 
- Linux Root File System 
+ Linux Root File System (Root File System Image)
          || 
          \/ 
   Linux KERNEL Drivers 
