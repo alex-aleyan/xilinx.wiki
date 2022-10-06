@@ -1,3 +1,4 @@
+### Boot Sequence on FPGA based SoC:
 ```
       Power on
          || 
