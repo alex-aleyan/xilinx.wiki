@@ -1,3 +1,6 @@
+### References:
+- [Linux Boot Process](https://github.com/alex-aleyan/linux_wiki/wiki/boot-process-FIXME-(clean-up-and-see-FIXMEs))
+
 ### Boot Sequence on FPGA based SoC:
 ```
       Power on
