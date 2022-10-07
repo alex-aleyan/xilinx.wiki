@@ -2,7 +2,7 @@
 - [Linux Boot Process](https://github.com/alex-aleyan/linux_wiki/wiki/boot-process-FIXME-(clean-up-and-see-FIXMEs))
 - [Booting ZYNQ](https://youtu.be/rn6sNLCiNO4)
 - Look into System V literature.
-### :
+### Overview:
 - Booting options:
     - over JTAG
     - from an SD Card
