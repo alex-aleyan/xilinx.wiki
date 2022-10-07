@@ -7,7 +7,7 @@
     - over JTAG (slow)
     - from an SD Card (faster that JTAG)
     - over a network (PXE; fastest)
-- Boot Sequence on FPGA based SoC - Load Boot Loader, U_Boot, KERNEL, ROOT File System, Device Tree:
+- Boot Sequence on FPGA based SoC - Load Boot Loader, PL Bitstream, U-Boot, Device Tree, KERNEL image, ROOT File System:
 ```
       Power on
          || 
