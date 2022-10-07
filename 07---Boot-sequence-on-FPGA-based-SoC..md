@@ -3,10 +3,6 @@
 - [Booting ZYNQ](https://youtu.be/rn6sNLCiNO4)
 - Look into System V literature.
 ### Overview:
-- Booting options:
-    - over JTAG (slow)
-    - from an SD Card (faster that JTAG)
-    - over a network (PXE; fastest)
 - Boot Sequence on FPGA based SoC - Load Boot Loader, PL Bitstream, U-Boot, Device Tree, KERNEL image, ROOT File System:
 ```
       Power on
@@ -38,3 +34,18 @@
  User Level Applications
 ```
 * FSBL - First Stage Boot Loader.
+- Booting options:
+    - over JTAG (slow)
+    - from an SD Card (faster that JTAG)
+    - over a network (PXE; fastest)
+
+### JTAG Booting:
+
+### SD Card Booting:
+- Create **BOOT.bin** file containing:
+    - FSBL Boot Loader.
+    - PL Bitstream.
+    - U-Boot.
+    - Device Tree. 
+    - KERNEL image. 
+    - ROOT File System.
