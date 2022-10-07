@@ -5,11 +5,11 @@
 ### Overview:
 - Boot Sequence on FPGA based SoC (see **hdl/linux/u-boot-xlnx-include/configs/zynq-common.h**):
     - Load Boot Loader.
-    - PL Bitstream.
+    - PL Bitstream (system.bit.bin file).
     - U-Boot.
-    - KERNEL image.
-    - Device Tree image.
-    - ROOT File System.
+    - KERNEL image (uImage).
+    - Device Tree image (devicetree.dtb file).
+    - ROOT File System (uramdisk.image.gz file).
     - Device Tree Addresses.
 - Boot Sequence on FPGA based SoC
 ```
