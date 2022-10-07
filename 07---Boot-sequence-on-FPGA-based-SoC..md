@@ -1,6 +1,6 @@
 ### References:
 - [Linux Boot Process](https://github.com/alex-aleyan/linux_wiki/wiki/boot-process-FIXME-(clean-up-and-see-FIXMEs))
-- [Booting ZYNQ](https://youtu.be/rn6sNLCiNO4)
+- [Booting ZYNQ Mohammad Sadri YouTube](https://youtu.be/rn6sNLCiNO4)
 - Look into System V literature.
 ### Overview:
 - Boot Sequence on FPGA based SoC (see **hdl/linux/u-boot-xlnx-include/configs/zynq-common.h**):
