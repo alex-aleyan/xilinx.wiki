@@ -57,3 +57,5 @@
     - Device Tree image. 
     - KERNEL image. 
     - ROOT File System.
+
+### PXE Booting:
