@@ -1,9 +1,13 @@
 ### References:
 - [Linux Boot Process](https://github.com/alex-aleyan/linux_wiki/wiki/boot-process-FIXME-(clean-up-and-see-FIXMEs))
 - [Booting ZYNQ](https://youtu.be/rn6sNLCiNO4)
-### Boot Sequence on FPGA based SoC:
 - Look into System V literature.
-- Load Boot Loader, U_Boot, KERNEL, ROOT File System, Device Tree:
+### :
+- Booting options:
+    - over JTAG
+    - from an SD Card
+    - over a network (PXE)
+- Boot Sequence on FPGA based SoC - Load Boot Loader, U_Boot, KERNEL, ROOT File System, Device Tree:
 ```
       Power on
          || 
