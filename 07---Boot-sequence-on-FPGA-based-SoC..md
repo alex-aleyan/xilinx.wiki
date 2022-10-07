@@ -58,4 +58,4 @@
     - KERNEL image. 
     - ROOT File System.
 
-### PXE Booting:
+### Booting from TFTP server over Ethernet port:
