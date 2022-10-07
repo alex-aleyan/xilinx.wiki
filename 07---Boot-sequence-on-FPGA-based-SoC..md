@@ -3,7 +3,7 @@
 - [Booting ZYNQ](https://youtu.be/rn6sNLCiNO4)
 - Look into System V literature.
 ### Overview:
-- Boot Sequence on FPGA based SoC - Load Boot Loader, PL Bitstream, U-Boot, Device Tree, KERNEL image, ROOT File System:
+- Boot Sequence on FPGA based SoC - Load Boot Loader, PL Bitstream, U-Boot, KERNEL image, Device Tree image, ROOT File System, Device Tree Addresses:
 ```
       Power on
          || 
@@ -46,6 +46,6 @@
     - FSBL Boot Loader.
     - PL Bitstream (can be excluded from BOOT.bin to program the PL after the PS is booted).
     - U-Boot.
-    - Device Tree. 
+    - Device Tree image. 
     - KERNEL image. 
     - ROOT File System.
