@@ -44,7 +44,7 @@
 ### SD Card Booting:
 - Create **BOOT.bin** file containing:
     - FSBL Boot Loader.
-    - PL Bitstream.
+    - PL Bitstream (can be excluded from BOOT.bin to program the PL after the PS is booted).
     - U-Boot.
     - Device Tree. 
     - KERNEL image. 
