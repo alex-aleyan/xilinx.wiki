@@ -33,4 +33,4 @@
          \/ 
  User Level Applications
 ```
-- FSBL - First Stage Boot Loader.
+* FSBL - First Stage Boot Loader.
