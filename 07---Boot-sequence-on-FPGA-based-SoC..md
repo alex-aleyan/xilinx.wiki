@@ -3,7 +3,7 @@
 - [Booting ZYNQ](https://youtu.be/rn6sNLCiNO4)
 ### Boot Sequence on FPGA based SoC:
 - Look into System V literature.
-- Load U_Boot, KERNEL, ROOT File System, Device Tree:
+- Load Boot Loader, U_Boot, KERNEL, ROOT File System, Device Tree:
 ```
       Power on
          || 
