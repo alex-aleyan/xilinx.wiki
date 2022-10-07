@@ -4,9 +4,9 @@
 - Look into System V literature.
 ### Overview:
 - Booting options:
-    - over JTAG
-    - from an SD Card
-    - over a network (PXE)
+    - over JTAG (slow)
+    - from an SD Card (faster that JTAG)
+    - over a network (PXE; fastest)
 - Boot Sequence on FPGA based SoC - Load Boot Loader, U_Boot, KERNEL, ROOT File System, Device Tree:
 ```
       Power on
