@@ -27,12 +27,12 @@
        U-BOOT 
      (System V)
          || 
-         \/  
-Device tree image here?
-         || 
          \/ 
      Linux KERNEL 
     (Kernel Image)
+         || 
+         \/  
+Device tree image here?
          || 
          \/ 
  Linux Root File System
