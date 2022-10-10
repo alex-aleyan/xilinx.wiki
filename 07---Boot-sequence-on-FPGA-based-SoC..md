@@ -27,6 +27,9 @@
        U-BOOT 
      (System V)
          || 
+         \/  
+Device tree image here?
+         || 
          \/ 
      Linux KERNEL 
     (Kernel Image)
