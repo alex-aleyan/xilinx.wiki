@@ -140,27 +140,20 @@
     - route_design
     - Post-route phys_opt_design (optional)
 
-
-Project mode & scripting:
-
-    Journal file vivado.jou is a great source for reverse engineering scripting of the Project mode.
-    Project summary dashboard can be configured with custom reports via report_configurationcommand.
-    Filesets are Vivado objects:
-
-         Source.
-
-         Simulation.
-
-         Constraints: vivado will write to the xdc file that has been designated as a target. Set up a dummy when creating constraints from GUI then copy results to your timing, pins, whatever.
-
-         Use get_filesets and get_files to query the files and filesets. 
-
-    In project mode, the Vivado Design Suite creates the In project mode, the Vivado Design Suite creates the directory structure for the project.
-    In project mode, the project status, sources, constraint files, and IP cores are managed automatically.
-    The Runs Manager handles the reading and writing of most files.
-    Many files exist in pre-determined locations in the project hierarchy.
-    Multiple runs configuration is supported in project mode.
-    In Project mode, the tool automatically write check points post optimization/synthesis, post placement, and post route.
+### Project mode & scripting:
+- Journal file **vivado.jou** is a great source for reverse engineering scripting of the Project mode.
+- Project summary dashboard can be configured with custom reports via **report_configuration** command.
+- Filesets are Vivado objects:
+    - **Source**.
+    - **Simulation**.
+    - **Constraints**: vivado will write to the xdc file that has been designated as a target. Set up a dummy when creating constraints from GUI then copy results to your timing, pins, whatever.
+    - Use get_filesets and ```get_files``` to query the files and filesets. 
+- In project mode, the Vivado Design Suite creates the In project mode, the Vivado Design Suite creates the directory structure for the project.
+- In project mode, the project status, sources, constraint files, and IP cores are managed automatically.
+- The Runs Manager handles the reading and writing of most files.
+- Many files exist in pre-determined locations in the project hierarchy.
+- Multiple runs configuration is supported in project mode.
+- In Project mode, the tool automatically write check points post optimization/synthesis, post placement, and post route.
 
 
 TCL:
