@@ -312,7 +312,7 @@ write_bitstream $outputDir/design.bit
 - https://support.xilinx.com/s/article/61792?language=en_US
 
 
-# FILES:
+### FILES:
 - Upfront it’s best to have these before performing synthesis and implementation (helps with optimization of synthesis, place and route):
     - IO Placement.
     - Global timing constraints (clock and IO?). Added via constraint editor, wizard, templates.
