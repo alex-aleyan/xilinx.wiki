@@ -96,7 +96,6 @@
   - ``report_design_analysis``, ``report_utilization``, ``report_high_fanout_nets`` & ``xilinx::designutils::report_failfast``
 
 ### Quick notes from training:
-BLT Boot Camp: Phase2
 
 Vivado can be launched in these 3 modes:
 
