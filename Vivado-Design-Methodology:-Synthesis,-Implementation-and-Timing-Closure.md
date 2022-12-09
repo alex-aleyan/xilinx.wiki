@@ -155,39 +155,27 @@
 - Multiple runs configuration is supported in project mode.
 - In Project mode, the tool automatically write check points post optimization/synthesis, post placement, and post route.
 
+### TCL:
+- Vivado uses tcl 8.5
+- Help: help ```get_*```, ```help get_cells```, ```help - category <name of the category>```
 
-TCL:
+### Run Stages:
+- Synthesis (link_design):
+    - Turns RTL into Netlist (netlist later mapped, placed and routed by implementation).
+    - Applies the supplied constraints.
+    - Best to have  timing constrains (not sure if IO constraints matter for synthesis since it’s not mapping nor placing nor routing at this point) since the synthesis is timing driven!
+- Implementation:
+    - Logical Optimization* (opt_design)
+    - Power Optimization* (power_opt_design)
+    - Placement (place_design)
+    - Physical Optimization* (phys_opt_design) - the tool goes thru your design checking the failing paths only based on the constraints provided.
+    - Routing (route_design)
+- Report (consistent among project and non-project modes):
+    - Timing Analysis (report_timing_summary)
+    - Bitstream generation (write_bistream)
 
-    Vivado uses tcl 8.5
-    Help: help get_*, help get_cells, help - category <name of the category>
-
-
-
-Run Stages:
-
-Synthesis (link_design):
-
-    turns RTL into Netlist (netlist later mapped, placed and routed by implementation).
-    Applies the supplied constraints.
-    Best to have  timing constrains (not sure if IO constraints matter for synthesis since it’s not mapping nor placing nor routing at this point) since the synthesis is timing driven!
-
-Implementation:
-
-    Logical Optimization* (opt_design)
-    Power Optimization* (power_opt_design)
-    Placement (place_design)
-    Physical Optimization* (phys_opt_design) - the tool goes thru your design checking the failing paths only based on the constraints provided.
-    Routing (route_design)
-
-Report (consistent among project and non-project modes):
-
-    Timing Analysis (report_timing_summary)
-    Bitstream generation (write_bistream)
-
-
-
-Project mode typical script outline:
-
+### Project mode typical script outline:
+```
 create_project # or use open_project 
 
 add_files -norecurse (../a_file.sv)
@@ -223,10 +211,10 @@ report_timing
 report_powers
 
 launch_run impl_1 -to_step bitgen;   wait_on_run impl_1
+```
 
-
-Non-Project mode typical script outline:
-
+### Non-Project mode typical script outline:
+```
 set outputDir ./TC_Data/bft_output 
 
 file mkdir $outputDir
@@ -294,68 +282,56 @@ write dc -no fixed only -force $outputDir/bftimpl.xdc
 #STEP 5: generate a bitstream
 
 write_bitstream $outputDir/design.bit
+```
+
+### set_property example:
+- set property generic SCHEDULER=1 [current fileset]
+- set property verilog define XBAR=1 [current fileset]
+- set property top fftTop [current fileset]
+- set property steps.phys_opt_design.is_enabled false [get runs impl 1]
+
+### Reports:
+- Vivado.log contains all the messages produced by the vivado. 
+- DRC report. 
+- clock networks
+- Timing summary .
+- Report timing.
+- Cross-probing allows you to related the component placed in the device view (right click -> go to source) all the way back to RTL code.
+
+### A netlist breaks down into next objects: 
+- nets (configurable interconnects that route/connect the cells?), 
+- cells (configurable logic blocks), 
+- ports, 
+- pins!
+- clock
+
+### XILINX SRLs: https://support.xilinx.com/s/article/46511?language=en_US.
+
+### DRC Reports - addresses issues at the earlier stages.
+- https://docs.xilinx.com/r/en-US/ug899-vivado-io-clock-planning/DRC
+- https://support.xilinx.com/s/article/61792?language=en_US
 
 
-set_property example:
+# FILES:
+- Upfront it’s best to have these before performing synthesis and implementation (helps with optimization of synthesis, place and route):
+    - IO Placement.
+    - Global timing constraints (clock and IO?). Added via constraint editor, wizard, templates.
+    - Path exceptions (multi cycle path, false math, min/max delays).
+    - DCP file? - Design CheckPoint File is actually a zip file of: a netlist (EDF format), constraints (xdc format), placement/route information (XDEF format).
 
-    set property generic SCHEDULER=1 [current fileset]
-    set property verilog define XBAR=1 [current fileset]
-    set property top fftTop [current fileset]
-    set property steps.phys_opt_design.is_enabled false [get runs impl 1]
+### HPS:
+- Xilinx moved from SDK to Vitas (still eclipse based). Vitas adds support for large multiprocessor heterogeneous systems.
 
+### IPs:
+- @ at 1:39 there is a good question about a short cut to creation of an IP block from source code.
+- IP integrator.
+- IP containers.
+- Remote IP.
 
-Reports:
-
-    Vivado.log contains all the messages produced by the vivado. 
-    DRC report. 
-    clock networks
-    Timing summary .
-    Report timing.
-    Cross-probing allows you to related the component placed in the device view (right click -> go to source) all the way back to RTL code.
-
-
-A netlist breaks down into next objects: nets (configurable interconnects that route/connect the cells?), cells (configurable logic blocks), ports, pins!
-
-Figure out each!!!
-
-
-XILINX SRLs: https://support.xilinx.com/s/article/46511?language=en_US.
-
-
-
-DRC Reports - addresses issues at the earlier stages.
-
-    https://docs.xilinx.com/r/en-US/ug899-vivado-io-clock-planning/DRC
-    https://support.xilinx.com/s/article/61792?language=en_US
-
-
-FILES:
-
-Upfront it’s best to have these before performing synthesis and implementation (helps with optimization of synthesis, place and route):
-
-    IO Placement.
-    Global timing constraints (clock and IO?). Added via constraint editor, wizard, templates.
-    Path exceptions (multi cycle path, false math, min/max delays).
-    DCP file? - Design CheckPoint File is actually a zip file of: a netlist (EDF format), constraints (xdc format), placement/route information (XDEF format).
-
-
-HPS:
-
-    Xilinx moved from SDK to Vitas (still eclipse based). Vitas adds support for large multiprocessor heterogeneous systems.
-
-
-
-IPs:
-
-    @ at 1:39 there is a good question about a short cut to creation of an IP block from source code.
-    IP integrator.
-    IP containers.
-    Remote IP.
-
-
-Floor planning:
-
-    Creating via tcl commands:
-    - create_block scheduler
-    - resize_block -add SLICE X172Y290:SLICE X185Y313 scheduler
-    - add_cells_to_block scheduler (get cells my inst/SCHEDULER inst/*]
+### Floor planning:
+- Creating via tcl commands example:
+    ```
+    create_block scheduler
+    resize_block -add SLICE X172Y290:SLICE X185Y313 scheduler
+    add_cells_to_block scheduler (get cells my inst/SCHEDULER inst/*]
+    ````
