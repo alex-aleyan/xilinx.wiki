@@ -133,10 +133,10 @@
 - To run a tcl script from inside the vivado, do source <your file>
 - Commands:
     - ```synth_design``` - Synthesize a design using Vivado synthesis and open a design. Note: link design is automatically run when synth_design is run. 
-    - ```opt design``` - Perform all netlist optimizations by default: sweep, retarget, constant propagation, LUT remapping
-    - ```power_opt_design``` (optional): Optimize dynamic power using intelligent clock gating (so disables/enables clocks or parts of the design to conserve energy?)
+    - ```opt design``` - Perform all netlist optimizations by default: sweep, retarget, constant propagation, LUT remapping.
+    - ```power_opt_design``` (optional): Optimize dynamic power using intelligent clock gating (so disables/enables clocks or parts of the design to conserve energy?).
     - ```place_design``` (Optional): Post-place power_opt_design.
-    - Post-place ```phys_opt_design``` (optional): Performs timing-based logic replication of high-fanout drivers in negative-slack paths
+    - Post-place ```phys_opt_design``` (optional): Performs timing-based logic replication of high-fanout drivers in negative-slack paths.
     - ```route_design```
     - Post-route ```phys_opt_design``` (optional)
 
