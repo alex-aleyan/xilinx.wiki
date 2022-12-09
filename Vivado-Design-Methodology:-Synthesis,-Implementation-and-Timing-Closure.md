@@ -95,20 +95,19 @@
     - https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_2/ug1292-ultrafast-timing-closure-quick-reference.pdf
   - ``report_design_analysis``, ``report_utilization``, ``report_high_fanout_nets`` & ``xilinx::designutils::report_failfast``
 
-### Quick notes from training:
+## Quick notes from training:
 
-- Vivado can be launched in these 3 modes:
-    - GUI launches as a gui: vivado -mode gui
-    - TCL interactive tcl console: vivado -mode tcl
-    - Batch file: vivado -mode batch -source <file.tcl> 
+### Vivado can be launched in these 3 modes:
+- GUI launches as a gui: vivado -mode gui
+- TCL interactive tcl console: vivado -mode tcl
+- Batch file: vivado -mode batch -source <file.tcl> 
 
 
-- Non-Project mode:
-
-- UG835 - guide for Non-Project mode 
-- Use vivado -mode tcl or vivado -mode batch.
-- Must manually create checkpoints, and create reports.
-- Runs completely in memory and nothing is written to the disk unless the commands are used explicitly to write the reports and results.
+### Non-Project mode:
+- **UG835** - guide for Non-Project mode.
+- Use ```vivado -mode tcl``` or ```vivado -mode batch```.
+- Must manually create **checkpoints**, and create **reports**.
+- Runs completely in **memory** and nothing is written to the disk unless the commands are used explicitly to write the reports and results.
 - Has an interactive mode (does he mean if I write an interactive script or the tool has an interactive option that will prompt me thru each stage of the run?)
 - Processes access the underlying database of your design - each process operates on a netlistand will modify the netlist or create a new netlist
 - Different netlists are used throughout the design process: Elaborated netlist, Synthesized netlist, Implemented netlist.
