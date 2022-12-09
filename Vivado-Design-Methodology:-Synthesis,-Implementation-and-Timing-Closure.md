@@ -97,43 +97,42 @@
 
 ### Quick notes from training:
 
-Vivado can be launched in these 3 modes:
+- Vivado can be launched in these 3 modes:
+    - GUI launches as a gui: vivado -mode gui
+    - TCL interactive tcl console: vivado -mode tcl
+    - Batch file: vivado -mode batch -source <file.tcl> 
 
-    GUI launches as a gui: vivado -mode gui
-    TCL interactive tcl console: vivado -mode tcl
-    Batch file: vivado -mode batch -source <file.tcl> 
 
+- Non-Project mode:
 
-Non-Project mode:
-
-    UG835 - guide for Non-Project mode 
-    Use vivado -mode tcl or vivado -mode batch.
-    Must manually create checkpoints, and create reports.
-    Runs completely in memory and nothing is written to the disk unless the commands are used explicitly to write the reports and results.
-    Has an interactive mode (does he mean if I write an interactive script or the tool has an interactive option that will prompt me thru each stage of the run?)
-    Processes access the underlying database of your design - each process operates on a netlistand will modify the netlist or create a new netlist
-    Different netlists are used throughout the design process: Elaborated netlist, Synthesized netlist, Implemented netlist.
-    Easy interaction to database via Tcl commands: Query database, Enter constraints, Generate reports.
-    Most visualization and report commands can be done on the design in memory between steps including graphical visualization commands using the GUl and all report_* commands
-    Checkpoints: All files are collected together in a single design checkpoint (DCP) file.
-    To access a checkpoint and automatically make it the active design, use open_checkpoint <checkpoint file> (creates in memory object and initializes it with the checkpoint content).
-    Alternatively, do read_checkpoint to load it in the project but not memory; link_checkpoint to open it in memory.
-    Crossprobing (opening rtl code from the device view and viceversa) is unavailable in the non-project mode since the checkpoint scope is limited to the stage the checkpoint is opened for.
-    When encountering the start_gui command and the opened up window, to continue once you are done with the GUI DO NOT JUST CLOSE THE GUI WINDOW (this breaks the tread of control and you will be unable to go back to tcl thread) BUT USE stop_gui COMMAND INSTEAD!!!
-    BUT USE stop_gui COMMAND INSTEAD!!!
-    Once the start_gui command opens up the GUI you can continue building the design in the GUI, but make sure to use the tcl commands in the opened up GUI and not the buttons - using the buttons you are mixing the project mode design flow with non-project which is dangerous. You can even use the gui for design analysis, constraints assignment, netlist modification (logic changes and debug core insertion).
-    Any command executed in the non-project mode, acts on the netlist currently in memory. Opening a checkpoint does exactly that - it loads the netlist version corresponding to that checkpoint (post synth, post map, post place, post route) and other content.
-    Use synth_design -rtl to run the synthesis up to elaborate stage and not full synthesis - produces the netlist of your design implemented with the generic technology (meaning not in Xilinx building blocks like slices, carry logic, individual Flipflops, block ram, distributed ram).
-    Once the design is fully synthesized, we can: Query the database with the get * commands and all helper commands, Set and report properties, Include pin planning and other I/O properties, Create and manage Pblocks (created during floor planning to specify the floor area to lock the part of the design to?) for floor planning, Create and validate constraints for implementation, Constraints can be entered using the Tcl Console via the read xdc command or by using the Timing Constraint Window in the GUI, Create and view schematics, Analyze the design hierarchy and utilization, Report clock networks, Generate timing reports using estimated delays, Write checkpoints.
-    Once the design is fully implemented, we can (almost all post synthesis operations can be performed on the implemented design): Querying the database with the get * commands and all helper commands, Entering constraints for later processes and what-if analysis (Constraints can be entered using the Tcl Console, via the read xdc command or by using the Timing Constraint window in the GUI), Creating and viewing schematics, Analyzing the design hierarchy and utilization, Viewing the placement and routing of the design, Reporting clock networks, Generating timing reports, Writing out results (bitstream), Writing out checkpoints.
-    Typical commands: synth_design, synthesizes the design, opt_design performs optimization, power_ opt_design performs power optimizations, place_design places the design, phys_opt_design performs physical optimizations solely for timing closure meaning it only affect paths that are failing timing (best done after place_design but before route_design; can be run right after route_design for small timing corrections), route_design routes the design.
-    Constrains actually applied to a net list or to be more precise to circuit elements found in the netlist.
-    Constraints can be applied as early as right after design elaboration (right before mapping). You have to add the constraints before the synth_design command for the tool to use the constraints after design elaboration. So what is synth_ design is comprised of besides elaboration and mapping?
-    Once constraints are added, they propagate down the design flow thus driving every step/process (syth_design,opt_design,  place_design, phys_opt_design, route_design) there after.
-    To use different constraints at different stage, use reset_timing thus removing all constraints from memory. In the past, people would over constraint the design prior the synthesis to force more aggressive mapping, and would use appropriate constraints prior place and route. This practice is discouraged today.
-    These project mode features are not supported in the non-project mode: No source or results management, No Flow Navigator, No cross-probing.
-    To run a tcl script from inside the vivado, do source <your file>
-    Commands:
+- UG835 - guide for Non-Project mode 
+- Use vivado -mode tcl or vivado -mode batch.
+- Must manually create checkpoints, and create reports.
+- Runs completely in memory and nothing is written to the disk unless the commands are used explicitly to write the reports and results.
+- Has an interactive mode (does he mean if I write an interactive script or the tool has an interactive option that will prompt me thru each stage of the run?)
+- Processes access the underlying database of your design - each process operates on a netlistand will modify the netlist or create a new netlist
+- Different netlists are used throughout the design process: Elaborated netlist, Synthesized netlist, Implemented netlist.
+- Easy interaction to database via Tcl commands: Query database, Enter constraints, Generate reports.
+- Most visualization and report commands can be done on the design in memory between steps including graphical visualization commands using the GUl and all report_* commands
+- Checkpoints: All files are collected together in a single design checkpoint (DCP) file.
+- To access a checkpoint and automatically make it the active design, use open_checkpoint <checkpoint file> (creates in memory object and initializes it with the checkpoint content).
+- Alternatively, do read_checkpoint to load it in the project but not memory; link_checkpoint to open it in memory.
+- Crossprobing (opening rtl code from the device view and viceversa) is unavailable in the non-project mode since the checkpoint scope is limited to the stage the checkpoint is opened for.
+- When encountering the start_gui command and the opened up window, to continue once you are done with the GUI DO NOT JUST CLOSE THE GUI WINDOW (this breaks the tread of control and you will be unable to go back to tcl thread) BUT USE stop_gui COMMAND INSTEAD!!!
+- BUT USE stop_gui COMMAND INSTEAD!!!
+- Once the start_gui command opens up the GUI you can continue building the design in the GUI, but make sure to use the tcl commands in the opened up GUI and not the buttons - using the buttons you are mixing the project mode design flow with non-project which is dangerous. You can even use the gui for design analysis, constraints assignment, netlist modification (logic changes and debug core insertion).
+- Any command executed in the non-project mode, acts on the netlist currently in memory. Opening a checkpoint does exactly that - it loads the netlist version corresponding to that checkpoint (post synth, post map, post place, post route) and other content.
+- Use synth_design -rtl to run the synthesis up to elaborate stage and not full synthesis - produces the netlist of your design implemented with the generic technology (meaning not in Xilinx building blocks like slices, carry logic, individual Flipflops, block ram, distributed ram).
+- Once the design is fully synthesized, we can: Query the database with the get * commands and all helper commands, Set and report properties, Include pin planning and other I/O properties, Create and manage Pblocks (created during floor planning to specify the floor area to lock the part of the design to?) for floor planning, Create and validate constraints for implementation, Constraints can be entered using the Tcl Console via the read xdc command or by using the Timing Constraint Window in the GUI, Create and view schematics, Analyze the design hierarchy and utilization, Report clock networks, Generate timing reports using estimated delays, Write checkpoints.
+- Once the design is fully implemented, we can (almost all post synthesis operations can be performed on the implemented design): Querying the database with the get * commands and all helper commands, Entering constraints for later processes and what-if analysis (Constraints can be entered using the Tcl Console, via the read xdc command or by using the Timing Constraint window in the GUI), Creating and viewing schematics, Analyzing the design hierarchy and utilization, Viewing the placement and routing of the design, Reporting clock networks, Generating timing reports, Writing out results (bitstream), Writing out checkpoints.
+- Typical commands: synth_design, synthesizes the design, opt_design performs optimization, power_ opt_design performs power optimizations, place_design places the design, phys_opt_design performs physical optimizations solely for timing closure meaning it only affect paths that are failing timing (best done after place_design but before route_design; can be run right after route_design for small timing corrections), route_design routes the design.
+- Constrains actually applied to a net list or to be more precise to circuit elements found in the netlist.
+- Constraints can be applied as early as right after design elaboration (right before mapping). You have to add the constraints before the synth_design command for the tool to use the constraints after design elaboration. So what is synth_ design is comprised of besides elaboration and mapping?
+- Once constraints are added, they propagate down the design flow thus driving every step/process (syth_design,opt_design,  place_design, phys_opt_design, route_design) there after.
+- To use different constraints at different stage, use reset_timing thus removing all constraints from memory. In the past, people would over constraint the design prior the synthesis to force more aggressive mapping, and would use appropriate constraints prior place and route. This practice is discouraged today.
+- These project mode features are not supported in the non-project mode: No source or results management, No Flow Navigator, No cross-probing.
+- To run a tcl script from inside the vivado, do source <your file>
+- Commands:
     - synth_design - Synthesize a design using Vivado synthesis and open a design. Note: link design is automatically run when synth_design is run. 
     - opt design - Perform all netlist optimizations by default: sweep, retarget, constant propagation, LUT remapping
     - power_opt_design (optional): Optimize dynamic power using intelligent clock gating (so disables/enables clocks or parts of the design to conserve energy?)
