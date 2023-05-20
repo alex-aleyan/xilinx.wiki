@@ -6,6 +6,7 @@
 
 
 ### Links:
+https://xilinx-wiki.atlassian.net/wiki/spaces/A/overview \
 https://store.digilentinc.com/zedboard-zynq-7000-arm-fpga-soc-development-board/ \
 https://reference.digilentinc.com/reference/programmable-logic/zedboard/start?redirect=1 \
 https://reference.digilentinc.com/reference/programmable-logic/zedboard/reference-manual \
