@@ -32,7 +32,7 @@
     - 400G - 400Gbps
 - Type (TYPE):
     -  BASE - baseband
-- PMD (Physical Medium Dependent; first L):
+- **PMD** (Physical Medium Dependent; first L):
     - C - Twisted Axial Copper
     - T - Twisted Pair
     - K - bacKplane
@@ -41,7 +41,7 @@
     - E - Extra long wavelength.
     - L - Long wavelength
     - S - Short wavelength
-- PCS (Physical Coding Sublayer; second L)
+- **PCS** (Physical Coding Sublayer; second L)
     - X - eXternal source coding (8B/10B).
     - P - Scrambled coding PAM4 (64B/66B).
     - R - Scrambled coding NRZ (64B/66B).
