@@ -53,7 +53,7 @@
 - SFP (5G-BASE-T), 
 - SFP+ (10 Gbs)
 - SFP28 (25.78 Gbs)
-- DSFP28
+- DSFP28 (50 Gbs or 2x25Gbs)
 - SFP-DD (100 Gbs)
 - QSFP (4 Gbs)
 - QSFP+ (40 Gbs)
