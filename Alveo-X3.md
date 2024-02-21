@@ -19,7 +19,7 @@
 
 ### nTYPE-LLm
 - 10GBASE-FX2
-- <data-rate>TYPE-<PMD><PCS><laneN>
+- ‘’’<data-rate>TYPE-<PMD><PCS><laneN>’’’
 - Data Rate (n):
     - 10 - 10Mbps
     - 100 - 100Mbps
