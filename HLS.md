@@ -1,5 +1,7 @@
 ```
-cd dsp-hls-2023.2-rev1-lab_files/training/hls_command_line/lab/dct/
+    # Change dir to the "hls_command_line/lab/dct"
+    cd dsp-hls-2023.2-rev1-lab_files/training/hls_command_line/lab/dct/
+
     # Set up the config file:
     vim hls_config.cfg 
     
