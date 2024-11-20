@@ -38,50 +38,53 @@
 			- C++ class: hls::task
 			- Feedback Design (Cyclical path between Tasks - bursts?), Dynamic Multi-rate Models.
 			- Example:
-				void f1(){}
-				void f2(){}
-				void f3(){}
-				void dut(int *in, int *out, int n){
-					hls_thread_local hls::stream<int> s0, s1, s2, s3, s4;
-					// order of KPN tasks does NOT matter
-					hls_thread_local hls::task task1(f1, s0, s1, s3); // data-driven
-					hls_thread_local hls::task task1(f2, s1, s2);     // data-driven
-					hls_thread_local hls::task task1(f3, s2, s3, s4); // data-driven 
-				}
-				
+                ```
+                void f1(){}
+                void f2(){}
+                void f3(){}
+                void dut(int *in, int *out, int n){
+                    hls_thread_local hls::stream<int> s0, s1, s2, s3, s4;
+                    // order of KPN tasks does NOT matter
+                    hls_thread_local hls::task task1(f1, s0, s1, s3); // data-driven
+                    hls_thread_local hls::task task1(f2, s1, s2);     // data-driven
+                    hls_thread_local hls::task task1(f3, s2, s3, s4); // data-driven 
+                }
+                ```
 		- Control-driven Model (TLP-C; a.k.a. Dataflow Optimization)
 			- Data is interdependent - different data arriving for different TCP connection and should not be mixed between the TCP clients.
 			- Turns a series of sequential function into a pipelined architecture.
 			- data arrives in parallel in bursts and the parallel bursts are related and not to be mixed. Think of TCP control messages in parallel with their data; data from one control messages shall not me confused for the data for another control message.
 			- Example:
-				void diamond(data_t vecIn[N], data_t vecOut[N] )
-				{
-					hls::stream<int,N> c0,c1,c2,c3,c4,c5;
-					#pragma HLS DATAFLOW
-					Load(vecIn, c0);
-					Compute_A(c0,c1,c2);
-					Compute_B(c1,c3);
-					Compute_C(c2,c4);
-					Compute_D(c3,c4,c5);
-					Store(c5,vecOut);
-				}
-				
+                ```
+                void diamond(data_t vecIn[N], data_t vecOut[N] )
+                {
+                    hls::stream<int,N> c0,c1,c2,c3,c4,c5;
+                    #pragma HLS DATAFLOW
+                    Load(vecIn, c0);
+                    Compute_A(c0,c1,c2);
+                    Compute_B(c1,c3);
+                    Compute_C(c2,c4);
+                    Compute_D(c3,c4,c5);
+                    Store(c5,vecOut);
+                }
+                ```
 		- Mixing Data-driven and Control Drive:
-			void f1(){}
-			void f2(){}
-			void f3(){}
-			void dut(int *in, int *out, int n){
-			#pragma HLS dataflow
-				read_in(in, n, s0);
-				// s3 is feedback, wound not easily work in csim
-				hls_thread_local hls::stream<int> s0, s1, s2, s3, s4;
-				// order of KPN tasks does NOT matter
-				hls_thread_local hls::task task1(f1, s0, s1, s3); // data-driven
-				hls_thread_local hls::task task1(f2, s1, s2);     // data-driven
-				hls_thread_local hls::task task1(f3, s2, s3, s4); // data-driven 
-				write_out(s4, out, n);
-			}
-			
+            ```
+            void f1(){}
+            void f2(){}
+            void f3(){}
+            void dut(int *in, int *out, int n){
+            #pragma HLS dataflow
+                read_in(in, n, s0);
+                // s3 is feedback, wound not easily work in csim
+                hls_thread_local hls::stream<int> s0, s1, s2, s3, s4;
+                // order of KPN tasks does NOT matter
+                hls_thread_local hls::task task1(f1, s0, s1, s3); // data-driven
+                hls_thread_local hls::task task1(f2, s1, s2);     // data-driven
+                hls_thread_local hls::task task1(f3, s2, s3, s4); // data-driven 
+                write_out(s4, out, n);
+            }
+            ```
 	- HLS Directives - Pragmas:
 		- Default (# of cycles = # of loops x clock cycle per iteration; TRAIN) - loops are rolled.
 		- UNROLL (1 clock cycle; STACK) - unrolls or partially unrolls FOR loops
