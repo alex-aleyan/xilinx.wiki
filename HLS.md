@@ -1,41 +1,41 @@
 - Academy - High-Level Synthesis with the Vitis Unified IDE
 	- Labs
-		- 2 GUI skip Step 4 to Step 5, finish and come back to Step 4.
+		- Lab 2 GUI: skip Step 4 to Step 5, finish and come back to Step 4.
 	- Explore another flavor of this tool not covered in this HLS training - Vitis Unified IDE 
-		- Vitis Kernel Flow (HLS is Vivado IP Flow) for AI Engine graph applications in Heterogeneous Compute Systems
-		- UG1394 Vitis Kernel Flow.
-		- UG1393 Vitis unified Software Platfor Documentation: Application Acceleration Development.
-		- Academy - Accelerating Applications with the Vitis Unified Software Environment
-		- Academy - Embedded Heterogeneous Design
-		- Academy - Designing with Versal AI Engine: Architecture and Design Flow - 1
-		- Academy - Designing with Versal AI Engine: Graph Programming with AI Engine Kernels - 2
-		- Academy - Designing with Versal AI Engine: Kernel Programming and Optimization - 3
-		- Academy - Designing with Versal AI Engine: DSP Applications
-	- constructs such as dynamic memory allocation, file I/O, and recursive type are not supported.
-	- HLS directives allows to exploration in very short time.
-	- The generated RTL can be used in Vivado IP Integrator, Vitis Model Compoers, Vitis Development Environment.
-	- Use selfchecking C Testbench (return 0 if pass, NON-ZERO if fail).
-	- C Simulation vs C Simulation with Vitis HLS Code Analyzer.
+		- **Vitis Kernel Flow** (**HLS** is **Vivado IP Flow**) for AI Engine graph applications in Heterogeneous Compute Systems
+		- **UG1394** Vitis Kernel Flow.
+		- **UG1393** Vitis Unified Software Platform Documentation: Application Acceleration Development.
+		- **Academy - Accelerating Applications with the Vitis Unified Software Environment**
+		- **Academy - Embedded Heterogeneous Design**
+		- **Academy - Designing with Versal AI Engine: Architecture and Design Flow - 1**
+		- **Academy - Designing with Versal AI Engine: Graph Programming with AI Engine Kernels - 2**
+		- **Academy - Designing with Versal AI Engine: Kernel Programming and Optimization - 3**
+		- **Academy - Designing with Versal AI Engine: DSP Applications**
+	- constructs such as dynamic memory allocation, file I/O, and recursive type **are not supported**.
+	- HLS **directives** allows to exploration in very short time.
+	- The generated RTL can be used in **Vivado IP Integrator**, **Vitis Model Composers**, **Vitis Development Environment**.
+	- Use selfchecking C Testbench (```return 0``` if pass, **NON-ZERO** if fail).
+	- **C Simulation** vs **C Simulation with Vitis HLS Code Analyzer**.
 	- HLS Viewers terminology:
-		- Scheduling and Binding:
+		- **Scheduling and Binding**:
 			- Scheduling - schedules operations w.r. to clock cycles. Pipelines your C code.
 			- Binding (mapping) - determines which HW resource implements each scheduled operation.
-		- Control Logic Extraction - turns loops into FSM driven RTL.
+		- **Control Logic Extraction** - turns loops into FSM driven RTL.
 	- Viewers:
-		- Analyzing Synthesis results:
-			- Schedule Viewer: RTL Operations/control and the clock cycle it takes to execute;
-			- Function Call Graph Viewer: throughput (latency, initialization) and bottleneck. Finds potential stalls and deadlock.
-			- Dataflow Viewer: channel depth impact. Great performance debugging for deadlocks, stalls. Must apply DATAFLOW pragma/directive for this viewer to be populated with the results.
-		- Analyzing C/RTL Cosimulation:
-			- Timeline Trace Viewer: shows the run time profile of the functions. This is like a bird's eye view of your RTL simulation but applied to C functions telling you how the data is schedules through and moves through your design with respect to clock cycles.
+		- Analyzing **Synthesis** results:
+			- **Schedule Viewer**: RTL Operations/control and the clock cycle it takes to execute;
+			- **Function Call Graph Viewer**: throughput (latency, initialization) and bottleneck. Finds potential stalls and deadlock.
+			- **Dataflow Viewer**: channel depth impact. Great performance debugging for deadlocks, stalls. Must apply DATAFLOW pragma/directive for this viewer to be populated with the results.
+		- Analyzing **C/RTL Cosimulation**:
+			- **Timeline Trace Viewer**: shows the run time profile of the functions. This is like a bird's eye view of your RTL simulation but applied to C functions telling you how the data is schedules through and moves through your design with respect to clock cycles.
 	- Abstract-level Parallelism (task-channel, dataflow optimization) vs Instruction-level Parallelism.
-	- TLP(Task-Level parallelism): Data-driven Model vs Control-driven Model
-		- Data-driven Model (TLP-D)
-			- Data is NO interdependent - A bunch of combinatorial logic that can be pipelined via registers (must not involving any control feedback like sink's READY signal?)
+	- **TLP**(Task-Level Parallelism): Data-driven Model vs Control-driven Model
+		- **Data-driven** Model (**TLP-D**)
+			- Data is NOT interdependent - A bunch of combinatorial logic that can be pipelined via registers (must not involving any control feedback like sink's READY signal?)
 			- Do not require interaction with the outside hierarchy/memory.
-			- The task behaves like a FIFO meaning one the data is read from the task, the same data cannot be read again (it's not a memory - it's a FIFO).
-			- Specified as hls_thread_local hls::stream<int> <vars>;
-			- C++ class: hls::task
+			- The task behaves like a FIFO meaning once the data read from the task, the same data cannot be read again (it's not a memory - it's a FIFO).
+			- Specified as ```hls_thread_local hls::stream<int> <vars>;```
+			- C++ class: ```ls::task```
 			- Feedback Design (Cyclical path between Tasks - bursts?), Dynamic Multi-rate Models.
 			- Example:
                 ```
@@ -50,10 +50,12 @@
                     hls_thread_local hls::task task1(f3, s2, s3, s4); // data-driven 
                 }
                 ```
-		- Control-driven Model (TLP-C; a.k.a. Dataflow Optimization)
-			- Data is interdependent - different data arriving for different TCP connection and should not be mixed between the TCP clients.
+		- **Control-driven** Model (**TLP-C**; a.k.a. Dataflow Optimization)
+			- Data is interdependent:
+				- different data arriving for different TCP connection and should not be mixed between the TCP clients.
+				- data arrives in parallel in bursts and the parallel bursts are related and not to be mixed. Think of TCP control messages in parallel with their data; data from one control messages shall not me confused for the data for another control message.
+				- Think of TDM (Time Division Multiplexing). You canNOT switch packet places.
 			- Turns a series of sequential function into a pipelined architecture.
-			- data arrives in parallel in bursts and the parallel bursts are related and not to be mixed. Think of TCP control messages in parallel with their data; data from one control messages shall not me confused for the data for another control message.
 			- Example:
                 ```
                 void diamond(data_t vecIn[N], data_t vecOut[N] )
