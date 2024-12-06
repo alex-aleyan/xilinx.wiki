@@ -4,21 +4,21 @@
 
 ### Resets
 - System reset is required in order to put the logic into a known state.
+- Most **Resets** are **active low** since the CMOS transistors can easier **sink the current** than to **source the current**.
+- Most FPGAs provide elements with both **Synch Resets** (preferred) and **Async Resets**. Always check the device documentation for details.
+- The Reset level (active high vs active low) is vendor specific to avoid utilizing extra logic from data path. Always check the device documentation for details.
+- Try to minimize usage of control signals (**Set**, **Reset**, **Clear**) as much as possible.
+- Minimum **Recover Time** (**RT**; a.k.a. **Reset Recovery Time**) is the **time between the de-assertion of the reset and the next triggering edge of the clock**.
+- Violation of **RT** may leave a circuit in **metastable state** (the data did not have enough time to "settle"). Utilize double flops to drive the Async Reset on a flip flop (insert the double flop between the source of the reset signal and the Async Pin on the flop thus synchronizing it before it reaches the flop - see figure at 36:00 of Lecture 11).
 - Tools are tuned for synchronous logic/resets.
 - Asynchronous logic **used to be** popular due to lower power consumption (fewer voltage switching yields less power consumption; typically clock consumes 50% of the power on a chip).
     - **Async logic** utilizes hand shaking which essentially consumes almost as much power as clocks.
     - **Async logic** is utilized seldomly but maybe implemented due to protocol requirements, to meet speed requirements, or solve special problems like implementing a frequency divider if low-skew buffer in unavailable. 
     - **Async Reset** - a reset independent of the clock.
+    - The advantage of **Async Resets** is that **datapath** is guaranteed to be clean (no extra logic is utilized to implement an **Async Reset**; this comes straight from **Cummings papers** by the way).
 - **Sync Reset** - a reset is considered synchronous if assertion and desertion are both synchronous with the clock.
-- Most **Resets** are **active low** since the CMOS transistors can easier **sink the current** than to **source the current**.
-- Most FPGAs provide elements with both **Synch Resets** (preferred) and **Async Resets**. Always check the device documentation for details.
-- The Reset level (active high vs active low) is vendor specific to avoid utilizing extra logic from data path. Always check the device documentation for details.
-- Try to minimize usage of control signals (**Set**, **Reset**, **Clear**) as much as possible.
-- The advantage of **Async Resets** is that **datapath** is guaranteed to be clean (no extra logic is utilized to implement an **Async Reset**; this comes straight from **Cummings papers** by the way).
-- Minimum **Recover Time** (**RT**; a.k.a. **Reset Recovery Time**) is the **time between the de-assertion of the reset and the next triggering edge of the clock**.
-- Violation of **RT** may leave a circuit in **metastable state** (the data did not have enough time to "settle"). Utilize double flops to drive the Async Reset on a flip flop (insert the double flop between the source of the reset signal and the Async Pin on the flop thus synchronizing it before it reaches the flop - see figure at 36:00 of Lecture 11).
-- **Synchronous Resets** are automatically timed and **don't require special timing constraints**.
-- **Synchronous Resets** don't require switches/settings to analyze timing.
+    - **Synchronous Resets** are automatically timed and **don't require special timing constraints**.
+    - **Synchronous Resets** don't require switches/settings to analyze timing.
 - Some FPGA components (**BRAM**'s output registers) utilize **Synchronous Resets** only - thus using **Async Resets** in you code will prevent the tool from utilizing the **BRAM** thus worsening the **place&route effort**.
 - Instead of using **Async Reset**, it has become a common technique to make at least the **de-assertion** of the Reset **synchronous to the clock** thus assuring that the reset is captured and maximum **Reset Recovery Time** is achieved:
     ```
