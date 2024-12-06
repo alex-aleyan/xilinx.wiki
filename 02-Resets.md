@@ -1,5 +1,6 @@
 ### Sources: 
 - https://github.com/alex-aleyan/xilinx/wiki/Sources
+- https://stitt-hub.com/crafting-clean-reset-logic/
 
 ### Resets
 - System reset is required in order to put the logic into a known state.
