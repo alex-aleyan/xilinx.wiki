@@ -1,5 +1,6 @@
 ### YouTube Channels and Videos:
 - [Greg Stitt](https://www.youtube.com/channel/UCxWas99LHAJj5Q_lky7D8eg)
+- [Greg Stitt's HUB](https://stitt-hub.com/)
 - [Nandland](https://www.youtube.com/c/Nandland)
 - [XilinxInc](https://www.youtube.com/user/XilinxInc)
     - [xilix.com/video](https://www.xilinx.com/video.html)
