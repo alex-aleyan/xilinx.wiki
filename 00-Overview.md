@@ -101,9 +101,9 @@ Get Xilinx Document Navigator
     - GTR (6Gb) GTX (12.5Gb), GTH (16.3Gb), GTZ (28Gb), GTY (32Gb), GTM (58Gb-112Gb)
         - GTYE5
         
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/URAM/gtye5_00.jpeg" width="600">
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/URAM/gtye5_01.png" width="600">
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/URAM/gtye5_02.png" width="600">
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_00.jpeg" width="600">
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_01.png" width="600">
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_02.png" width="600">
         
 - Supported Protocols:
     - PCIe: 
