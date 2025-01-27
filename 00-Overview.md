@@ -86,6 +86,9 @@ Get Xilinx Document Navigator
         - Standard data output cascade
         - Pipelined data output cascade.
     - **URAM** (**UG573**):
+        
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/URAM/BRAMvsURAM.png" width="600">
+        
         - 4Kbx72 (4K deep by 72 wide).
         - Each URAM block is 288Kb.
         - 16 UltraRAM blocks per clock region per column.
