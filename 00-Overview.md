@@ -77,6 +77,9 @@ Get Xilinx Document Navigator
             - dual-port 32 x (1 to 8)-bit RAM.
             - simple dual-port 32 x (1 to 14)-bit RAM.
     - **BRAM** (**UG573**):
+        
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/BRAM/bram_configurations.png" width="600">
+        
         - 32Kx1, 16Kx2, 8Kx4, 4Kx9, 2Kx18, 1Kx36, 512x72 (Simple Dual Port only).
         - Each BRAM block is 36Kb/18Kb+18Kb (Memory/Memory+FIFO|Memory)
         - Depth cascading up to 12 BRAMs blocks (per clock region).
