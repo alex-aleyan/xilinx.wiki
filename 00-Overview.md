@@ -78,7 +78,7 @@ Get Xilinx Document Navigator
             - simple dual-port 32 x (1 to 14)-bit RAM.
     - **BRAM** (**UG573**):
         
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/BRAM/bram_configurations.png" width="400">
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/BRAM/bram_configurations.png" width="500">
         
         - 32Kx1, 16Kx2, 8Kx4, 4Kx9, 2Kx18, 1Kx36, 512x72 (Simple Dual Port only).
         - Each BRAM block is 36Kb/18Kb+18Kb (Memory/Memory+FIFO|Memory)
@@ -87,7 +87,7 @@ Get Xilinx Document Navigator
         - Pipelined data output cascade.
     - **URAM** (**UG573**):
         
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/URAM/BRAMvsURAM.png" width="400">
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/URAM/BRAMvsURAM.png" width="500">
         
         - 4Kbx72 (4K deep by 72 wide).
         - Each URAM block is 288Kb.
@@ -101,9 +101,9 @@ Get Xilinx Document Navigator
     - GTR (6Gb) GTX (12.5Gb), GTH (16.3Gb), GTZ (28Gb), GTY (32Gb), GTM (58Gb-112Gb)
         - GTYE5
         
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_00.jpeg" width="400">
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_01.jpeg" width="400">
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_02.png"  width="400">
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_00.jpeg" width="500">
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_01.jpeg" width="500">
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_02.png"  width="500">
         
 - Supported Protocols:
     - PCIe: 
