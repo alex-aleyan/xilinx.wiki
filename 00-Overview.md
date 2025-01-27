@@ -60,8 +60,8 @@ Get Xilinx Document Navigator
 
 ### FPGA Review
 
-- DRAM (**64b**), BRAM (**36Kb**), URAM (**288Kb**), HBM (**High Bandwidth Memory**).
-    - **DRAM** (**UG574**)
+- Memory: DRAM (**64b**), BRAM (**36Kb**), URAM (**288Kb**), HBM (**High Bandwidth Memory**).
+    - **DRAM** (**UG574**):
         - SLICEM CLB
         - **64-bit** DRAM (1 LUT) or **32-bit** shift register.
         - Up to **512 bits** per **SLICEM/CLB** (**8 LUT**s per **CLB**)
@@ -76,15 +76,13 @@ Get Xilinx Document Navigator
             - single-port 32 x (1 to 16)-bit RAM.
             - dual-port 32 x (1 to 8)-bit RAM.
             - simple dual-port 32 x (1 to 14)-bit RAM.
-    - **BRAM** (**UG573**)
-        -  
+    - **BRAM** (**UG573**):
         - 32Kx1, 16Kx2, 8Kx4, 4Kx9, 2Kx18, 1Kx36, 512x72 (Simple Dual Port only).
         - Each BRAM block is 36Kb/18Kb+18Kb (Memory/Memory+FIFO|Memory)
         - Depth cascading up to 12 BRAMs blocks (per clock region).
         - Standard data output cascade
         - Pipelined data output cascade.
-    - **URAM** (**UG573**)
-        -  
+    - **URAM** (**UG573**):
         - 4Kbx72 (4K deep by 72 wide).
         - Each URAM block is 288Kb.
         - 16 UltraRAM blocks per clock region per column.
