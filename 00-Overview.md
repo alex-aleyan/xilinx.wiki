@@ -99,7 +99,12 @@ Get Xilinx Document Navigator
 - GbT:
     - OTN and OTN mapping, FlexE (Flex Ethernet) Interface, 
     - GTR (6Gb) GTX (12.5Gb), GTH (16.3Gb), GTZ (28Gb), GTY (32Gb), GTM (58Gb-112Gb)
-        - GTYE5  
+        - GTYE5
+        
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/URAM/gtye5_00.jpeg" width="600">
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/URAM/gtye5_01.png" width="600">
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/URAM/gtye5_02.png" width="600">
+        
 - Supported Protocols:
     - PCIe: 
         - Gen1 (2.5, 8b/10b), Gen2 (5, 8b/10b), Gen3 (8, 128b/130b).
