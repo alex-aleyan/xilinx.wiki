@@ -175,6 +175,11 @@ Get Xilinx Document Navigator
                     - Two North QPPLs: GTNORTHREFCLK0, GTNORTHREFCLK1
                     - Two south QPLLs:  GTSOUTHREFCLK0, GTSOUTHREFCLK1
         - GTYE5_QUAD:
+            
+            <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_00.jpeg" width="500">
+            <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_01.jpeg" width="500">
+            <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_02.png"  width="500">
+            
             - Clock sources/pins:
                 - Dedicated Clock Pins/Buffers: 
                     - *_GTREFCLK0 (IBUFDS_GTE5, OBUFDS_GTE5).
