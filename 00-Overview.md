@@ -103,7 +103,7 @@ Get Xilinx Document Navigator
         
         <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_00.jpeg" width="600">
         <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_01.jpeg" width="600">
-        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_02.jpeg" width="600">
+        <img src="https://github.com/alex-aleyan/xilinx/blob/master/figures/GTYE5/gtye5_02.png" width="600">
         
 - Supported Protocols:
     - PCIe: 
