@@ -4,6 +4,8 @@
 ### Source:  
 - See the code in appendix of the source!
 - Cummings (sunburst)
+  - [Clock Domain Crossing (CDC) Design & Verification
+Techniques Using SystemVerilog](https://github.com/alex-aleyan/fpga/blob/master/text_books/CummingsSNUG2008Boston_CDC-%20Clock%20Domain%20Crossing%20Design%20and%20Verification%20Techniques%20Using%20SystemVerilog.pdf)
 - BLT video on YouTube.
 - Xilinx:
   - [PG382](https://docs.amd.com/r/en-US/pg382-xpm-cdc-generator).
