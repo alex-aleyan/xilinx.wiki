@@ -1,7 +1,7 @@
 # STOPPED AT 5.6.1 MCP Formulation using a synchronized enable pusle 
 # https://wavedrom.com/editor.html
 
-### Source: 
+### Source:  
 - [See 01-Sources: clock-domain-crossings](https://github.com/alex-aleyan/xilinx/wiki/01-Sources#clock-domain-crossings)
 - See the code in appendix of the source!
 ### Overview:
