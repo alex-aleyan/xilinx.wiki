@@ -2,7 +2,6 @@
 # https://wavedrom.com/editor.html
 
 ### Source:  
-- [See 01-Sources: clock-domain-crossings](https://github.com/alex-aleyan/xilinx/wiki/01-Sources#clock-domain-crossings)
 - See the code in appendix of the source!
 - Cummings (sunburst)
 - BLT video on YouTube.
