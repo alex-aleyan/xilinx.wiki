@@ -4,6 +4,7 @@
 ### Source:  
 - [See 01-Sources: clock-domain-crossings](https://github.com/alex-aleyan/xilinx/wiki/01-Sources#clock-domain-crossings)
 - See the code in appendix of the source!
+- [ug949](https://docs.amd.com/r/2021.1-English/ug949-vivado-design-methodology/Clock-Domain-Crossing)
 ### Overview:
 - Multi-bit CDC techniques:
 - Multi-bit signal consolidation
