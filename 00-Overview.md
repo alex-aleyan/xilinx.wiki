@@ -209,9 +209,6 @@ Get Xilinx Document Navigator
         - Greg Stitt, Lukas Vik
         - Xilinx: [PG382](https://docs.amd.com/r/en-US/pg382-xpm-cdc-generator).
         - https://www.linkedin.com/posts/mahmoud-magdi-a8671a183_github-mahmouodmagdiclock-domain-crossing-synchronizers-activity-7168671385655861248-SVch?utm_source=share&utm_medium=member_ios
-        - 
-    - Clock Domains: 
-        - Related clock a 10 MHz clock and it’s derived 5 MHz clocks are a single clock domain???
     - Clocks are synchronous when both their frequency and phase relationship to each other is known.
         - Frequency difference is known.
         - Phase is not out of alignment.
@@ -228,9 +225,9 @@ Get Xilinx Document Navigator
             - Default hard FIFO Summary.
     - Constraints
         - ASYN_REG property.
-        - set_clock_groups (be careful and avoid).
-        - set_false_path: specifies CDC path in a point-to-point.
-        - set_max_delay -datapath_only: tells the tool to place the cells at a distance specified in time. 
+        - ```set_clock_groups``` (be careful and avoid).
+        - ```set_false_path```: specifies CDC path in a point-to-point.
+        - ```set_max_delay -datapath_only```: tells the tool to place the cells at a distance specified in time. 
         - TIMING-24: thrown when tool determines that the set_max_delay constraint has been overridden by set_clock_groups or set_false_path constraint.
     - XPM CDC IP (PG382):
         - Single-bit Array Synchronizer.
