@@ -6,8 +6,6 @@
 - Cummings (sunburst)
   - [Clock Domain Crossing (CDC) Design & Verification
 Techniques Using SystemVerilog](https://github.com/alex-aleyan/fpga/blob/master/text_books/CummingsSNUG2008Boston_CDC-%20Clock%20Domain%20Crossing%20Design%20and%20Verification%20Techniques%20Using%20SystemVerilog.pdf)
-  - [Synchronous Resets? Asynchronous Resets? I am so confused! How will I ever know which to use?](https://github.com/alex-aleyan/fpga/blob/master/text_books/CummingsSNUG2002SJ_Resets-Synchronous%20Resets-Asynchronous%20Resets-Iam%20so%20confused-How%20will%20I%20ever%20know%20which%20to%20use.pdf)
-  - [Asynchronous & Synchronous Reset Design Techniques - Part Deux](https://github.com/alex-aleyan/fpga/blob/master/text_books/CummingsSNUG2003Boston_Resets.pdf)
 - BLT video on YouTube.
 - Xilinx:
   - [PG382](https://docs.amd.com/r/en-US/pg382-xpm-cdc-generator).
