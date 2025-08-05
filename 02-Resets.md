@@ -1,7 +1,8 @@
 ### Sources: 
 - https://github.com/alex-aleyan/xilinx/wiki/Sources
 - https://stitt-hub.com/crafting-clean-reset-logic/
-
+- [Cummings: Synchronous Resets? Asynchronous Resets? I am so confused! How will I ever know which to use?](https://github.com/alex-aleyan/fpga/blob/master/text_books/CummingsSNUG2002SJ_Resets-Synchronous%20Resets-Asynchronous%20Resets-Iam%20so%20confused-How%20will%20I%20ever%20know%20which%20to%20use.pdf)
+- [Cummings: Asynchronous & Synchronous Reset Design Techniques - Part Deux](https://github.com/alex-aleyan/fpga/blob/master/text_books/CummingsSNUG2003Boston_Resets.pdf)
 ### Resets
 - System reset is required in order to put the logic into a known state.
 - Most **Resets** are **active low** since the CMOS transistors can easier **sink the current** than to **source the current**.
