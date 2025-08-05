@@ -207,7 +207,7 @@ Get Xilinx Document Navigator
         - Cummings (sunburst)
         - BLT video on YouTube. 
         - Greg Stitt, Lukas Vik
-        - Xilinx: PG382.
+        - Xilinx: [PG382](https://docs.amd.com/r/en-US/pg382-xpm-cdc-generator).
         - https://www.linkedin.com/posts/mahmoud-magdi-a8671a183_github-mahmouodmagdiclock-domain-crossing-synchronizers-activity-7168671385655861248-SVch?utm_source=share&utm_medium=member_ios
         - 
     - Clock Domains: 
