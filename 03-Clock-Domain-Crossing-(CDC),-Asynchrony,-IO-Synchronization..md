@@ -4,7 +4,13 @@
 ### Source:  
 - [See 01-Sources: clock-domain-crossings](https://github.com/alex-aleyan/xilinx/wiki/01-Sources#clock-domain-crossings)
 - See the code in appendix of the source!
-- [ug949](https://docs.amd.com/r/2021.1-English/ug949-vivado-design-methodology/Clock-Domain-Crossing)
+- Cummings (sunburst)
+- BLT video on YouTube.
+- Xilinx:
+  - [PG382](https://docs.amd.com/r/en-US/pg382-xpm-cdc-generator).
+  - [ug949](https://docs.amd.com/r/2021.1-English/ug949-vivado-design-methodology/Clock-Domain-Crossing)
+- LinkedIn:
+  - Greg Stitt, Lukas Vik, [Mahmoud Magdi](https://www.linkedin.com/posts/mahmoud-magdi-a8671a183_github-mahmouodmagdiclock-domain-crossing-synchronizers-activity-7168671385655861248-SVch?utm_source=share&utm_medium=member_ios)
 ### Overview:
 - Multi-bit CDC techniques:
 - Multi-bit signal consolidation
