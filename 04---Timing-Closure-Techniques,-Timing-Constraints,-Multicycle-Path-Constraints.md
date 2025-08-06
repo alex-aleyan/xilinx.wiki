@@ -6,6 +6,7 @@
         - https://www.youtube.com/watch?v=zqGI7Vmrwr8
         - [UG903 - Vivado: Using Constraints](https://docs.amd.com/r/en-US/ug903-vivado-using-constraints)
         - [UG906 - Vivado Design Analysis and Closure Techniques](https://docs.amd.com/r/en-US/ug906-vivado-design-analysis)
+        - [UG938 - Vivado Design Analysis and Closure Tutorial](https://docs.amd.com/r/en-US/ug938-vivado-design-analysis-closure-tutorial)
     - https://support.xilinx.com/s/article/44651?language=en_US
     - [UG903 Vivado Design Suite User Guide: Using Constraints](http://www.xilinx.com/support/documentation/sw_manuals/xilinx2014_4/ug903-vivado-using-constraints.pdf)
     - [ASIC - fixing setup/hold violation](https://www.youtube.com/watch?v=sV-Xl-Om_1s)
