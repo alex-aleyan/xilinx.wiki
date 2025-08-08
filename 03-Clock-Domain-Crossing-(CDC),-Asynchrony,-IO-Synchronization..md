@@ -10,6 +10,7 @@ Techniques Using SystemVerilog](https://github.com/alex-aleyan/fpga/blob/master/
 - Xilinx:
   - [PG382](https://docs.amd.com/r/en-US/pg382-xpm-cdc-generator).
   - [UG949: Design Creation with RTL - Clock-Domain-Crossing](https://docs.amd.com/r/en-US/ug949-vivado-design-methodology/Clock-Domain-Crossing)
+  - [UG974: XPM CDC Components](https://docs.amd.com/r/en-US/ug974-vivado-ultrascale-libraries/XPM_CDC_ARRAY_SINGLE)
 - LinkedIn:
   - Greg Stitt, Lukas Vik, [Mahmoud Magdi](https://www.linkedin.com/posts/mahmoud-magdi-a8671a183_github-mahmouodmagdiclock-domain-crossing-synchronizers-activity-7168671385655861248-SVch?utm_source=share&utm_medium=member_ios)
 ### Overview:
