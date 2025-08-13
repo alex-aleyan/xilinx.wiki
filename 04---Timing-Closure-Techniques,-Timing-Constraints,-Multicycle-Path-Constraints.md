@@ -44,5 +44,8 @@
   place_design 
   route_design
   ```
-- B
+- Out-of-Context Constraints:
+  ```
+  read_xdc  -mode out_of_context constraints_ooc.xdc
+  ```
 #### Multicycle Path
