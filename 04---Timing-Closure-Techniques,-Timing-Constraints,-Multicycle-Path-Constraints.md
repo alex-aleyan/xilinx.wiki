@@ -49,12 +49,12 @@
 constraints # or stored in a separate constraint file
 #### **Timing Constraints Wizard** (``Tools->Timing->Constraints Wizard``):
 - Clocks
-  - Primary clocks
-  - Generated clocks
-  - Forwarded clocks
-  - External feedback delays
+  - Primary clocks (page 29).
+  - Generated clocks (page 30).
+  - Forwarded clocks (page 31).
+  - External feedback delays (page 33).
 - Input and output ports
-  - Input delays
+  - Input delays (page 34).
     - Synchronous (Describes the nature of the clock-data relationship):
         - **System**: Use this setting when the data is launched and captured by different clock edges that are 1 period or ½ period apart
         - **Source**: Ese this setting when the data is launched and captured by the same clock edge.
@@ -67,8 +67,8 @@ constraints # or stored in a separate constraint file
         - **Single Rise**: Use this setting for cases where only the rising clock edges launch the data outside the FPGA.
         - **Single Fall**: Use this setting for cases where only the falling clock edges launch the data outside the FPGA.
         - **Dual**: Use this setting for cases where both rising and falling clock edges launch the data outside the FPGA
-  - Output delays
-  - Combinatorial delays
+  - Output delays (page 37).
+  - Combinatorial delays (page 40).
 - Clock domain crossing
   - Physically exclusive clock groups
   - Logically exclusive clock groups with no interaction
