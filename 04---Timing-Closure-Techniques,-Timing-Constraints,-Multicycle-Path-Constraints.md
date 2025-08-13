@@ -35,14 +35,14 @@
     - Perform preliminary floor planning to allocate the primitive (DSP and such) appropriate close to the PINS these primitives will be getting the data from.
 #### Non-Project Mode snippets:
 - Reading XDC files (no such thing as Constraint Groups)
-    ``
-    read_verilog  [glob src/*.v] 
-    read_xdc  wave_gen_timing.xdc
-    read_xdc  wave_gen_pins.xdc
-    synth_design  -top wave_gen -part xc7k325tffg900-2
-    opt_design
-    place_design 
-    route_design
-    ``
+  ```
+  read_verilog  [glob src/*.v] 
+  read_xdc  wave_gen_timing.xdc
+  read_xdc  wave_gen_pins.xdc
+  synth_design  -top wave_gen -part xc7k325tffg900-2
+  opt_design
+  place_design 
+  route_design
+  ```
 - B
 #### Multicycle Path
