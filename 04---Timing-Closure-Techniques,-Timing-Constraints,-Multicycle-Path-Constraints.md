@@ -90,4 +90,21 @@ constraints # or stored in a separate constraint file
   place_design 
   route_design
   ```
+- Manually editting constraints:
+    1. Create new constraints using the Vivado Design Suite.
+    1. Run one of the following commands:
+        ```
+        write_xdc  -exclude_physical timing_constraints.xdc
+        write_xdc  -type timing timing_constraints.xdc
+        ```
+    1. Manually edit **timing_constraints.xdc** to move the new constraints higher in the XDC file.
+    1. Save the file.
+    1. Run the following command:
+        ```
+        reset_timing
+        ```
+1. Read the edited timing constraints file by typing:
+```
+read_xdc  timing_constraints.xdc
+```
 #### Multicycle Path
