@@ -62,7 +62,9 @@ constraints # or stored in a separate constraint file
   - Logically exclusive clock groups with no interaction
   - Logically exclusive clock groups with interaction
   - Asynchronous clock domain crossings
-- Constraints summary
+- Constraints summary:
+  - ``check_timing``
+  - ``report_drc``
 #### Non-Project Mode snippets:
 - Reading XDC files (no such thing as Constraint Groups)
   ```
