@@ -55,6 +55,18 @@ constraints # or stored in a separate constraint file
   - External feedback delays
 - Input and output ports
   - Input delays
+    - Synchronous (Describes the nature of the clock-data relationship):
+        - System: Use this setting when the data is launched and captured by different clock edges that are 1 period or ½ period apart
+        - Source: Ese this setting when the data is launched and captured by the same clock edge.
+    - Alignment (Describes the data transition alignment with respect to the active clock edge)
+        - Edge (For System Synchronous):        Use this setting when the clock and data transition at the same time.
+        - Center (For Source Synchronous):      Use this setting when the clock transitions in the middle of the data valid window.
+        - Edge Direct (For Source Synchronous): Use this setting when the clock transitions at the beginning of the data valid window.
+        - Edge MMCM (For Source Synchronous):   Use this setting when the clock transitions at the end of the data valid window.
+    - Data Rate and Edge
+        - Single Rise
+        - Single Fall
+        - Dual
   - Output delays
   - Combinatorial delays
 - Clock domain crossing
