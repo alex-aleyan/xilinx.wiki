@@ -174,8 +174,13 @@ read_xdc  timing_constraints.xdc
   - ``report_cdc``
 - **Report Exceptions** - reports everything that’s being included with your path exceptions - good for catching bad exception constrains that unintentionally excepted more than you intended to due to use of wild cards in your constraints. 
 - **Report Bus Skew** - reports inter bit skew in a bus (better way of handling this situation would be utilizing IO registers; no longer automatically inferred and must be explicitly put in by the designer). Used to evaluate both internal buses and external busses that drive off chip devices.
+  - ``report_bus_skew``
 - **Report Power** - used on a netlist. Use SAIF (Switching Activity Interface File) file from simulation and use it as an input into report power to automate the “set switching activity” part of the pre configuration of this report.
-- **Report QoR Suggestions** - similar to report methodology. Read in the design, evaluates critical paths for too many logic levels as compared to the path requirement. Used prior place and route to catch issues upfront instead of waiting for P&R to finish to only find that these issues prevented the design from meeting the timing.
+  - ``report_power``
+- **Report QoR Suggestions** - similar to report methodology.
+  - ``report_qor_suggestions`` 
+  - Read in the design, evaluates critical paths for too many logic levels as compared to the path requirement. 
+  - Used prior **Place & Route** to catch issues upfront instead of waiting for P&R to finish to only find that these issues prevented the design from meeting the timing.
 - **Timing Summary Report** - provides a complete sign-off report and overview of the timing status. 
     - ```report_timing_summary```
     - Available after synthesis.
