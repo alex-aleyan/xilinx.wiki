@@ -37,8 +37,10 @@
 #### Recommended Constraints Sequence:
 - Timing Assertions Section 
   - Primary clocks
+    - needed for computing the timing slack for setup, hold, recovery, and removal checks that appear in the Recommended Constraints table.
   - Virtual clocks
   - Generated clocks # Clock Groups
+    - created on the output of a sequential cell when it drives the clock pins of other sequential cells either directly or through some interconnect logic.
   - Bus Skew constraints
   - Input and output delay constraints
 - Timing Exceptions Section # False Paths
