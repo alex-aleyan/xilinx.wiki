@@ -5,6 +5,7 @@
     - https://www.youtube.com/watch?v=L7drJ_-M-N8&list=PLrAD71IQv85d0kyUMK0I4xHVZKHQiY-Eq&index=19&t=85s
     - https://www.youtube.com/watch?v=zqGI7Vmrwr8
     - [UG903 - Vivado: Using Constraints](https://docs.amd.com/r/en-US/ug903-vivado-using-constraints)
+    - [UG895 - Working with Constraints](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Working-with-Constraints)
     - [UG906 - Closure Techniques](https://docs.amd.com/r/en-US/ug906-vivado-design-analysis)
     - [UG938 - Closure Tutorial](https://docs.amd.com/r/en-US/ug938-vivado-design-analysis-closure-tutorial)
     - [UG949 - Design Constraints](https://docs.amd.com/r/en-US/ug949-vivado-design-methodology/Design-Constraints)
