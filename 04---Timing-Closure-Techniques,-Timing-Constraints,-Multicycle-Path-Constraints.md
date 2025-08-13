@@ -1,4 +1,5 @@
 ### Resources:
+- [alex-aleyan/xilinx/wiki/Vivado-Design-Methodology](https://github.com/alex-aleyan/xilinx/wiki/Vivado-Design-Methodology:-Synthesis,-Implementation-and-Timing-Closure)
 - Multicycle Path
     - https://www.youtube.com/watch?v=OE_fZakFoZM&list=PLrAD71IQv85d0kyUMK0I4xHVZKHQiY-Eq&index=17&t=321s
 - Xilinx:
