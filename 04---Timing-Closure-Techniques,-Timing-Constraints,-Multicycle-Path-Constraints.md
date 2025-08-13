@@ -47,6 +47,22 @@
 - Physical Constraints Section
   - located anywhere in the file, preferably before or after the timing
 constraints # or stored in a separate constraint file
+#### Timing Constraints Wizard:
+- Clocks
+  - Primary clocks
+  - Generated clocks
+  - Forwarded clocks
+  - External feedback delays
+- Input and output ports
+  - Input delays
+  - Output delays
+  - Combinatorial delays
+- Clock domain crossing
+  - Physically exclusive clock groups
+  - Logically exclusive clock groups with no interaction
+  - Logically exclusive clock groups with interaction
+  - Asynchronous clock domain crossings
+- Constraints summary
 #### Non-Project Mode snippets:
 - Reading XDC files (no such thing as Constraint Groups)
   ```
