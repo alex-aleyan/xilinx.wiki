@@ -102,7 +102,7 @@ constraints # or stored in a separate constraint file
   place_design 
   route_design
   ```
-- Manually editting constraints:
+- Manually editing constraints:
     1. Create new constraints using the Vivado Design Suite.
     1. Run one of the following commands:
         ```
@@ -133,3 +133,65 @@ read_xdc  timing_constraints.xdc
   - **Physically Exclusive Clocks** (Page 42)
     - Two or more clocks MUXed to a single physical path thus only one of many clocks will run on the path per MUX selection.
 #### Multicycle Path
+
+####  VIVADO REPORTS:
+- **Report Timing Summary** - broader view of the timing situation (sign off). Superset of ``check_timing``, but the ``check_timing`` report can be run independently. 
+- ```check_timing``` - checks for missing constraints as:
+  - No clock.
+  - Constant clock meaning clock is tied to constant logic.
+  - Unconstrained endpoints.
+  - Missing input or output delay constraints.
+  - Multiple clocks on the same pin.
+  - Generated clocks.
+  - Combination feedback loops.
+- ```report_timing``` - most specific to a particular cell to cell.
+- **Report Clock Networks** - showed hierarchically from clock pin sourcing buffer thru the MMCM and down.
+- **Report Utilization** - available post synthesis. 
+- **Report DRC** (Design Run Check) 
+- **Report Methodology** (ultra fast design methodology) - looks at the netlist and how the resources are utilized and compares it to the Xilinx recommendations.  
+- **Report Design Analysis** - looks at specific path and reports the timing information of whether it’s safely timed. 
+  - Make sure to select the **congestion** option which helps to analyze the relative congestion across the chip.
+- **Report Clock Interaction** - reports interactions between the clocks, and allows you to constrain the clocks with respect to each other. 
+  - The tool allows the user to click on any of the presented squares and set a constraint (async clock groups, false path, max delay datapath only).
+  - Legend:
+    - **green (timed)**: means it’s timed (it can trace the clocks to a common core like mmcm and able to measure automatically what’s the worst case relationship between the clocks - rise to rise, rise to fall, fall to fall, fall to rise).
+    - **black (no path)**: means there is no data path between the two clock domains. 
+    - **blue (user ignored path)**: means the user already provided the constraint like set_clock_async or set_false_path
+    - **red(timed unsafe)**: bad clock domain crossing 
+      - After the tool ran 1,000 clock edges, it has not found the clocks relationship to be repetitive (think of hunting gearing). 
+      - This can be caused by using multiple clocks from the same MMCM whose frequencies are not integer multiples of each other (non harmonics) - in this case the tool can trace/time both clocks back to a common source (MMCM), but it can’t determine the clock relationship (repetition/alignment) after 1,000 clock cycles.
+    - **cyan(partial false path)**:
+        - **orange(partial false path unsafe)**:
+        - **purple(max delay datapath only)**: 
+- **Report CDC** - looks at you clock domain crossing and grades you work based on the circuitry that the tool recognizes and whether appropriate properties (async_reg) are set which collocates the domain crossing flops in the same slice thus bringing them closer to each other (improves the clock domain crossing). 
+- **Report Exceptions** - reports everything that’s being included with your path exceptions - good for catching bad exception constrains that unintentionally excepted more than you intended to due to use of wild cards in your constraints. 
+- **Report Bus Skew** - reports inter bit skew in a bus (better way of handling this situation would be utilizing IO registers; no longer automatically inferred and must be explicitly put in by the designer). Used to evaluate both internal buses and external busses that drive off chip devices.
+- **Report Power** - used on a netlist. Use SAIF (Switching Activity Interface File) file from simulation and use it as an input into report power to automate the “set switching activity” part of the pre configuration of this report.
+- **Report QoR Suggestions** - similar to report methodology. Read in the design, evaluates critical paths for too many logic levels as compared to the path requirement. Used prior place and route to catch issues upfront instead of waiting for P&R to finish to only find that these issues prevented the design from meeting the timing.
+- **Timing Summary Report** - provides a complete sign-off report and overview of the timing status. 
+    - ```report_timing_summary```
+    - Available after synthesis.
+    - General Information section specifies target device, speed grade of the device, etc.
+    - Timing Setting section provides info about timing engine settings that is used to generate the timing report. 
+    - Design Summary section provides info on whether the design met timing - WNS, TNS, WHS, THS, and failing endpoints.
+    - When failing timing, consider if: Slack: Large or small? Requirement: Reasonable or not, expected value?Source and destination clocks: Same clock or different clocks? Datapath delay: Large or small relative to the requirement? Levels of logic: Large or small? Skew and uncertainty: large or small (one useful trick here is to use PLL instead of MMCM since PLL is smaller and simpler and as the result introduces less clock uncertainty than MMCM; remember the uncertainty is added to the clock and hold analysis, and the uncertainty is subtracted from the clock and setup analysis)?
+    - Useful to run after optimization but prior routing to see what your block delays look like and whether any slack is left to satisfy routing delays to be introduced by place and route stage (let’s say you use 200 MHz clock so the clock period is 5 ns. If your block delay for a given path is greater than 2.5 ns (>50%), we know that it will be harder to route the design. If a block delay is 5ns, no slack is left for routing and we are doomed to fail the timing once routed). 
+    - The timing summary report sections: Intra-Clock paths summarizes Worst slack and total violations of the timing path with the same source and destination clocks. Inter-Clock pathssummarizes Worst slack and total violations of the timing path with different source and destination clocks. Other Path groups Default path groups and user-defined path groups created by the group path command. Unconstrained Paths details paths that do not have timing constraints or timing exception paths
+    - Options:
+        - ```-delay_type```: let’s the tool know what type of the path delay you would like the tool to report; Values: max, min and min max
+        - ```-report unconstrained```: whether report or not the unconstrained paths; Default: Enabled
+        - ```-report_datasheet```: report the data requirements at the package pins; useful when you want to use an iDELAY and you want to know what the tap (???) values are to be set; Default: Disable 
+        - ```-max_paths```: Maximum number of paths to report per clock group or path group; Default: 1
+        - ```-nworst```: Lists up to N worst paths per endpoints; Default:1
+        - ```-slack_lesser_than```: Displays paths with less than this value (specifies the threshold for the slack): Default: 1e+30
+        - ```-significant_digits```: Number of digits to display, Range: 0 to 13
+        - ```-name```: Output results to GUI panel: name; Default: timing_<number>
+        - ```-input_pins```: whether or not to show the input pins on the reported path (the report is more detailed).
+        - ```-unique_pins```: narrow down the report to one path thru a unique set of pins.
+        - ```-file```: tells the tool to write the results into an output file.
+        - ```-quiet```: ignore command errors
+        - ```-verbose```: verbosity level.
+        - ```-interconnect (actual|estimated)```: the estimated can be used to speed up the report but it will be less accurate. 
+        - **Speed Grade**: used for “what if?” case study to see if the faster device resolves your timing issues.
+        - **Multi-corner configurations**: be very careful to mess with this as it configures your worst case and best case PVTs (process, voltage, temperature). You would be restricting how the PVTs are used and affecting the sign off. 
+- Default:
