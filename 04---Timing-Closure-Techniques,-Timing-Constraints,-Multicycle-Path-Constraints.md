@@ -33,7 +33,7 @@
     - make sure to provide the default values for the FF to avoid latches and resultant undetermined behaviour.
 - Floor planning (Device View)
     - Perform preliminary floor planning to allocate the primitive (DSP and such) appropriate close to the PINS these primitives will be getting the data from.
-###
+### [UG903 - Vivado: Using Constraints](https://docs.amd.com/r/en-US/ug903-vivado-using-constraints)
 #### Recommended Constraints Sequence:
 - Timing Assertions Section 
   - Primary clocks
