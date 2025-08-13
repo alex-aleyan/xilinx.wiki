@@ -125,4 +125,5 @@ read_xdc  timing_constraints.xdc
   - **Generated Clock** - created on the output of a sequential cell when the cell drives the clock pins of other sequential cells (directly or through an interconnect). In other words, when the output of a FF drives a clock input of another FF, we have created a **generated clock**, or we can say when bring a signal from data path to a clock rail - the **generated clock** situation is taking place and the **generated clock** constraints are required.
   - Virtual Clock ??? 
   - Forwarded Clock
+  - Physically Exclusive Clocks (Page 42) - Two or more clocks MUXed to a single physical path thus only one of many clocks will run on the path per MUX selection.
 #### Multicycle Path
