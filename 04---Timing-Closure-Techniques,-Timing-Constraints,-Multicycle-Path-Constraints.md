@@ -47,7 +47,7 @@
 - Physical Constraints Section
   - located anywhere in the file, preferably before or after the timing
 constraints # or stored in a separate constraint file
-#### Timing Constraints Wizard:
+#### **Timing Constraints Wizard** (``Tools->Timing->Constraints Wizard``):
 - Clocks
   - Primary clocks
   - Generated clocks
@@ -64,9 +64,9 @@ constraints # or stored in a separate constraint file
         - Edge Direct (For Source Synchronous): Use this setting when the clock transitions at the beginning of the data valid window.
         - Edge MMCM (For Source Synchronous):   Use this setting when the clock transitions at the end of the data valid window.
     - Data Rate and Edge
-        - Single Rise
-        - Single Fall
-        - Dual
+        - Single Rise: Use this setting for cases where only the rising clock edges launch the data outside the FPGA.
+        - Single Fall: Use this setting for cases where only the falling clock edges launch the data outside the FPGA.
+        - Dual: Use this setting for cases where both rising and falling clock edges launch the data outside the FPGA
   - Output delays
   - Combinatorial delays
 - Clock domain crossing
