@@ -136,6 +136,7 @@ read_xdc  timing_constraints.xdc
 
 ####  VIVADO REPORTS:
 - **Report Timing Summary** - broader view of the timing situation (sign off). Superset of ``check_timing``, but the ``check_timing`` report can be run independently. 
+  - ``report_timing_summary``
 - ```check_timing``` - checks for missing constraints as:
   - No clock.
   - Constant clock meaning clock is tied to constant logic.
@@ -146,12 +147,18 @@ read_xdc  timing_constraints.xdc
   - Combination feedback loops.
 - ```report_timing``` - most specific to a particular cell to cell.
 - **Report Clock Networks** - showed hierarchically from clock pin sourcing buffer thru the MMCM and down.
+  - ``report_clock_networks``
 - **Report Utilization** - available post synthesis. 
+  - ``report_utilization``
 - **Report DRC** (Design Run Check) 
-- **Report Methodology** (ultra fast design methodology) - looks at the netlist and how the resources are utilized and compares it to the Xilinx recommendations.  
+  - ``report_drc``
+- **Report Methodology** (ultra fast design methodology) - looks at the netlist and how the resources are utilized and compares it to the Xilinx recommendations.
+  - ``report_methodology``
 - **Report Design Analysis** - looks at specific path and reports the timing information of whether it’s safely timed. 
+  - ``report_design_analysis``
   - Make sure to select the **congestion** option which helps to analyze the relative congestion across the chip.
 - **Report Clock Interaction** - reports interactions between the clocks, and allows you to constrain the clocks with respect to each other. 
+  - ``report_clock_interaction``
   - The tool allows the user to click on any of the presented squares and set a constraint (async clock groups, false path, max delay datapath only).
   - Legend:
     - **green (timed)**: means it’s timed (it can trace the clocks to a common core like mmcm and able to measure automatically what’s the worst case relationship between the clocks - rise to rise, rise to fall, fall to fall, fall to rise).
@@ -163,7 +170,8 @@ read_xdc  timing_constraints.xdc
     - **cyan(partial false path)**:
         - **orange(partial false path unsafe)**:
         - **purple(max delay datapath only)**: 
-- **Report CDC** - looks at you clock domain crossing and grades you work based on the circuitry that the tool recognizes and whether appropriate properties (async_reg) are set which collocates the domain crossing flops in the same slice thus bringing them closer to each other (improves the clock domain crossing). 
+- **Report CDC** - looks at your clock domain crossing and grades your work based on the circuitry that the tool recognizes and whether appropriate properties (async_reg) are set which collocates the domain crossing flops in the same slice thus bringing them closer to each other (improves the clock domain crossing). 
+  - ``report_cdc``
 - **Report Exceptions** - reports everything that’s being included with your path exceptions - good for catching bad exception constrains that unintentionally excepted more than you intended to due to use of wild cards in your constraints. 
 - **Report Bus Skew** - reports inter bit skew in a bus (better way of handling this situation would be utilizing IO registers; no longer automatically inferred and must be explicitly put in by the designer). Used to evaluate both internal buses and external busses that drive off chip devices.
 - **Report Power** - used on a netlist. Use SAIF (Switching Activity Interface File) file from simulation and use it as an input into report power to automate the “set switching activity” part of the pre configuration of this report.
