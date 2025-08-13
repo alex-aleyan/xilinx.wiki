@@ -48,7 +48,7 @@
   ```
   read_xdc  -mode out_of_context constraints_ooc.xdc
   ```
--  In Non-Project Mode, the constraints are read directly between any steps of the flow (NO NEED FOR USED_IN_SYNTHESIS/USED_IN_IMPLEMENTATION properties):
+- In Non-Project Mode, the constraints are read directly between any steps of the flow (NO NEED FOR USED_IN_SYNTHESIS/USED_IN_IMPLEMENTATION properties):
   ```
   read_verilog  [glob src/*.v]
   read_xdc  wave_gen_timing.xdc
