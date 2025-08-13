@@ -33,6 +33,20 @@
     - make sure to provide the default values for the FF to avoid latches and resultant undetermined behaviour.
 - Floor planning (Device View)
     - Perform preliminary floor planning to allocate the primitive (DSP and such) appropriate close to the PINS these primitives will be getting the data from.
+###
+#### Recommended Constraints Sequence:
+- Timing Assertions Section 
+  - Primary clocks
+  - Virtual clocks
+  - Generated clocks # Clock Groups
+  - Bus Skew constraints
+  - Input and output delay constraints
+- Timing Exceptions Section # False Paths
+  - Max Delay / Min Delay # Multicycle Paths
+  - Case Analysis # Disable Timing
+- Physical Constraints Section
+  - located anywhere in the file, preferably before or after the timing
+constraints # or stored in a separate constraint file
 #### Non-Project Mode snippets:
 - Reading XDC files (no such thing as Constraint Groups)
   ```
