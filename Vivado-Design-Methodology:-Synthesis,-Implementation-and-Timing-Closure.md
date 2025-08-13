@@ -1,18 +1,20 @@
-### References:
+### Resources:
 - youtube (search **multicycle, cdc, reports, clock constraints, constraints**):
     - [Messages, Reports and Log Files Overview](https://www.youtube.com/watch?v=Krvd6bOpYG4)
     - [Using the Vivado Timing Constraint Wizard](https://www.youtube.com/watch?v=UmQ0PUEaOuk)
     - [Analyzing Implementation Results - **Reports** + **Device View** + **Schematic**](https://www.youtube.com/watch?v=VwVyNUslYJo)
-    
-### Docs/Links:
 - [Design Analysis and Timing Closure Hub](https://www.xilinx.com/support/documentation-navigation/design-hubs/dh0006-vivado-design-analysis-and-timing-closure-hub.html)
 - [Xilinx Timing Closure Slides](https://www.xilinx.com/publications/prod_mktg/club_vivado/presentation-2015/paris/Xilinx-TimingClosure.pdf)
-- **UG903** - [Using Constraints](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug903-vivado-using-constraints.pdf)
-- **UG906** - [Design Analysis and (Timing) Closure Techniques](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug906-vivado-design-analysis.pdf).
-- **UG945** - [Using Constraints Tutorial](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug945-vivado-using-constraints-tutorial.pdf)
- - **UG949** - [Vivado Design Methodology](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug949-vivado-design-methodology.pdf)
-    - **UG1292** - [Ultrafast Timing Closure Quick Reference](https://www.xilinx.com/content/dam/xilinx/support/documentation/sw_manuals/xilinx2020_1/ug1292-ultrafast-timing-closure-quick-reference.pdf)
-    - **UG903** - [Design Analysis Closure Tutorial](https://www.xilinx.com/content/dam/xilinx/support/documentation/sw_manuals/xilinx2020_1/ug938-vivado-design-analysis-closure-tutorial.pdf)
+  - **UG903** - [Using Constraints](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug903-vivado-using-constraints.pdf)
+  - **UG906** - [Design Analysis and (Timing) Closure Techniques](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug906-vivado-design-analysis.pdf).
+  - **UG945** - [Using Constraints Tutorial](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug945-vivado-using-constraints-tutorial.pdf)
+   - **UG949** - [Vivado Design Methodology](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug949-vivado-design-methodology.pdf)
+     - **UG1292** - [Ultrafast Timing Closure Quick Reference](https://www.xilinx.com/content/dam/xilinx/support/documentation/sw_manuals/xilinx2020_1/ug1292-ultrafast-timing-closure-quick-reference.pdf)
+     - **UG903** - [Design Analysis Closure Tutorial](https://www.xilinx.com/content/dam/xilinx/support/documentation/sw_manuals/xilinx2020_1/ug938-vivado-design-analysis-closure-tutorial.pdf)
+- Vivado Design Suite User Guide: Using Tcl Scripting ([UG894](https://docs.amd.com/access/sources/dita/map?Doc_Version=2025.1%20English&url=ug894-vivado-tcl-scripting)
+- Vivado Design Suite Tcl Command Reference Guide ([UG835](https://docs.amd.com/access/sources/dita/map?Doc_Version=2025.1%20English&url=ug835-vivado-tcl-commands)),
+- Vivado Design Suite User Guide: Design Flows Overview ([UG892](https://docs.amd.com/access/sources/dita/map?Doc_Version=2025.1%20English&url=ug892-vivado-design-flows-overview)). 
+- For a step-by-step tutorial that shows how to use Tcl in the Vivado tools, see the Vivado Design Suite Tutorial: Design Flows Overview ([UG888](https://docs.amd.com/access/sources/dita/map?Doc_Version=2025.1%20English&url=ug888-vivado-design-flows-overview-tutorial)).
 
 ### Notes :
 - **WNS** = **W**orst **N**egative **S**lack ([ref](https://www.xilinx.com/support/answers/51455.html)).
