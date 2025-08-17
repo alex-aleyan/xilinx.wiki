@@ -52,7 +52,7 @@ Generated clocks are associated with a master clock
       - A duty cycle transformation
       - A combination of all the above
   - **Forwarded Clock** (Page 32, 90):
-    - is a subset of generated clocks
+    - is a subset of **Generated Clock**.
   - **Master Clock** - the clock that reaches the clock pin.
     - A **Primary Clock** is the master of a **Generated Clock**.
     - If a generated clock **ClockB** is derived from a previously generated **ClockA**. The **ClockA** is the master clock of the **ClockB**.
