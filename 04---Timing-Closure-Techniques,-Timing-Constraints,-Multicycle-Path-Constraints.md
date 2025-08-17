@@ -62,6 +62,15 @@ Generated clocks are associated with a master clock
   - **Master Clock** - the clock that reaches the clock pin.
     - A **Primary Clock** is the master of a **Generated Clock**.
     - If a generated clock **ClockB** is derived from a previously generated **ClockA**. The **ClockA** is the master clock of the **ClockB**.
+  - **Auto-generated/Auto-derived Clock:**
+    - Created automatically by the Vivado for:
+        - MMCM* / PLL*
+        - BUFG_GT / BUFGCE_DIV
+        - GT*_COMMON / GT*_CHANNEL / IBUFDS_GTE3
+        - BITSLICE_CONTROL / RX*_BITSLICE
+        - ISERDESE3
+        - PHASER* (7 Series only) 
+An auto-generate
 #### Recommended Constraints Sequence:
 - Timing Assertions Section 
   - Primary clocks
