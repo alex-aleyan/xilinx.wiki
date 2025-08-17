@@ -54,7 +54,8 @@ Generated clocks are associated with a master clock
   - **Master Clock** - the clock that reaches the clock pin.
     - A **Primary Clock** is the master of a **Generated Clock**.
     - If a generated clock **ClockB** is derived from a previously generated **ClockA**. The **ClockA** is the master clock of the **ClockB**.
-  - **Forwarded Clock** (Page 32)
+    - **Forwarded Clock** (Page 32, 90):
+      - is a subset of generated clocks
   - **Virtual Clock** 
     - a clock not sourced from any netlist element:
     - used to specify input and output delays of the data path for the purpose of timing analysis only like a test.
