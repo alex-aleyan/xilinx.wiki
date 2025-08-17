@@ -44,6 +44,13 @@
     - Created on the output of a sequential cell when the cell drives the clock pins of other sequential cells (directly or through an interconnect). In other words, when the output of a FF drives a clock input of another FF, we have created a **generated clock**, or we can say when bring a signal from data path to a clock rail - the **generated clock** situation is taking place and the **generated clock** constraints are required.
     - driven inside the design by special cells called **Clock Modifying Blocks** (for example, an **MMCM**), or by some **User Logic** (thus bring a signal from data path to a clock path).
 Generated clocks are associated with a master clock
+    - We generate a clock for:
+      - A simple frequency division
+      - A simple frequency multiplication
+      - A combination of a frequency multiplication and division in order to obtain a non-integral ratio (usually done by MMCM and PLL).
+      - A phase shift or a waveform inversion
+      - A duty cycle transformation
+      - A combination of all the above
   - **Master Clock** - the clock that reaches the clock pin.
     - A **Primary Clock** is the master of a **Generated Clock**.
     - If a generated clock **ClockB** is derived from a previously generated **ClockA**. The **ClockA** is the master clock of the **ClockB**.
