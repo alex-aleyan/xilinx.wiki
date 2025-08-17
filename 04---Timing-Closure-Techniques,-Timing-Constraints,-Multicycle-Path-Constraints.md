@@ -39,6 +39,12 @@
   - **Primary Clock** (Page 29)
     - A **board clock** that enters the design through an **input port** or a **gigabit transceiver output pin** (for example, a **recovered clock** a.k.a. **Derived Clock**).
     - Needed for computing the timing slack for setup, hold, recovery, and removal checks that appear in the Recommended Constraints table.
+  - **Virtual Clock** 
+    - a clock not sourced from any netlist element:
+    - used to specify input and output delays of the data path for the purpose of timing analysis only like a test.
+    - created by using ``create_clock`` command, but without providing the **source object/netlist object** (**port** from which the clock is fed into the design or a **pin** from a net).
+  - **Physically Exclusive Clocks** (Page 42)
+    - Two or more clocks MUXed to a single physical path thus only one of many clocks will run on the path per MUX selection.
   - **Generated Clock** (Page 30)
     - Created using ``create_generated_clock``.
     - Created on the output of a sequential cell when the cell drives the clock pins of other sequential cells (directly or through an interconnect). In other words, when the output of a FF drives a clock input of another FF, we have created a **generated clock**, or we can say when bring a signal from data path to a clock rail - the **generated clock** situation is taking place and the **generated clock** constraints are required.
@@ -56,12 +62,6 @@ Generated clocks are associated with a master clock
   - **Master Clock** - the clock that reaches the clock pin.
     - A **Primary Clock** is the master of a **Generated Clock**.
     - If a generated clock **ClockB** is derived from a previously generated **ClockA**. The **ClockA** is the master clock of the **ClockB**.
-  - **Virtual Clock** 
-    - a clock not sourced from any netlist element:
-    - used to specify input and output delays of the data path for the purpose of timing analysis only like a test.
-    - created by using ``create_clock`` command, but without providing the **source object/netlist object** (**port** from which the clock is fed into the design or a **pin** from a net).
-  - **Physically Exclusive Clocks** (Page 42)
-    - Two or more clocks MUXed to a single physical path thus only one of many clocks will run on the path per MUX selection.
 #### Recommended Constraints Sequence:
 - Timing Assertions Section 
   - Primary clocks
