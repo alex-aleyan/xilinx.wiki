@@ -46,7 +46,7 @@
   - **Virtual Clock** 
     - a clock not sourced from any netlist element:
     - used to specify input and output delays of the data path for the purpose of timing analysis only like a test.
-    - created by using ``create_clock`` command, but without providing the object (port thru which the clock is fed into the design).
+    - created by using ``create_clock`` command, but without providing the **source object** (**port** from which the clock is fed into the design or a **pin** from a net).
   - **Physically Exclusive Clocks** (Page 42)
     - Two or more clocks MUXed to a single physical path thus only one of many clocks will run on the path per MUX selection.
 #### Recommended Constraints Sequence:
