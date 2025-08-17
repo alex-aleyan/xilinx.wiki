@@ -40,6 +40,7 @@
     - A **board clock** that enters the design through an **input port** or a **gigabit transceiver output pin** (for example, a **recovered clock** a.k.a. **Derived Clock**).
     - Needed for computing the timing slack for setup, hold, recovery, and removal checks that appear in the Recommended Constraints table.
   - **Generated Clock** (Page 30)
+    - Created using ``create_generated_clock``.
     - Created on the output of a sequential cell when the cell drives the clock pins of other sequential cells (directly or through an interconnect). In other words, when the output of a FF drives a clock input of another FF, we have created a **generated clock**, or we can say when bring a signal from data path to a clock rail - the **generated clock** situation is taking place and the **generated clock** constraints are required.
     - driven inside the design by special cells called **Clock Modifying Blocks** (for example, an **MMCM**), or by some **User Logic** (thus bring a signal from data path to a clock path).
 Generated clocks are associated with a master clock
