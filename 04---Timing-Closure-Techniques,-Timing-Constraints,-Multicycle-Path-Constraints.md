@@ -37,8 +37,11 @@
 ### [UG903 - Vivado: Using Constraints](https://docs.amd.com/r/en-US/ug903-vivado-using-constraints)
 #### References:
   - [Vivado Design Suite QuickTake Video: Advanced Timing Exceptions - False Path, Min-Max Delay and Set_Case_Analysis](https://www.youtube.com/watch?v=oXMwpbZPDI8).
-  - a
+  - Vivado Design Suite User Guide: Design Analysis and Closure Techniques (UG906)
 #### Tools
+  - Schematic Viewer - to visualize the clock topology, and whether the clocks should not be timed together (clock groups; false path).
+  - Clock Networks Report - same as above.
+  - Clock Interactions Report - to view existing constraints between two clocks and if the clocks share primary clock (known phase, known common period).
 #### Clock types:
   - **Primary Clock** (Page 29)
     - A **board clock** that enters the design through an **input port** or a **gigabit transceiver output pin** (for example, a **recovered clock** a.k.a. **Derived Clock**).
