@@ -44,8 +44,8 @@
   - Vivado Design Suite User Guide: Using the Vivado IDE (**UG893**) - Timing Constraints Wizard.
   - Vivado Design Suite Properties Reference Guide (**UG912**) - CDC and ASYNC_REG property (preserves FF through optimization during synthesis).
   - Vivado Design Suite User Guide: Synthesis (**UG901**) - RTL Attributes (Synthesis Attributes section; ``DONT_TOUCH``, ``USED_IN_SYNTHESIS``, ``USED_IN_IMPLEMENTATION``), Constraints (Running Timing Analysis section).
-  - Vivado Design Suite User Guide: Implementation (UG904) - (Guiding Implementation with Design Constraints section).
-  - Vivado Design Suite User Guide: Synthesis (UG901) - stuff on how Vivado flattens hierarchy...
+  - Vivado Design Suite User Guide: Implementation (**UG904**) - (Guiding Implementation with Design Constraints section).
+  - Vivado Design Suite User Guide: Synthesis (**UG901**) - stuff on how Vivado flattens hierarchy...
 #### Tools
   - Schematic Viewer - to visualize the clock topology, and whether the clocks should not be timed together (clock groups; false path).
   - Clock Networks Report - same as above.
