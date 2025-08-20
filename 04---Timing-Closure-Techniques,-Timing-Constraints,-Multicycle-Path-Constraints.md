@@ -37,7 +37,11 @@
 ### [UG903 - Vivado: Using Constraints](https://docs.amd.com/r/en-US/ug903-vivado-using-constraints)
 #### References:
   - [Vivado Design Suite QuickTake Video: Advanced Timing Exceptions - False Path, Min-Max Delay and Set_Case_Analysis](https://www.youtube.com/watch?v=oXMwpbZPDI8).
-  - Vivado Design Suite User Guide: Design Analysis and Closure Techniques (UG906)
+  - Vivado Design Suite User Guide: Design Analysis and Closure Techniques (**UG906**) - information on Floorplanning, Clock Networks Report, 
+  - Vivado Design Suite User Guide: System-Level Design Entry (**UG895**) -  information on how to create and add constraint files and constraints sets to your project.
+  - IO Pin Planning in the Vivado Design Suite User Guide: I/O and Clock Planning (UG899) - information on Pin Assignment.
+  - UltraFast Design Methodology Guide for FPGAs and SoCs (UG949) - Timing Constraints Wizard.
+  - Vivado Design Suite User Guide: Using the Vivado IDE (UG893) - Timing Constraints Wizard.
 #### Tools
   - Schematic Viewer - to visualize the clock topology, and whether the clocks should not be timed together (clock groups; false path).
   - Clock Networks Report - same as above.
