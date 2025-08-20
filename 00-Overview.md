@@ -44,6 +44,7 @@ Get Xilinx Document Navigator
 - **UG908** - 
 - **UG936** - [Debugger/ILA](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug936-vivado-tutorial-programming-debugging.pdf)
 - **UG945** - [Using Constraints Tutorial](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug945-vivado-using-constraints-tutorial.pdf)
+- **UG974** - [UltraScale Architecture Libraries Guide](https://docs.amd.com/r/en-US/ug974-vivado-ultrascale-libraries/FDCE)
 - **UG874** - [UG974 - UltraScale Architecture Libraries Guide](https://docs.amd.com/r/en-US/ug974-vivado-ultrascale-libraries)
 - **UG1118** - 
 - **UG1283** - 
