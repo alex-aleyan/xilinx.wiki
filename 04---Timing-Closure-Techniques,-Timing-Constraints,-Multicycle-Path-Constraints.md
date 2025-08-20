@@ -35,6 +35,10 @@
 - Floor planning (Device View)
     - Perform preliminary floor planning to allocate the primitive (DSP and such) appropriate close to the PINS these primitives will be getting the data from.
 ### [UG903 - Vivado: Using Constraints](https://docs.amd.com/r/en-US/ug903-vivado-using-constraints)
+#### References:
+  - [Vivado Design Suite QuickTake Video: Advanced Timing Exceptions - False Path, Min-Max Delay and Set_Case_Analysis](https://www.youtube.com/watch?v=oXMwpbZPDI8).
+  - a
+#### Tools
 #### Clock types:
   - **Primary Clock** (Page 29)
     - A **board clock** that enters the design through an **input port** or a **gigabit transceiver output pin** (for example, a **recovered clock** a.k.a. **Derived Clock**).
