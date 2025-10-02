@@ -19,7 +19,7 @@
         - Guiding Implementation with Design Constraints.
     - https://support.xilinx.com/s/article/44651?language=en_US
     - [UG903 Vivado Design Suite User Guide: Using Constraints](http://www.xilinx.com/support/documentation/sw_manuals/xilinx2014_4/ug903-vivado-using-constraints.pdf)
-    - [U835]
+    - [U835 - Vivado Design Suite Tcl Command Reference Guide](https://docs.amd.com/r/en-US/ug835-vivado-tcl-commands/report_timing_summary)
     - [ASIC - fixing setup/hold violation](https://www.youtube.com/watch?v=sV-Xl-Om_1s)
 ### Notes:
 - Limit the nesting of the control constructs (if, else, for, when, case) to a depth greater than 5.
