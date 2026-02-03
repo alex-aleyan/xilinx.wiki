@@ -49,10 +49,11 @@
                 - ```Quad-port         64 x (1 to 2)-bit RAM```
                 - ```Quad-port        128 x 1-bit RAM```
                 - ```Octal-port        64 x 1-bit RAM```
-    - Block RAM (0.8Mb ~ 174Mb; FIXME: add configurations as shown above for dRAM)
+    - Block RAM (0.8Mb ~ 174Mb)
+        - 7-Series:
         - Ultrascale:
             - 36Kb single RAM, or two 18Kb RAMs, or one 18Kb RAM + one 18Kb FIFO.
-            - Can be configurable as (replace the below with an HTML table):
+            - Can be configurable as (FIXME: replace the below with an HTML table):
                 - ```Single-port       18k:  16k x  1 bit RAM```
                 - ```Single-port       18k:   8k x  2 bit RAM```
                 - ```Single-port       18k:   4k x  4 bit RAM```
@@ -88,6 +89,7 @@
                 - ```Simple Dual-port  36k:   2k x 18 bit RAM```
                 - ```Simple Dual-port  36k:   1k x 36 bit RAM```
                 - ```Simple Dual-port  18k: 512k x 72 bit RAM```
+        - Ultrascale+:
     - UltraRAM (6.8Mb ~ 717Mb)
     - **H**igh **B**andwidth **M**emory (**HBM**; 4GB ~ 32GB)
     - [Hard interface for External DDR4 (2133~2666 Transactions per Second or Mb/s)](https://www.xilinx.com/products/technology/memory.html#externalMemory).
