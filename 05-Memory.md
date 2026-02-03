@@ -50,8 +50,9 @@
                 - ```Quad-port        128 x 1-bit RAM```
                 - ```Octal-port        64 x 1-bit RAM```
     - Block RAM (0.8Mb ~ 174Mb; FIXME: add configurations as shown above for dRAM)
-        - 36Kb single RAM, or two 18Kb RAMs, or one 18Kb RAM + one 18Kb FIFO.
-        - Can be configurable as (replace the below with an HTML table):
+        - Ultrascale:
+            - 36Kb single RAM, or two 18Kb RAMs, or one 18Kb RAM + one 18Kb FIFO.
+            - Can be configurable as (replace the below with an HTML table):
                 - ```Single-port       18k:  16k x  1 bit RAM```
                 - ```Single-port       18k:   8k x  2 bit RAM```
                 - ```Single-port       18k:   4k x  4 bit RAM```
