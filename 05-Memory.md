@@ -9,6 +9,7 @@
     - ug573-ultrascale-memory-resources
 - BRAM:
     - ug573-ultrascale-memory-resources
+    - https://www.amd.com/en/products/adaptive-socs-and-fpgas/technologies/memory.html
 
 ### Terminology:
 - CPU/Mother board level:
