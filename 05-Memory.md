@@ -33,7 +33,7 @@
         - Ultrascale:
             - 60 CLBs per CR (also 24 DSP slices and 12 BRAMs per CR; 52 I/Os per bank and 4 Gb xvrs that are pitch matched to the CRs).
             - CLB-M and CLB-L (what's the percentage distribution? Still 25M/75L?)
-            - Can be configurable as:
+            - Can be configurable as ([UG574 Distributed RAM (SLICEM Only) section](https://docs.amd.com/r/en-US/ug574-ultrascale-clb/Distributed-RAM-SLICEM-Only)):
                 - ```Single-port       32 x (1 to 16)-bit RAM```
                 - ```Single-port       64 x (1 to 8)-bit RAM```
                 - ```Single-port      128 x (1 to 4)-bit RAM```
