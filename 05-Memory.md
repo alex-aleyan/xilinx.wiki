@@ -45,7 +45,7 @@
                 - ```Quad-port         64 x (1 to 2)-bit RAM```
                 - ```Quad-port        128 x 1-bit RAM```
                 - ```Octal-port        64 x 1-bit RAM```
-    - Block RAM (0.8Mb ~ 174Mb)
+    - Block RAM (0.8Mb ~ 174Mb; FIXME: add configurations as shown above for dRAM)
         - 36Kb single RAM, or two 18Kb RAMs, or one 18Kb RAM + one 18Kb FIFO.
     - UltraRAM (6.8Mb ~ 717Mb)
     - **H**igh **B**andwidth **M**emory (**HBM**; 4GB ~ 32GB)
