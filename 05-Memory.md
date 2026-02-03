@@ -9,6 +9,7 @@
     - ug573-ultrascale-memory-resources
 - BRAM:
     - ug573-ultrascale-memory-resources
+        - See Table 9-12 in "Block RAM Port Signals" section.
     - https://www.amd.com/en/products/adaptive-socs-and-fpgas/technologies/memory.html
 
 ### Terminology:
