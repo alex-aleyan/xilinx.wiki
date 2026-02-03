@@ -27,6 +27,7 @@
             - 50 CLBs (Configurable Logic Block) per CR (clock region) where each CLB has 2 Slices - therefore total of 100 slices per CR with 25 SLICE-M and 75 SLICE-L).
             - 25 SLICEM * 4 LUTs per SLICEM * 64x1 (bits of storage per LUT) = 6,400 bit (6k roughly) of distributed ram storage per clock region.
         - Ultrascale:
+            - 60 CLBs per CR (also 24 DSP slices and 12 BRAMs per CR).
             - CLB-M and CLB-L (what's the percentage distribution? Still 25M/75L?)
     - Block RAM (0.8Mb ~ 174Mb)
         - 36Kb single RAM, or two 18Kb RAMs, or one 18Kb RAM + one 18Kb FIFO.
