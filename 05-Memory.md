@@ -51,6 +51,42 @@
                 - ```Octal-port        64 x 1-bit RAM```
     - Block RAM (0.8Mb ~ 174Mb; FIXME: add configurations as shown above for dRAM)
         - 36Kb single RAM, or two 18Kb RAMs, or one 18Kb RAM + one 18Kb FIFO.
+        - Can be configurable as (replace the below with an HTML table):
+                - ```Single-port       18k:  16k x  1 bit RAM```
+                - ```Single-port       18k:   8k x  2 bit RAM```
+                - ```Single-port       18k:   4k x  4 bit RAM```
+                - ```Single-port       18k:   2k x  9 bit RAM```
+                - ```Single-port       18k:   1k x 18 bit RAM```
+                - ```Single-port       36k:  32k x  1 bit RAM```
+                - ```Single-port       36k:  16k x  2 bit RAM```
+                - ```Single-port       36k:   8k x  4 bit RAM```
+                - ```Single-port       36k:   4k x  9 bit RAM```
+                - ```Single-port       36k:   2k x 18 bit RAM```
+                - ```Single-port       36k:   1k x 36 bit RAM```
+                - ```Dual-port         18k:  16k x  1 bit RAM```
+                - ```Dual-port         18k:   8k x  2 bit RAM```
+                - ```Dual-port         18k:   4k x  4 bit RAM```
+                - ```Dual-port         18k:   2k x  9 bit RAM```
+                - ```Dual-port         18k:   1k x 18 bit RAM```
+                - ```Dual-port         36k:  32k x  1 bit RAM```
+                - ```Dual-port         36k:  16k x  2 bit RAM```
+                - ```Dual-port         36k:   8k x  4 bit RAM```
+                - ```Dual-port         36k:   4k x  9 bit RAM```
+                - ```Dual-port         36k:   2k x 18 bit RAM```
+                - ```Dual-port         36k:   1k x 36 bit RAM```
+                - ```Simple Dual-port  18k:  16k x  1 bit RAM```
+                - ```Simple Dual-port  18k:   8k x  2 bit RAM```
+                - ```Simple Dual-port  18k:   4k x  4 bit RAM```
+                - ```Simple Dual-port  18k:   2k x  9 bit RAM```
+                - ```Simple Dual-port  18k:   1k x 18 bit RAM```
+                - ```Simple Dual-port  18k: 512k x 36 bit RAM```
+                - ```Simple Dual-port  36k:  32k x  1 bit RAM```
+                - ```Simple Dual-port  36k:  16k x  2 bit RAM```
+                - ```Simple Dual-port  36k:   8k x  4 bit RAM```
+                - ```Simple Dual-port  36k:   4k x  9 bit RAM```
+                - ```Simple Dual-port  36k:   2k x 18 bit RAM```
+                - ```Simple Dual-port  36k:   1k x 36 bit RAM```
+                - ```Simple Dual-port  18k: 512k x 72 bit RAM```
     - UltraRAM (6.8Mb ~ 717Mb)
     - **H**igh **B**andwidth **M**emory (**HBM**; 4GB ~ 32GB)
     - [Hard interface for External DDR4 (2133~2666 Transactions per Second or Mb/s)](https://www.xilinx.com/products/technology/memory.html#externalMemory).
