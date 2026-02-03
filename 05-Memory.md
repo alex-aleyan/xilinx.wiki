@@ -91,7 +91,7 @@
                 - ```Simple Dual-port  18k: 512k x 72 bit RAM```
         - Ultrascale+:
     - UltraRAM (6.8Mb ~ 717Mb)
-    - **H**igh **B**andwidth **M**emory (**HBM**; 4GB ~ 32GB)
+    - **H**igh **B**andwidth **M**emory (**HBM**; 4GB ~ 16GB in UltraScale+ and 4GB ~ 32GB in Versal Adaptive SoC)
     - [Hard interface for External DDR4 (2133~2666 Transactions per Second or Mb/s)](https://www.xilinx.com/products/technology/memory.html#externalMemory).
 
 
