@@ -4,6 +4,9 @@
 - https://www.youtube.com/watch?v=kCmu5k6jfXM&list=PLQgOKy0AlWh9SfysI81pNwQVxzq6ROiN6
 - "UG954 ZC706 eval board" contains good notes on DDR memory @ page 18 DDR3 SODIMM Memory (PL) - [YouTube link](https://www.youtube.com/watch?v=yJjYSlNvXpk&list=PLUzCVTnytgRfGjBkaNbDF7KL_Z8nmUcvz&index=23)
 - DMA - [Xilinx AXI DMA Product Guide](https://docs.xilinx.com/r/en-US/pg021_axi_dma/AXI-DMA-v7.1-LogiCORE-IP-Product-Guide)
+- CLBs:
+    - ug574-ultrascale-clb
+    - ug573-ultrascale-memory-resources
 
 ### Terminology:
 - CPU/Mother board level:
@@ -21,7 +24,7 @@
     - distributed RAM (0.6 ~ 103Mb)
         - 7-Series:
             - SLICEM only 25% of the total slices; 
-            - 50 CLBs per clock region where each CLB has 2 Slices - therefore total of 100 slices per clock region with 25 SLICE-M and 75 SLICE-L).
+            - 50 CLBs (Configurable Logic Block) per CR (clock region) where each CLB has 2 Slices - therefore total of 100 slices per CR with 25 SLICE-M and 75 SLICE-L).
             - 25 SLICEM * 4 LUTs per SLICEM * 64x1 (bits of storage per LUT) = 6,400 bit (6k roughly) of distributed ram storage per clock region.
         - Ultrascale:
             - CLB-M and CLB-L (what's the percentage distribution? Still 25M/75L?)
