@@ -31,20 +31,20 @@
             - CLB-M and CLB-L (what's the percentage distribution? Still 25M/75L?)
             - Configurable as:
                 - ```Single-port       32 x (1 to 16)-bit RAM```
-                - ```Dual-port         32 x (1 to 8)-bit RAM```
-                - ```Quad-port         32 x (1 to 4)-bit RAM```
-                - ```Simple dual-port  32 x (1 to 14)-bit RAM```
                 - ```Single-port       64 x (1 to 8)-bit RAM```
-                - ```Dual-port         64 x (1 to 4)-bit RAM```
-                - ```Quad-port         64 x (1 to 2)-bit RAM```
-                - ```Octal-port        64 x 1-bit RAM```
-                - ```Simple dual-port  64 x (1 to 7)-bit RAM```
                 - ```Single-port      128 x (1 to 4)-bit RAM```
-                - ```Dual-port        128 x 2-bit RAM```
-                - ```Quad-port        128 x 1-bit RAM```
                 - ```Single-port      256 x (1 to 2)-bit RAM```
-                - ```Dual-port        256 x 1-bit RAM```
                 - ```Single-port      512 x 1-bit RAM```
+                - ```Dual-port         32 x (1 to 8)-bit RAM```
+                - ```Dual-port         64 x (1 to 4)-bit RAM```
+                - ```Dual-port        128 x 2-bit RAM```
+                - ```Dual-port        256 x 1-bit RAM```
+                - ```Simple dual-port  32 x (1 to 14)-bit RAM```
+                - ```Simple dual-port  64 x (1 to 7)-bit RAM```
+                - ```Quad-port         32 x (1 to 4)-bit RAM```
+                - ```Quad-port         64 x (1 to 2)-bit RAM```
+                - ```Quad-port        128 x 1-bit RAM```
+                - ```Octal-port        64 x 1-bit RAM```
     - Block RAM (0.8Mb ~ 174Mb)
         - 36Kb single RAM, or two 18Kb RAMs, or one 18Kb RAM + one 18Kb FIFO.
     - UltraRAM (6.8Mb ~ 717Mb)
