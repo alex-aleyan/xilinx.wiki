@@ -19,7 +19,14 @@
     - **Data Bus/Strobe x2,x4,x8,x16**
 - [Xilinx](https://www.xilinx.com/products/technology/memory.html#overview)
     - distributed RAM (0.6 ~ 103Mb)
+        - 7-Series:
+            - SLICEM only 25% of the total slices; 
+            - 50 CLBs per clock region where each CLB has 2 Slices - therefore total of 100 slices per clock region with 25 SLICE-M and 75 SLICE-L).
+            - 25 SLICEM * 4 LUTs per SLICEM * 64x1 (bits of storage per LUT) = 6,400 bit (6k roughly) of distributed ram storage per clock region.
+        - Ultrascale:
+            - CLB-M and CLB-L (what's the percentage distribution? Still 25M/75L?)
     - Block RAM (0.8Mb ~ 174Mb)
+        - 36Kb single RAM, or two 18Kb RAMs, or one 18Kb RAM + one 18Kb FIFO.
     - UltraRAM (6.8Mb ~ 717Mb)
     - **H**igh **B**andwidth **M**emory (**HBM**; 4GB ~ 32GB)
     - [Hard interface for External DDR4 (2133~2666 Transactions per Second or Mb/s)](https://www.xilinx.com/products/technology/memory.html#externalMemory).
