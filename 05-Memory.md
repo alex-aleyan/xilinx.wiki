@@ -8,13 +8,6 @@
     - ug574-ultrascale-clb
     - ug573-ultrascale-memory-resources
 
--
--
--
--
--
--
--
 ### Terminology:
 - CPU/Mother board level:
     - **Memory Channel**
