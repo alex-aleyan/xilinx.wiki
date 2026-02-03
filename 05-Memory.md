@@ -36,3 +36,20 @@
     - [Hard interface for External DDR4 (2133~2666 Transactions per Second or Mb/s)](https://www.xilinx.com/products/technology/memory.html#externalMemory).
 
 
+### Design Flow Recommendations by Xilinx (UG574)
+CLB resources are inferred for generic design logic and do not require instantiation. HDL or high-level synthesis (HLS) is sufficient to achieve an efficient implementation. Recommended that these coding practices should be considered when targeting UltraScale architecture CLBs:
+- CLB flip-flops have either a set or a reset. Do not use both set and reset on the same element.
+- Flip-flops are abundant. Consider pipelining to improve performance.
+- Control inputs are shared across multiple resources in a CLB. Minimize the number of unique control inputs required for a design. Control inputs include clock, clock enable, set/reset, and write enable.
+- To efficiently implement shift registers in the LUTs, avoid resets on the shift registers.
+- For small storage requirements, a 6-input LUT can be used as 64 x 1 memory.
+- Standard arithmetic functions are effectively implemented using dedicated carry logic.
+The recommended design flow:
+
+Implement the design using preferred methodologies (HDL, HLS, IP, etc.).
+- Evaluate utilization reports to determine resources used. Check to ensure that arithmetic logic, distributed RAM, and SRL are used, when helpful.
+- Consider flip-flop usage.
+- Pipeline for performance
+- Use dedicated flip-flops at the outputs of dedicated resources (block RAM, DSP)
+- Allow shift registers to use SRLs (avoid set/resets)
+- Minimize the use of set/resets. The flip-flops are automatically initialized every time the device is powered up.
