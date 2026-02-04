@@ -27,11 +27,11 @@
 - [Xilinx](https://www.xilinx.com/products/technology/memory.html#overview)
     - distributed RAM (0.6 ~ 103Mb)
         - 7-Series:
-            - SLICEM only 25% of the total slices; 
-            - 50 CLBs (Configurable Logic Block) per CR (clock region) where each CLB has 2 Slices - therefore total of 100 slices per CR with 25 SLICE-M and 75 SLICE-L).
+            - SLICEM only **25%** of the total slices; 
+            - **50** CLBs (Configurable Logic Block) per CR (clock region) where each CLB has 2 Slices - therefore total of 100 slices per CR with 25 SLICE-M and 75 SLICE-L).
             - 25 SLICEM * 4 LUTs per SLICEM * 64x1 (bits of storage per LUT) = 6,400 bit (6k roughly) of distributed ram storage per clock region.
         - Ultrascale:
-            - 60 CLBs per CR (also 24 DSP48E2 slices and 12 BRAMs per CR; 52 I/Os per bank and 4 Gb xvrs that are pitch matched to the CRs).
+            - **60** CLBs per CR (also **24** DSP48E2 slices and **12** BRAMs per CR; **52** I/Os per bank and **4** GbT that are pitch matched to the CRs).
             - CLB-M and CLB-L (what's the percentage distribution? Still 25M/75L?)
             - Can be configurable as ([UG574 Distributed RAM (SLICEM Only) section](https://docs.amd.com/r/en-US/ug574-ultrascale-clb/Distributed-RAM-SLICEM-Only)):
                 - ```Single-port       32 x (1 to 16)-bit RAM```
@@ -91,8 +91,8 @@
                 - ```Simple Dual-port  18k: 512k x 72 bit RAM```
         - Ultrascale+:
     - UltraRAM (6.8Mb ~ 717Mb)
-        - 288Kb memory blocks (72 wide x 4Kb deep).
-        - 16 URAMs per clock region per column.
+        - **288Kb** memory blocks (**72b** wide x **4K** word deep).
+        - 16 URAMs per clock region per column (4.608Mb per column or 64K 72-bit word deep).
             - 90~150 columns per ultrascale+ device.
         - Dual port, single clock, optional output register, 64-bit ECC/Hamming-Code/SECDED
         - Built-it hard cascade (data, address, and control).
