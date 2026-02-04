@@ -93,6 +93,7 @@
     - UltraRAM (6.8Mb ~ 717Mb)
         - 288Kb memory blocks (72 wide x 4Kb deep).
         - 16 URAMs per clock region per column.
+            - 90~150 columns per ultrascale+ device.
         - Dual port, single clock, optional output register, 64-bit ECC/Hamming-Code/SECDED
         - Built-it hard cascade (data, address, and control).
             - Does not utilize interconnect resources when cascaded withing a single column of URAMs.
