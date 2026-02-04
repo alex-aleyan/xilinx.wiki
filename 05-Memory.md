@@ -92,13 +92,13 @@
         - Ultrascale+:
     - UltraRAM (6.8Mb ~ 717Mb)
         - **288Kb** memory blocks (**72b** wide x **4K** word deep).
-        - 16 URAMs per clock region per column (4.608Mb per column or 64K 72-bit word deep).
-            - 90~150 columns per ultrascale+ device.
+        - **16** URAMs per clock region per column (**4.608Mb** per column or **64K** 72-bit word deep).
+            - **90~150** columns per ultrascale+ device.
         - Dual port, single clock, optional output register, 64-bit ECC/Hamming-Code/SECDED
         - Built-it hard cascade (data, address, and control).
             - Does not utilize interconnect resources when cascaded withing a single column of URAMs.
             - Cascading between columns utilizes minimal logic resources at the entry/exit points of the columns.
-    - **H**igh **B**andwidth **M**emory (**HBM**; 4GB ~ 16GB in UltraScale+ and 4GB ~ 32GB in Versal Adaptive SoC)
+    - **H**igh **B**andwidth **M**emory (**HBM**; **4GB** ~ **16GB** in UltraScale+ and **4GB** ~ **32GB** in Versal Adaptive SoC)
     - [Hard interface for External DDR4 (2133~2666 Transactions per Second or Mb/s)](https://www.xilinx.com/products/technology/memory.html#externalMemory).
 
 
