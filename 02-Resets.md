@@ -32,6 +32,20 @@
             rff2 <= rff1 ;
         end if;
     end
+    
+    -- Another example
+    process(clk, async_reset_in)
+    begin
+        -- Asynchronous assertion logic
+        if async_reset_in = '1' then
+            rst_meta <= '1';
+            rst_sync <= '1';
+        -- Synchronous deassertion logic (triggered by clock)
+        elsif rising_edge(clk) then
+            rst_meta <= '0';
+            rst_sync <= rst_meta; -- Deasserts one cycle after rst_meta deasserts
+        end if;
+    end process;
     ```
 - FPGAs have dedicated **reset trees** and most things are already taken care of for you. On older FPGAs, the reset trees were implemented in HDL to allow all modules to come out of a reset on the same clock cycle.
 - Utilize Reset Synchronizer to controls the number of clock cycles to hold active the reset for:
