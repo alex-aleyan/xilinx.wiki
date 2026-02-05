@@ -110,8 +110,8 @@
     - BETTER: Don't reset shift registers at all! Instead, hold the reset long enough for the reset values to propagate thru the shift registers. I like this one better since it would utilize less logic thus easing the optimization effort of the tool! Removing reset signal can save resources and improve timing tremendously. 
 
 ### Timing Violation Cases:
-- ```async_default```
-  - Stretch and multi-cycle: stretch to let the RST propogate thru unresetable pipelines
+- ```async_default``` (original designer decided to create an async reset launched on pos clock edge and registered the reset on neg clock edge of the same clock).
+  - Stretch and multi-cycle: stretch to let the RST propagate thru pipelines in the design (no need to provide the pipelines with their own resets).
   - Constraint to place the FF's close to each other.
   - multi-cycle it
   - separate clocks (and add FF synchronizers)
