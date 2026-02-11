@@ -81,7 +81,7 @@
     process(Clock)
     begin
         if (rising_edge(Clock)) then
-            if (Data_Valid = ‘1’) then
+            if (Data_Valid = ‘1’) then -- Still must make sure that Data_valid is set LOW during reset.
                 Data_Out <= Data_In;
             end if;
         end if;
