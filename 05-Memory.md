@@ -54,6 +54,7 @@
         - Ultrascale:
             - 36Kb single RAM, or two 18Kb RAMs, or one 18Kb RAM + one 18Kb FIFO.
             - How many BRAMs per CR/column? 
+            - Adjacent blocks combine to 64K x 1 w/o extra logic.
             - Can be configurable as (FIXME: replace the below with an HTML table):
                 - ```Single-port       18k:  16k x  1 bit RAM```
                 - ```Single-port       18k:   8k x  2 bit RAM```
