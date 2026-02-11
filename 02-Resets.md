@@ -12,16 +12,16 @@
 - Minimum **Recover Time** (**RT**; a.k.a. **Reset Recovery Time**) is the **time between the de-assertion of the reset and the next triggering edge of the clock**.
 - Violation of **RT** may leave a circuit in **metastable state** (the data did not have enough time to "settle"). Utilize double flops to drive the Async Reset on a flip flop (insert the double flop between the source of the reset signal and the Async Pin on the flop thus synchronizing it before it reaches the flop - see figure at 36:00 of Lecture 11).
 - Tools are tuned for synchronous logic/resets.
-- Asynchronous logic **used to be** popular due to lower power consumption (fewer voltage switching yields less power consumption; typically clock consumes 50% of the power on a chip).
-    - Asynchronous **SET/RESET** (and **CLOCK**s) are always connected directly to the flip-flop control signals (and not via **datapath**/**LUT**s). In other words, both live on dedicated CLOCK, SET/RESET **rails** and do not utilize the **data-path** nor the **data-path resources**.
+- Async logic **used to be** popular due to lower power consumption (fewer voltage switching yields less power consumption; typically clock consumes 50% of the power on a chip).
+    - **Async SET/RESET** (and **CLOCK**s) are always connected directly to the flip-flop control signals (and not via **datapath**/**LUT**s). In other words, both live on dedicated CLOCK, SET/RESET **rails** and do not utilize the **data-path** nor the **data-path resources**.
     - **Async logic** utilizes hand shaking which essentially consumes almost as much power as clocks.
     - **Async logic** is utilized seldomly but maybe implemented due to protocol requirements, to meet speed requirements, or solve special problems like implementing a frequency divider if low-skew buffer in unavailable. 
     - **Async Reset** - a reset independent of the clock.
     - The advantage of **Async Resets** is that **data-path** is guaranteed to be clean (no extra logic is utilized to implement an **Async Reset**; this comes straight from **Cummings papers** by the way).
-- **Sync Reset** - a reset is considered synchronous if assertion and desertion are both synchronous with the clock.
-    - **Synchronous Resets** are automatically timed and **don't require special timing constraints**.
-    - **Synchronous Resets** don't require switches/settings to analyze timing.
-    -**Synchronous SET/RESET** are connected directly to the flip-flop **control signals** in a **SLICE** when all flip-flops and the LUTs in the **SLICE** share the same **control sets**, but can be moved to the **data-path** when **Synchronous** SETs/RESETs are mixed with **Asynchronous** SETs/RESETs.
+- **Synch Reset** - a reset is considered synchronous if assertion and desertion are both synchronous with the clock.
+    - **Synch Resets** are automatically timed and **don't require special timing constraints**.
+    - **Synch Resets** don't require switches/settings to analyze timing.
+    -**Synch SET/RESET** are connected directly to the flip-flop **control signals** in a **SLICE** when all flip-flops and the LUTs in the **SLICE** share the same **control sets**, but can be moved to the **data-path** when **Synchronous** SETs/RESETs are mixed with **Asynchronous** SETs/RESETs (Asynch SETs/RESETs are given priority).
 - Some FPGA components (**BRAM**'s output registers) utilize **Synchronous Resets** only - thus using **Async Resets** in you code will prevent the tool from utilizing the **BRAM** thus worsening the **place&route effort**.
 - Instead of using **Async Reset**, it has become a common technique to make at least the **de-assertion** of the Reset **synchronous to the clock** thus assuring that the reset is captured and maximum **Reset Recovery Time** is achieved:
     ```
