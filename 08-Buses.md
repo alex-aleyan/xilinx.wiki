@@ -11,6 +11,7 @@
     - General Classification:
         - CPU Bus (Memory Mapped Bus)
         - Local Bus (Streaming or Memory Mapped Bus)
+    - **Native**
     - **AXI** (ARM)
         - Referecnes:
             - [AXI GP vs AXI HP](https://support.xilinx.com/s/question/0D52E00006hpbg3SAA/axi-gp-vs-axi-hp-what-difference-in-performance?language=en_US)
