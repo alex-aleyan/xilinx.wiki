@@ -50,7 +50,7 @@
                 - ```Quad-port         64 x (1 to 2)-bit RAM```
                 - ```Quad-port        128 x 1-bit RAM```
                 - ```Octal-port        64 x 1-bit RAM```
-    - Block RAM (0.8Mb ~ 174Mb)
+    - Block RAM (0.8Mb ~ 174Mb; **UG573**)
         - 7-Series:
         - Ultrascale:
             - 36Kb single RAM, or two 18Kb RAMs, or one 18Kb RAM + one 18Kb FIFO.
