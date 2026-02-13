@@ -93,7 +93,7 @@
                 - ```Simple Dual-port  36k:   1k x 36 bit RAM```
                 - ```Simple Dual-port  18k: 512k x 72 bit RAM```
         - Ultrascale+:
-    - UltraRAM (6.8Mb ~ 717Mb)
+    - UltraRAM (6.8Mb ~ 717Mb; **UG573**)
         - **288Kb** memory blocks (**72b** wide x **4K** word deep).
         - **16** URAMs per clock region per column (**4.608Mb** per column or **64K** 72-bit word deep).
             - **90~150** columns per ultrascale+ device.
