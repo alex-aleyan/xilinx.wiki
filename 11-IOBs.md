@@ -6,7 +6,7 @@ Sources:
 ### Typical scenarios:
 - Serial with Diff paris
   - ```o_ser_data -> OBUFDS(IOSTANDARD=LVDS_25) => O_SER_P/O_SER_N```
-  - Use these attributes to place FF into IOB Flops
+  - Driving data:
      ```
      attribute IOB
      attribute IOB of o_ser : signal is "TRUE":
@@ -17,3 +17,25 @@ Sources:
                   OB => o_ser_n,
                   I  => o_ser );
     ```     
+  - Driving clock:
+     ```
+     
+     oddr_swap_polarity <= '0' when gen_swap_polarity = false else 1'1;
+     oddr_en <= fsm_oddr_en;
+     
+     oddr_clk_out: OBUFDS
+       generic map (IOSTANDARD => "LVDS_25")
+       port map ( c_ => i_clk_core
+                  d1 => oddr_swap_polarity,
+                  d2 => oddr_en,
+                  ce => '1',
+                  r => '0',
+                  s => '0',
+                  q  => o_clk   );
+     
+     obuf_clk_out: OBUFDS
+       generic map (IOSTANDARD => "LVDS_25")
+       port map ( I  => o_clk  ,
+                  O  => o_clk_p,
+                  OB => o_clk_n);
+    ```  
