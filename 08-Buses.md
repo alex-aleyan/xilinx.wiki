@@ -1,7 +1,12 @@
 ### References:
 - AXI:
-    - [Mohammad S. Sadri YouTube channel](https://youtube.com/playlist?list=PLUzCVTnytgRfGjBkaNbDF7KL_Z8nmUcvz)
-    - [Mohammad S. Sadri - microelectronic systems design research group](https://youtube.com/playlist?list=PL4D6H9w4Ihdp0YRExoQXfbVMRL1GgEPCm)
+  - [Mohammad S. Sadri YouTube channel](https://youtube.com/playlist?list=PLUzCVTnytgRfGjBkaNbDF7KL_Z8nmUcvz)
+  - [Mohammad S. Sadri - microelectronic systems design research group](https://youtube.com/playlist?list=PL4D6H9w4Ihdp0YRExoQXfbVMRL1GgEPCm)
+  - https://bltinc.com/2024/02/26/what-is-axi/
+  - https://bltinc.com/2025/02/06/axi-protocol-applications-and-functionality/
+  - https://bltinc.com/xilinx-training/blt-webinar-series/understanding-axi-webinar/
+  - BLT: youtube.com/watch?v=U-eWNIfFGbo&feature=youtu.be
+  - BLT: https://www.youtube.com/watch?v=mueFTM_FZek
 ### Buses:
 - UART
 - I2C
