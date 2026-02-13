@@ -25,7 +25,7 @@
     - **Column Address**
     - **Data Bus/Strobe x2,x4,x8,x16**
 - [Xilinx](https://www.xilinx.com/products/technology/memory.html#overview)
-    - distributed RAM (0.6 ~ 103Mb; UG574)
+    - distributed RAM (0.6 ~ 103Mb; **UG574**)
         - FIXME: add notes about LUT's configurability as a 32x1 FIFO in addition to the already mentioned 64x1 dRAM).
         - 7-Series:
             - SLICEM only **25%** of the total slices; 
