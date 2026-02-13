@@ -30,3 +30,8 @@
     - https://www.synopsys.com/designware-ip/technical-bulletin/introduction-ccix-2017q3.html)
     - https://docs.xilinx.com/r/en-US/pg118-system-cache/CCIX-Example
     - https://www.xilinx.com/support/documents/architecture-manuals/am016-versal-cpm-ccix.pdf
+
+### AXI vs Native:
+- https://forum.digilent.com/topic/26015-ram-or-fifo-with-axi-and-native-ports/
+- https://adaptivesupport.amd.com/s/question/0D52E00006iI6CFSA0/axi4-vs-native-interface-to-ddr3-ram?language=en_US
+- https://www.edaboard.com/threads/difference-between-native-interface-fifos-and-axi4-interface-fifos.306083/
