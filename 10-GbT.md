@@ -1,5 +1,7 @@
 ### Resources
 - Versal Adaptive SoC GTY and GTYP Transceivers Architecture Manual (AM002)
+- https://github.com/alex-aleyan/xilinx/tree/master/docs/GbT
+  - [serialio.pdf - excellent book](https://github.com/alex-aleyan/xilinx/blob/master/docs/GbT/00%20High-Speed%20Serial%20IO%20Designer's%20Guide/serialio.pdf)
 
 ### Overview:
 - OTN and OTN mapping, FlexE (Flex Ethernet) Interface, 
