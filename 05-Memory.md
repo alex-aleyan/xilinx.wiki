@@ -136,3 +136,4 @@ Implement the design using preferred methodologies (HDL, HLS, IP, etc.).
     - IBUFDS = **240**
     - IBUFDS_GTE2 = **2** 
     - ILOGIC=**250**, OLOGIC=**250**
+- XCUX35-3VSVA1365E
