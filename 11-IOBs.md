@@ -53,4 +53,17 @@ Sources:
                   O   => i_clk,
                   CE  => '1'  ,
                   CLR => '0' );
-    ```  
+    ```
+  - Receiving Data:
+     ```
+     attribute IOB
+     attribute IOB of o_ser : signal is "TRUE":
+     
+     ibuf_in: IBUFDS
+       generic map ( DIFF_TERM    => TRUE
+                     IBUF_LOW_PWR => TRUE
+                     IOSTANDARD   => "LVDS_25")
+       port map ( I  => i_ser_data_p,
+                  IB => i_ser_data_n,
+                  O  => i_ser_data  );
+    ```   
