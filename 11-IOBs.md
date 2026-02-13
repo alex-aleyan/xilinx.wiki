@@ -5,8 +5,7 @@ Sources:
 
 ### Typical scenarios:
 - Serial with Diff paris
-  - ```o_ser_data -> OBUFDS(IOSTANDARD=LVDS_25) => O_SER_P/O_SER_N```
-  - Driving data:
+  - Driving data ( o_ser_data -> OBUFDS(IOSTANDARD=LVDS_25) => O_SER_P|O_SER_N ):
      ```
      attribute IOB
      attribute IOB of o_ser : signal is "TRUE":
@@ -39,3 +38,4 @@ Sources:
                   O  => o_clk_p,
                   OB => o_clk_n);
     ```  
+  - Driving clock:
