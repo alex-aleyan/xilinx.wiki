@@ -103,7 +103,6 @@
     - **H**igh **B**andwidth **M**emory (**HBM**; **4GB** ~ **16GB** in UltraScale+ and **4GB** ~ **32GB** in Versal Adaptive SoC)
     - [Hard interface for External DDR4 (2133~2666 Transactions per Second or Mb/s)](https://www.xilinx.com/products/technology/memory.html#externalMemory).
 
-
 ### Design Flow Recommendations by Xilinx (UG574)
 CLB resources are inferred for generic design logic and do not require instantiation. HDL or high-level synthesis (HLS) is sufficient to achieve an efficient implementation. Recommended that these coding practices should be considered when targeting UltraScale architecture CLBs:
 - CLB flip-flops have either a set or a reset. Do not use both set and reset on the same element.
@@ -121,3 +120,11 @@ Implement the design using preferred methodologies (HDL, HLS, IP, etc.).
 - Use dedicated flip-flops at the outputs of dedicated resources (block RAM, DSP)
 - Allow shift registers to use SRLs (avoid set/resets)
 - Minimize the use of set/resets. The flip-flops are automatically initialized every time the device is powered up.
+
+
+### Resources Examples:
+- 7a50tfgg484-2
+  - available Slices = **8,150**
+      - available LUTs as logic (utilizes Slice-Ls & Slice-Ms) = **8150** x 4 = 32,600
+      - available LUTs as dRAM (utilizes Slice-Ms only) = 9,600 (from report; 8150 x 1 = is 8150 so where did 1450 came from?).   
+      - available FFs = **8150** x 8 = 65,200
