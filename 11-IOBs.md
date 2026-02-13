@@ -38,4 +38,19 @@ Sources:
                   O  => o_clk_p,
                   OB => o_clk_n);
     ```  
-  - Driving clock:
+  - Receiving clock:
+     ```
+     ibufds_clk_in: IBUFDS
+       generic map ( DIFF_TERM     => TRUE
+                     IBUF_LOW_PWR  => TRUE
+                     IOSTANDARD    => "LVDS_25")
+       port map ( I  => i_clk_p,
+                  IB => i_clk_n,
+                  O  => i_clk_bufds);
+     
+     ibufr_clk_in: BUFR
+       port map ( I   => i_clk_bufds,
+                  O   => i_clk,
+                  CE  => '1'  ,
+                  CLR => '0' );
+    ```  
