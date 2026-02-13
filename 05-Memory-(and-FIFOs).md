@@ -123,18 +123,3 @@ Implement the design using preferred methodologies (HDL, HLS, IP, etc.).
 - Minimize the use of set/resets. The flip-flops are automatically initialized every time the device is powered up.
 
 
-### Resources Examples:
-- Artix 7 7a50t
-  - available Slices = **8,150**
-      - available LUTs as logic (utilizes Slice-Ls & Slice-Ms) = **8150** x 4 = 32,600
-      - available LUTs as dRAM (utilizes Slice-Ms only) = 9,600 (from report; 8150 x 1 = is 8150 so where did 1450 came from?).   
-      - available FFs = **8150** x 8 = 65,200
-  - BRAM Tiles = **75**
-    - RAMB36/FIFO = **75**
-    - RAMB18 = **75** * 2 = 150
-  - DSPs = 120
-  - Bonded IOBs = **250**
-    - IBUFDS = **240**
-    - IBUFDS_GTE2 = **2** 
-    - ILOGIC=**250**, OLOGIC=**250**
-- XCUX35-3VSVA1365E (Alveo X3522 A-X3522-P08G-PQ-G)
