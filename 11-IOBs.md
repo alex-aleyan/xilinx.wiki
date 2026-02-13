@@ -41,8 +41,8 @@ Sources:
   - Receiving clock:
      ```
      ibufds_clk_in: IBUFDS
-       generic map ( DIFF_TERM     => TRUE
-                     IBUF_LOW_PWR  => TRUE
+       generic map ( DIFF_TERM     => TRUE,
+                     IBUF_LOW_PWR  => TRUE,
                      IOSTANDARD    => "LVDS_25")
        port map ( I  => i_clk_p,
                   IB => i_clk_n,
@@ -60,8 +60,8 @@ Sources:
      attribute IOB of o_ser : signal is "TRUE":
      
      ibuf_in: IBUFDS
-       generic map ( DIFF_TERM    => TRUE
-                     IBUF_LOW_PWR => TRUE
+       generic map ( DIFF_TERM    => TRUE,
+                     IBUF_LOW_PWR => TRUE,
                      IOSTANDARD   => "LVDS_25")
        port map ( I  => i_ser_data_p,
                   IB => i_ser_data_n,
