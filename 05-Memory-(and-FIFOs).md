@@ -7,6 +7,9 @@
 - CLBs:
     - ug574-ultrascale-clb
     - ug573-ultrascale-memory-resources
+    - https://www.amd.com/en/products/adaptive-socs-and-fpgas/intellectual-property/dist_mem_gen.html#:~:text=The%20Distributed%20Memory%20Generator%20is,get%20up%20and%20running%20quickly
+    - https://docs.amd.com/r/en-US/ug901-vivado-synthesis/Distributed-RAM-Examples
+    - https://docs.amd.com/r/en-US/ug574-ultrascale-clb/Distributed-RAM-Applications
 - BRAM:
     - ug573-ultrascale-memory-resources
         - See Table 9-12 in "Block RAM Port Signals" section.
