@@ -30,6 +30,8 @@
 - [Xilinx](https://www.xilinx.com/products/technology/memory.html#overview)
     - distributed RAM (0.6 ~ 103Mb; **UG574**)
         - FIXME: add notes about LUT's configurability as a 32x1 FIFO in addition to the already mentioned 64x1 dRAM).
+        - Supports data depths ranging from 16 to 65,536 words
+        - Supports data widths ranging from 1 to 1024 bits
         - 7-Series:
             - SLICEM only **25%** of the total slices; 
             - **50** CLBs (Configurable Logic Block) per CR (clock region) where each CLB has 2 Slices - therefore total of 100 slices per CR with 25 SLICE-M and 75 SLICE-L).
