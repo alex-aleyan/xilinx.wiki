@@ -95,7 +95,7 @@
         - Ultrascale+:
     - UltraRAM (6.8Mb ~ 717Mb; **UG573**)
         - **288Kb** memory blocks (**72b** wide x **4K** word deep).
-        - **16** URAMs per clock region per column (**4.608Mb** per column or **64K** 72-bit word deep).
+        - **16** URAMs per clock region per column (**4.608Mb** per column or **64K** word deep 72-bit wide).
             - **90~150** columns per ultrascale+ device.
         - Dual port, single clock, optional output register, 64-bit ECC/Hamming-Code/SECDED
         - Built-it hard cascade (data, address, and control).
