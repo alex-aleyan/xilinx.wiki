@@ -14,6 +14,7 @@
     - ug573-ultrascale-memory-resources
         - See Table 9-12 in "Block RAM Port Signals" section.
     - https://www.amd.com/en/products/adaptive-socs-and-fpgas/technologies/memory.html
+    - UltraScale Devices: [ug573-ultrascale-memory-resources](https://docs.amd.com/r/en-US/ug573-ultrascale-memory-resources)
 
 ### Terminology:
 - CPU/Mother board level:
