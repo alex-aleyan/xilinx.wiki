@@ -15,6 +15,8 @@
         - See Table 9-12 in "Block RAM Port Signals" section.
     - https://www.amd.com/en/products/adaptive-socs-and-fpgas/technologies/memory.html
     - UltraScale Devices: [ug573-ultrascale-memory-resources](https://docs.amd.com/r/en-US/ug573-ultrascale-memory-resources)
+- URAM (UltraRAM)
+- HBM (**H**igh **B**andwidth **M**emory)
 
 ### Terminology:
 - CPU/Mother board level:
