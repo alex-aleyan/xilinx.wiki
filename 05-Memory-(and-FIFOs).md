@@ -17,6 +17,7 @@
     - UltraScale Devices: [ug573-ultrascale-memory-resources](https://docs.amd.com/r/en-US/ug573-ultrascale-memory-resources)
 - URAM (UltraRAM)
 - HBM (**H**igh **B**andwidth **M**emory)
+- [Inferring dRAM, BRAM, URAM - ug901-vivado-synthesis](https://docs.amd.com/r/en-US/ug901-vivado-synthesis/Dual-Port-Block-RAM-with-Two-Write-Ports-in-Read-First-Mode-VHDL)
 
 ### Terminology:
 - CPU/Mother board level:
