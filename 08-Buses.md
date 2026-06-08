@@ -17,6 +17,7 @@
         - CPU Bus (Memory Mapped Bus)
         - Local Bus (Streaming or Memory Mapped Bus)
     - **Native**
+    - **Avalon** (Altera)
     - **AXI** (ARM)
         - Referecnes:
             - [AXI GP vs AXI HP](https://support.xilinx.com/s/question/0D52E00006hpbg3SAA/axi-gp-vs-axi-hp-what-difference-in-performance?language=en_US)
@@ -28,6 +29,7 @@
             - **AXI Master**/Root
             - **AXI Slave**/Target/Leaf
             - **AXI Interconnect**/Arbitrator
+    - **LBUS** (Data, En, Sop, Eop, err, Empty) - [pg165-Ethernet-MAC](https://docs.amd.com/r/en-US/pg165-cmac/Ethernet-MAC)
     - **WishBone** (OpenCore IPs)
     - **IBM Core-Connect** (uncommon nowaday)
 - **CCIX** (**C**ache **C**oherent **I**nterconnect for **Acc**elerators) - allows multiple CPUs share a common memory space via **"hardware semaphorse"**:
