@@ -18,8 +18,10 @@
         - Local Bus (Streaming or Memory Mapped Bus)
     - **Native**
     - **Avalon** (Altera)
+        - Reference:
+            - [Avalon® Interface Specifications](https://docs.altera.com/r/docs/683091/22.3/avalon-interface-specifications/introduction-to-the-avalon-interface-specifications)
     - **AXI** (ARM)
-        - Referecnes:
+        - Reference:
             - [AXI GP vs AXI HP](https://support.xilinx.com/s/question/0D52E00006hpbg3SAA/axi-gp-vs-axi-hp-what-difference-in-performance?language=en_US)
         - Types:
             - Memory Mapped (Burst)
