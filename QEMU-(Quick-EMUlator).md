@@ -1,4 +1,4 @@
-References:
+### BLOG REDS
 - https://blog.reds.ch/?p=1180
   - https://github.com/alex-aleyan/ZedBoard-Zynq-NAND-Example
   - https://github.com/alex-aleyan/ZedBoard-Zynq-NAND-Example/wiki/References
@@ -6,7 +6,7 @@ References:
 - http://petalinux.xilinx.com/sswreleases/rel-v${PETALINUX_VER%%.*}/arm/sstate-cache
 
 
-
+### Other referemces
 - https://adaptivesupport.amd.com/s/article/70373?language=en_US
 - https://adaptivesupport.amd.com/s/question/0D52E00006mF6zbSAC/how-to-simulate-the-zynq-processing-system?language=en_US
 - https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841768/Zynq-7000+AP+SoC+-+Zynq+BFM+Simulation+of+Packet+Processing+Unit+in+PL+Tech+Tip?showComments=true&showCommentArea=true
