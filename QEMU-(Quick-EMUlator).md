@@ -5,7 +5,7 @@
 - http://petalinux.xilinx.com/sswreleases/rel-v${PETALINUX_VER%%.*}/downloads
   - wget -r -np -nH --cut-dirs=2 -R index.html http://petalinux.xilinx.com/sswreleases/rel-v${PETALINUX_VER%%.*}/downloads
 - http://petalinux.xilinx.com/sswreleases/rel-v${PETALINUX_VER%%.*}/arm/sstate-cache
-  - wget -r -np -nH --cut-dirs=3 -R index.html http://petalinux.xilinx.com/sswreleases/rel-v${PETALINUX_VER%%.*}/arm/sstate-cache
+  - wget -r -np -nH --cut-dirs=2 -R index.html http://petalinux.xilinx.com/sswreleases/rel-v${PETALINUX_VER%%.*}/arm/sstate-cache
 
 
 ### Other referemces
