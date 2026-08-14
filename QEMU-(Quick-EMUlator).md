@@ -6,7 +6,8 @@
   - wget -r -np -nH --cut-dirs=2 -R index.html http://petalinux.xilinx.com/sswreleases/rel-v${PETALINUX_VER%%.*}/downloads
 - http://petalinux.xilinx.com/sswreleases/rel-v${PETALINUX_VER%%.*}/arm/sstate-cache
   - wget -r -np -nH --cut-dirs=2 -R index.html http://petalinux.xilinx.com/sswreleases/rel-v${PETALINUX_VER%%.*}/arm/sstate-cache
-
+- Setting up local repos: 
+  - https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842475/PetaLinux+Yocto+Tips#PetaLinuxYoctoTips-HowtoreducebuildtimeusingSSTATECACHE
 ### Cheat-Sheet:
 ```
 petalinux-create --type project --template zynq --name zedboard_petalinux_project
